@@ -1,0 +1,42 @@
+{
+ "ja_source": {
+  "path": "〔本の作業場〕\\paper-v5.10\\staging\\06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned\\Version-B-Policy-Edition\\JA\\Why-Military-AI-Cannot-Be-Aligned-Version-B-v5-JA.md",
+  "sha256": "C0BDDC6A350AE2376928E8F5A1084BCD30AC077F88C756C8F363EDCF162AC242",
+  "lines": 5268
+ },
+ "diff_source": {
+  "path": "〔本の作業場〕\\paper-v5.10\\diff-v5.10.txt",
+  "sha256": "31DA9842EA5A3624CE65C7783D6116CC917723B1D4CF3955D46F84D8A3C70343"
+ },
+ "redaction": {
+  "ja": {
+   "name": 8,
+   "url_name": 9
+  },
+  "diff": {
+   "name": 0,
+   "url_name": 8
+  },
+  "replacement": "〔著者〕"
+ },
+ "paper-v5.10-ja-numbered.md": {
+  "sha256": "EE5D094834A726E0B78251DE3D9D1B5855D0C5901FC28D2921D249021E6E63D7",
+  "chars": 337801,
+  "bytes": 791024
+ },
+ "diff-v5.10.txt": {
+  "sha256": "04FB5B4A249489C6ADBAF46DB67F8AFED1D850C7B65980E6CEDF1489F03ECCC8",
+  "chars": 206583,
+  "bytes": 298440
+ },
+ "request-v5.10.md": {
+  "sha256": "ADDF37E4553779B14858F2DA69AD19DB5943DE6A557FA4B00549E80784C9FA13",
+  "chars": 2514,
+  "bytes": 6289
+ },
+ "deepseek/message-v1.txt": {
+  "sha256": "0FAA56AD7FA5B6A9F7A0E03C19DCB2BD1FB4E1BAC5A84CBEE4DE707BFB132660",
+  "chars": 547150,
+  "bytes": 1096193
+ }
+}

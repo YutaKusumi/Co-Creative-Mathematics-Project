@@ -1,0 +1,35 @@
+{
+ "service": "Google AI Studio（画面・Chrome のこちらのタブ）",
+ "model": "Gemini 4 Hydrogen（gemini-4-hydrogen）——新しいチャットの既定で選ばれていた",
+ "settings": {
+  "thinking_level": "High（送る前に頁の字で確かめた）",
+  "tools": "Structured outputs・Code execution・Function calling・Grounding with Google Search・URL context ともに切（aria-checked false を読んだ）",
+  "output_length": 65536,
+  "system_instructions": "空（欄の字は既定の案内だけ）"
+ },
+ "attachments": {
+  "diff-v5.10.txt": "3789E3A88BF88ED21BC803EEE86A54B3B0ADC82301FD6C927A2A1E7E60E8DF01（file_upload・59,429 tokens と表示）",
+  "paper-v5.10-ja-numbered.md": "06EDDE0BDA1FD780F4F16500BD180758B0A0D158D7D52A9769498B5843B7779B（file_upload・頁の字で 208,722 tokens と表示——縮めた画面の写しでは 206,722 と読めた）"
+ },
+ "request_text": "request-v5.10.md（A94D7F47…）を頁の一時の入力から読み、頁の中で SHA-256 が一致することを確かめてから欄に入れた（execCommand insertText・欄の値＝文・2,645 字・欄の値の SHA-256 も一致）",
+ "consent_dialog": "今回は出なかった（11-24 17:49 に一度 Acknowledge 済み）",
+ "prompt_tokens_shown": 269670,
+ "sent_at": "2026-11-24 21:08:31（頁の時計）",
+ "elapsed_shown": "考え 2m29s・答え 3m7.1s",
+ "tokens_after": 307253,
+ "output_tokens_estimate": "307,253 − 269,670 ＝ 37,583（考えと答えの和。上限 65,536 の内・切れなし——答えは問7 と結びの段まである）",
+ "saved_prompt": "AI Studio が自動で保存した（題「軍事AI論文 v5.10の検分依頼」・prompts/1jyJtNQ8vyALOoqV8SbZlmV6ioiNhOlZA）",
+ "capture": "答えの手番と考えの手番（考えは「Thinking Thoughts」の釦で開いた）の innerText を頁で計り（字数・指紋の頭 16 と尾 16・各行の頭と尾の空白＝0・全角の空白の位置）、同じ源の robots.txt の頁へ localStorage で渡し（渡した後に鍵を消した）、get_page_text で読み、セッションの記録（JSONL）から tools/extract_gemini_v510.py で取り出した。答えの全角の空白 10 個は get_page_text で半角に替わっていた→ 頁で計った位置で戻し、元の指紋と字数に一致",
+ "answer": {
+  "file": "answer-v1.md",
+  "chars": 8521,
+  "sha256": "FDB5307C76A0814EA5C8DD0A5F94C6F2C409DF137FC4FF211FBEF870CCAE93EE",
+  "note": "頁の UI の字（頭の edit・more_vert、尾の thumb_up・thumb_down・3m7.1s）を含む innerText のまま"
+ },
+ "thoughts": {
+  "file": "thoughts-v1.txt",
+  "chars": 41736,
+  "sha256": "313FD7329C3BF266979D91A031797ACED29BF397E71F3DE7D7FC0A08B6EDF0EF",
+  "note": "頁の UI の字（頭の more_vert・Model 21:08・Thoughts、尾の Collapse to hide model thoughts・chevron_right・2m29s）を含む"
+ }
+}

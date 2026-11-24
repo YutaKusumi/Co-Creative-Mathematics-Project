@@ -1,0 +1,33 @@
+{
+ "service": "Google AI Studio（画面・Chrome のこちらのタブ）",
+ "model": "Gemini 4 Hydrogen（新しい対話の既定）",
+ "settings": {
+  "thinking_level": "High（頁の字で確かめた）",
+  "tools": "五つとも切（aria-checked false）",
+  "output_length": 65536
+ },
+ "attachments": {
+  "diff-v5.10.txt": "04FB5B4A249489C6ADBAF46DB67F8AFED1D850C7B65980E6CEDF1489F03ECCC8（77,463 tokens と表示）",
+  "paper-v5.10-ja-numbered.md": "EE5D094834A726E0B78251DE3D9D1B5855D0C5901FC28D2921D249021E6E63D7（209,223 tokens と表示）"
+ },
+ "request_text": "request-v5.10-r2.md（ADDF37E4…）を頁の一時の入力から読み、頁の中で SHA-256 が一致することを確かめてから欄に入れた（欄の値の SHA-256 も一致・2,514 字）",
+ "consent_dialog": "出なかった",
+ "prompt_tokens_shown": 288218,
+ "sent_at": "2026-11-24 21:57:19（頁の時計）",
+ "tokens_after": 321449,
+ "output_tokens_estimate": "321,449 − 288,218 ＝ 33,231（上限の内・切れなし）",
+ "elapsed_shown": "考え 2m19.1s",
+ "saved_prompt": "AI Studio が自動で保存（題「軍事AI論文 v5.10の検分報告」・prompts/1a7VknJfWTOR7paiBiWRnm2azLGHekwSv）",
+ "capture": "答えの手番を先に、次に考えの手番（「Thinking Thoughts」で開いた）を頁で計り、robots.txt の頁へ localStorage で渡し（渡した後に鍵を消した）、get_page_text で読み、JSONL から tools/extract_gemini_v510_r2.py で取り出した。get_page_text が落とした行の頭と尾の空白（答え 4 行・考え 3 行）と、半角に替えた全角の空白（答え 7 個）を、頁で計った位置で戻し、元の指紋と字数に一致",
+ "answer": {
+  "file": "answer-v1.md",
+  "chars": 6914,
+  "sha256": "A5475248CB1FBDA8B234CF20D08C0D51F003E4355C6BE2378B36C517A5515ED4",
+  "katex": 6
+ },
+ "thoughts": {
+  "file": "thoughts-v1.txt",
+  "chars": 39797,
+  "sha256": "96800C8009E99D223A9A7CF891D9E403B26482991197C9E5E9158C18DAC6FD44"
+ }
+}

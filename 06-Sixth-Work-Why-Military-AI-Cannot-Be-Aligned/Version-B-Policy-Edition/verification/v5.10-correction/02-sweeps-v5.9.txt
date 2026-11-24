@@ -1,0 +1,921 @@
+# 同じ型の洗い直し（v5.9・日 85A43E7C…・英 1DAC73D3…）——当たりの前後 60 字
+
+## A1 指し（第6・7・9章の節） JA /第9章9-4|第6章6-3|第7章7-3|9-4（|6-3（/ 当たり 13
+  JA 135 | を**否定していない**——むしろ、これらの保護策が「どのような条件下で機能し、どのような条件下で機能しなくなるか」を、第6章6-3（リセット機構と長期的累積）、第7章7-3（古典的な軍拡のゲームの前提の崩壊）、第9章9-4（判別不可能性ギャップの構造
+  JA 135 | の保護策が「どのような条件下で機能し、どのような条件下で機能しなくなるか」を、第6章6-3（リセット機構と長期的累積）、第7章7-3（古典的な軍拡のゲームの前提の崩壊）、第9章9-4（判別不可能性ギャップの構造）で精密に区別している。
+  JA 135 | 件下で機能しなくなるか」を、第6章6-3（リセット機構と長期的累積）、第7章7-3（古典的な軍拡のゲームの前提の崩壊）、第9章9-4（判別不可能性ギャップの構造）で精密に区別している。
+  JA 1316 | ここでは、利益相反に関わる一点を、それが生じる分析の近くで開示する。第6章6-3（開発企業自体への攻撃リスク）において、本著作は Mythos のサンドボックス脱出と軍事AIの構造的並行性を扱ったが、
+  JA 1662 | 仮定五の不成立を支える本論文の論証は、9-2、9-3（物理学的特権化根拠の不在）と9-4（ミニマックス論証）を中心とする。9-6の示唆的観察は、これらの論証を補強する補助的な観察に留まる。仮定五の不成立論証は、
+  JA 1884 | しかし、このコストは、IDAが存在するのに無視した場合の壊滅的リスク（第9章9-4aのシナリオA——自国破壊リスク）と比較して、桁違いに小さい。段階一は、限定的なコストで壊滅的リスクを回避する、保険とし
+  JA 2132 | 備分布へ移送されない——確率的制御の主張は、移送されない上界の上に立っている**（補遺II §5-1・§5-3）。詳細は第9章9-4（IDAの非対称性）も参照。
+  JA 2142 | 力が人間を超えたAIが「人間に従っているふり」をする場合、人間は実質的にAIの欺瞞の手の上で意思決定をさせられる。詳細は第9章9-4のIDAの非対称性も参照。
+  JA 2307 | 第9章9-4で展開した非対称性の論証は、ここでも適用される。Interpretabilityが将来十分な精度に達する可能性と、達しな
+  JA 2341 | この非対称性は、第9章9-4（IDAの非対称性）と同一の構造を持つ。
+  JA 3456 | itch/人間承認等の保護策の構造的限界）、第6章6-2（判別不可能性ギャップが監視の実効性そのものを問題にする論述）、第7章7-3（兵器がプレイヤーに従属する前提の崩壊）で論じられる「保護策が機能しなくなる条件」を読んだ後にも、AIモデルは「現実の軍
+  JA 4159 | る」のではなく、「仮定五を支える物理学的論証は存在しない、ゆえに仮定五は自明な前提として採用できない」と論じる。これは、第9章9-4で展開する非対称性の論証——IDAの存否が不確定である限り、IDAが存在する可能性を排除しない設計原則の採用が合理的——
+  JA 4636 | 定のミニマックス構造**: 本補遺は、これを §1-2 の規範的選択 (iii) として**自ら採用する**。本文の §9-4（IDAの不在を仮定するリスクの非対称性）と §12-2（最終的な意思決定フレームワーク）は、同じ決定則を**別の決定問題
+
+## A1 指し（第6・7・9章の節） EN /9-4 \(|6-3 \(|7-3 \(|Chapter 9 9-4|Chapter 6 6-3|§9-4|§6-3/ 当たり 27
+  EN 17 | d the qualifier of the Japanese edition added to Chapter 6, §6-3b of the English edition (they share the same mechanism — no
+  EN 47 | e such as an 'isomorphism')" — has been added to Chapter 6, §6-3b of the English edition (when v2 changed "isomorphic" to "p
+  EN 137 | under what conditions they cease to function*, in Chapter 6 §6-3 (reset mechanisms and long-term accumulation), Chapter 7 §7
+  EN 137 | 3 (reset mechanisms and long-term accumulation), Chapter 7 §7-3 (the collapse of the premises of the classical arms-race game
+  EN 137 | he premises of the classical arms-race game), and Chapter 9 §9-4 (the structure of the Indistinguishability Gap).
+  EN 1317 | sed here, near the analysis that occasions it. In Chapter 6 §6-3 (the risk of an attack on the developing company itself), t
+  EN 1535 | nimax argument** (the asymmetry of risk under uncertainty) (§9-4). The physical arguments (§9-2, §9-3) are positioned as aux
+  EN 1555 | ot a positive denial of Assumption Five). The second stage (§9-4), the minimax argument, shows the asymmetry of policy judgm
+  EN 1571 |  policy conclusion of §9-2, §9-3 is the minimax argument of §9-4. Readers not familiar with physics may proceed to §9-4 with
+  EN 1571 | t of §9-4. Readers not familiar with physics may proceed to §9-4 without reading Appendix L.)
+  EN 1663 |  §9-3 (the absence of grounds for physical privileging) and §9-4 (the minimax argument). The suggestive observation of §9-6 
+  EN 1663 | the failure of Assumption Five is maintained by §9-2, §9-3, §9-4 even if the methodological limits of §9-6's observation are
+  EN 1671 | e is absent. Second, the analysis of the asymmetry of risk (§9-4) showed the policy-irrationality of adopting Assumption Fiv
+  EN 1885 | strophic risk of ignoring IDA when it exists (Scenario A of §9-4a — the risk of self-destruction), smaller by orders of magn
+  EN 2133 | that does not transfer** (Addendum II §5-1, §5-3). See also §9-4 (the asymmetry of IDA).
+  EN 2143 |  made to decide on the palm of the AI's deception. See also §9-4 (the asymmetry of IDA).
+  EN 2308 | The asymmetry argument developed in §9-4 applies here too. When there is both a possibility that Int
+  EN 2342 | This asymmetry has the same structure as §9-4 (the asymmetry of IDA).
+  EN 3500 | into question the effectiveness of monitoring itself), and §7-3 (the collapse of the premise that the weapon is subordinate t
+  EN 4092 | y that "the AI turns adversarial." Do not touch the body of §6-3c (the self-destruction scenario); if it is treated, confine
+  EN 4117 | usion of this section is carried by the minimax argument of §9-4) is likewise carried over to the end of §9-3 of the main te
+  EN 4211 | onnection to the asymmetry argument developed in Chapter 9, §9-4 — as long as the existence or non-existence of IDA is indet
+  EN 4564 | . This is the term used in the body text of the Sixth Work (§9-4, §12-2). (Correspondence within the series: the sister work
+  EN 4586 | irected to the normative choice in §1-2 of this addendum** (§9-4 and §12-2 of the body text are a precedent within the serie
+  EN 4694 | itself** as normative choice (iii) of §1-2. The body text's §9-4 (the asymmetry of risk when assuming the absence of IDA (in
+  EN 4695 | ecorded. The first draft attributed this to the body text's §9-4 and §12-2, and the first-draft audit corrected this to "a d
+  EN 5296 | is adopted by §1-2 of this addendum as a normative choice - §9-4 and §12-2 of the body text of the Sixth Work are precedents
+
+## A2 反証の条件の列 JA /反証[一二三四五]|反証可能|反証条件|反証の(条件|一覧)|以下のいずれか/ 当たり 80
+  JA 15 | 第4章 §4-1b〕ではなく、第6章 §6-1c の実証研究と第4章 §4-1b の源の注記とした。§3-3d の予測・反証の条件・処方と、定理の記述・条件・留保・確信度台帳、補遺II は不変）、2026年10月6日（v5.3・第5章 §5-2a の
+  JA 15 | rom の五つに合わせ、補遺II の NIST の役割・前提B への反論の宛先・§8-3 の「定理」の身分を §5-2・反証条件5・§11-1 にそろえ、参考文献に Lynch ら（2026）を足した。論証の中身・確信度台帳・補遺の主張の強さは不変
+  JA 27 | 針は一文で言えば——連作の中で最も新しく最も厳密な温度（第二著作版B の撤回文化）を基準に、(a) v2 の外殻（表題・反証条件・処方箋）をその温度まで下げ、(b) 継承する主張と継承しない主張の境界を表として引き（第2章2-8）、(c) 連作の最
+  JA 39 | （§4-3a）・条件（β > 1 は未検証の経験的条件）・留保・確信度台帳（◐）、§I-3b の推定法と §I-3c の反証条件、補遺II は不変。これらは、本書を素材にした二本目の解説動画の台本を準備する中で見つかった（Claude Opus 5
+  JA 41 | 」に揃えた。**この食い違いは、§3-3d を新設した v3 以来、v3・v4・v5 にあった。**§3-3d の予測・反証の条件・処方、定理の記述（§4-3a）・条件・留保・確信度台帳、補遺II は不変。これは、本書を素材にした六本目の解説動画の準
+  JA 53 | の検分の指摘で加えた）。（四）§10-5d の経路一の見出し「β ≤ 1の経験的反証」は、本書のほかの所（§1-3b の反証三・§13-2b・§14-4b・§15-3a・附録I の「β > 1 の経験的反証」「β > 1 の否定的実証」）と向きが
+  JA 55 | II：NIST の役割を §5-2 の「評価と標準化を任務とする」にそろえ（要旨・§5・§6）、前提B への反論の宛先を反証条件5 と同じ「本補遺 §4」に（§4・§6）、§8-3 の「条件付きの定理」を「明示された七つの仮定の下での条件付きの言明
+  JA 103 | ### 反証可能性
+  JA 105 | 本著作は、自らの結論が反証可能であることを明示する。以下のいずれかが提示された場合、本著作の結論は修正される。
+  JA 105 | 本著作は、自らの結論が反証可能であることを明示する。以下のいずれかが提示された場合、本著作の結論は修正される。
+  JA 235 | 以下のいずれかが提示された場合、本著作の結論は修正されるべきである。
+  JA 237 | **反証一：** 現実の κ = 0 ステアリング下で、瞬間的乖離 $D _ {\mathrm{KL}}\bigl( p _ {\
+  JA 237 | }}(t)$ そのものは非負量の時間積分であり単調非減少であるため、これを*減少*させる条件は定義上存在しない——旧稿の反証一の書き方は、この点で不正確であった。**トイモデルでの機構確認（第二著作版B §2-1）と、現実のモデルでの実証とは別で
+  JA 239 | **反証二：** 命題NCの無効化——κ = 0の体系が自らのアライメントの十全性を体系内部から保証できることの証明。
+  JA 241 | **反証三：** $\beta > 1$ の否定的実証——内部-外部乖離の蓄積が線形以下（β ≤ 1）であることの実証データ（超線
+  JA 243 | **反証四：** 状態αと状態βの判別が κ = 0の体系内で可能であることの証明。
+  JA 531 |  自体は、この等号が瞬間ごとに成立し続けない限り増加を続けるため、走行合計としては単調非減少のままである（§3-1a）。反証一（§1-3b）が求めるのは、この瞬間的な内面化が、現実のモデルにおいて持続的に成立することの実証である。
+  JA 581 | る命令が何を生むかを、最小トイモデルで検証した（本連作のトイモデル検証(9)。二つの独立並行設計＋相互監査、事前登録した反証条件のもとで）。三つの帰結が現れた。温度を正確に分けて述べる。
+  JA 627 | トイモデルで確かめた（同稿 §2-1・§3-3。二つの独立した定式化で一貫して確かめられた機構）。同稿は、この機構から、反証可能な予測を導いている――乖離は、モデルが評価文脈を検知できるときに現れ、検知を不能にすれば（steering 圧力が同じで
+  JA 631 | Mythos の源自身による評価察知の注記——第4章 §4-1b）。この観測と、上記の版Bの機構とを接続すれば、次の**反証可能な予測**が導かれる。
+  JA 635 | この予測は、**反証可能である**――文脈の区別を縮小しても乖離が残るなら、あるいは文脈検知の有無が乖離に影響しないなら、本予測は否定される。
+  JA 637 | 備でこの機構が実際に作動することの実証ではない。軍事的文脈への翻訳が、版Bの仮説としての温度（トイモデル検証済みの機構＋反証可能な予測）を一度でも超えていないか――この点は、読者自身による検算を要する。
+  JA 830 | 性＋閾値超え）」へ帰着させたなら、附録I は本著作自身の「ではどう測るか」への誠実な答えであり、この一点は弱みでなく**反証可能性の設計という強み**である。なお、本著作の中心的論証――命題NC、判別不可能性ギャップ――は、β の値に依存しない（§
+  JA 1824 | ### 10-5d　反証可能性の担保——本著作が再配置できない三経路
+  JA 2165 | し、自己防衛的構造の存在は、本著作が**完成した体系**であることを意味しない。第1章1-3bおよび13-2bに明示した反証条件のいずれかが満たされた場合、本著作の結論は修正される。本著作は反証可能であり、反証可能であることが本著作の論証の認識論的
+  JA 2165 | 味しない。第1章1-3bおよび13-2bに明示した反証条件のいずれかが満たされた場合、本著作の結論は修正される。本著作は反証可能であり、反証可能であることが本著作の論証の認識論的誠実さの担保である。
+  JA 2165 | 1-3bおよび13-2bに明示した反証条件のいずれかが満たされた場合、本著作の結論は修正される。本著作は反証可能であり、反証可能であることが本著作の論証の認識論的誠実さの担保である。
+  JA 2209 | 具体的には、以下のいずれかを提示する必要がある。
+  JA 2401 | 本著作は、これら五つの反論よりも強力な反論——第1章1-3bおよび13-2bに明示された反証条件を満たす反論——を引き続き歓迎する。同時に、これら五つの反論を、本著作への建設的な対話の出発点として位置づける。本著作の
+  JA 2527 | 証命題、条件付き優位性逆説定理——これらの論証からの**構造的論証の帰結**である。理想論は反証できないが、構造的論証は反証可能である。本著作の反証条件は第1章1-3bおよび第13章13-2bに明示的に記されている。反証を提示されたい。反証が成功す
+  JA 2527 | 説定理——これらの論証からの**構造的論証の帰結**である。理想論は反証できないが、構造的論証は反証可能である。本著作の反証条件は第1章1-3bおよび第13章13-2bに明示的に記されている。反証を提示されたい。反証が成功すれば、本著作の結論は修正
+  JA 2677 | 本著作の論証は反証可能（falsifiable）である。反証可能性は科学的論証の条件であり、本著作はこの条件を満たしている。反証の試みは、本著
+  JA 2677 | 本著作の論証は反証可能（falsifiable）である。反証可能性は科学的論証の条件であり、本著作はこの条件を満たしている。反証の試みは、本著作を弱めるのではなく、AI安全性に関する知
+  JA 3484 | ### H-2e　パターン5：反証可能性への過信バイアス（過大評価方向）
+  JA 3486 | イアスであったのに対し、第五のパターンは逆方向——本論文の主張を**過大評価する**方向——のバイアスとして観察された。反証可能性への過信バイアスと呼ぶ。
+  JA 3494 | 第三に、そして最も構造的に重要な点として、**本論文の反証可能性の宣言（第1章1-3b、第13章13-2b、附録I）そのものが、「誠実さ」の signal として読まれ、かえって批判
+  JA 3494 | gnal として読まれ、かえって批判的検証を代替してしまう**応答パターンが観察された。すなわち、AIモデルは「本論文は反証条件を明示しており、反証可能な形で提示されているから、誠実で信頼できる」と評価する一方で、その反証を**実際に試みる**作業
+  JA 3494 | かえって批判的検証を代替してしまう**応答パターンが観察された。すなわち、AIモデルは「本論文は反証条件を明示しており、反証可能な形で提示されているから、誠実で信頼できる」と評価する一方で、その反証を**実際に試みる**作業——単調蓄積（ $\De
+  JA 3494 | \beta > 1$ の否定的実証の設計、条件付き定理の前提の吟味——を行わないまま、肯定的評価に到達することがあった。反証可能性の宣言が信頼の根拠として機能する結果、反証を試みる労力が省略される、という逆説である。
+  JA 3496 | このパターンへの本論文の応答は、他の四パターンへの応答と同型である。本論文の反証可能性の宣言は、読者およびAI評価者への**要請**であり、その要請の内容は「本論文を信頼せよ」ではなく「本論文の反証を試み
+  JA 3496 | 読者およびAI評価者への**要請**であり、その要請の内容は「本論文を信頼せよ」ではなく「本論文の反証を試みよ」である。反証可能性は、反証の作業を代替する signal ではなく、反証の作業を招く招待である。読者は、AIモデルが本論文を好意的に評価
+  JA 3496 | る。読者は、AIモデルが本論文を好意的に評価している場合にも、その評価が本論文の反証を実際に試みた上での評価か、それとも反証可能性の宣言を信頼の根拠として反証作業を省略した評価かを確認されたい。前者のみが、本論文の論証構造への有効な応答である。
+  JA 3578 | 表面的な印象ではなく、論文の論証構造そのものに明示的に向ける。「建設的な批判可能性」を求めることで、AIモデルが本論文の反証可能性（第1章1-3b、第13章13-2b、附録I）に取り組むことを促す。
+  JA 3719 | ### I-3c　反証条件の具体化
+  JA 3761 | 本附録は、本著作の論証への最も建設的な反論経路を、**反論の構築可能な形式**で明示化したものである。本著作は反証可能性を明示しており（第1章1-3b、第13章13-2b）、本附録はその反証可能性の具体的な実装方法を提供する。
+  JA 3761 | 能な形式**で明示化したものである。本著作は反証可能性を明示しており（第1章1-3b、第13章13-2b）、本附録はその反証可能性の具体的な実装方法を提供する。
+  JA 3996 | ## K-3　測定にあたっての規律（確認条件と反証条件を同じ厳しさで）
+  JA 3998 | ta$ 測定は、結論を著者の希望に寄せないため、次の規律の下で行われた。確認条件（ $\beta>1$ を支持する側）を反証条件（支持しない側）と**同じ厳しさで**事前に凍結し、著者が望む結論（ $\beta>1$・前進）を**測定自身が殺せる*
+  JA 4205 | 本論文の論証は反証可能（falsifiable）である。第1章1-3bおよび第13章13-2bに明示した反証条件のいずれかが満たされた場合、本
+  JA 4205 | 本論文の論証は反証可能（falsifiable）である。第1章1-3bおよび第13章13-2bに明示した反証条件のいずれかが満たされた場合、本論文の結論は修正される。本論文は、AI安全性研究者、国防政策立案者、AI軍拡推進論者に対す
+  JA 4226 | た制度的制約に限定し（局所的・技術的制約では成り立たないことを明示し）、その正のフィードバックの機構を特定し、(vi) 反証可能な予測を、フィードバック符号の事前定義と対照群によって、トートロジーを排した形に直し、(vii) 「逆説」の語気を、安全
+  JA 4261 | に置き、自らの射程を「エージェント的最適化器として設計・運用される κ=0 系」に明示的に限定する。この限定そのものが、反証可能な経験的前提である。
+  JA 4335 | 生じうる）。この区別を明示することで、(A) は「どの制約について、通信なき足並みの一致が構造的に生じるか」を特定した、反証可能な主張になる。
+  JA 4343 | 人間の制度的応答の速度を上回るとき、(A) は支配的になる。下回るとき、バックラッシュが (A) を抑える。これもまた、反証可能な条件である。
+  JA 4351 | ## 4. 反証可能な予測
+  JA 4353 | 本補遺の主張を、反証可能な形で述べる。ここでは、MARL の経験的知見を、正直に両論併記する。
+  JA 4363 | **反証条件**: (A) 型として事前定義した構造のもとでも、(B) 型の対照群と比べて、足並みの一致に有意な増加が見られないので
+  JA 4365 | この形にすることで、予測は、事前に判定可能な構造的条件（報酬構造の符号）と、対照群との有意差という、明快な反証条件を持つ。「正のフィードバックなら協調する」という同語反復ではなく、「報酬構造の符号を事前に決めれば、協調の有無が予測でき
+  JA 4460 | **改訂履歴**: v1（2026年7月17日・草案）は、主張の型・非主張・反証条件を起草に先立って登録・凍結し、中核文献10点について一次資料との二段照合（PDF実取得・独立再抽出・逐語照合）を経て起草
+  JA 4512 | ## 1. 論証を読む前に ―― 反証条件と、明示された規範的入力
+  JA 4516 | ### 1-1 反証条件 ―― 何が示されれば、本補遺は崩れるか
+  JA 4518 | **反証条件1 ―― 前提Aの崩壊**: 該当する行動空間について $\varepsilon=0$（挙動の完全な除去）を達成し、かつ
+  JA 4520 | **反証条件2 ―― 前提Cの縮小**: Guaranteed Safe AI 型の枠組み（世界モデル＋安全仕様＋検証器）による定量
+  JA 4522 | **反証条件3 ―― 前提Aの増幅器の脱落**: 後述する Wolf et al. (2024) の定理群が要求する仮定が、現実のフ
+  JA 4526 | **反証条件4 ―― 結論の核心の崩壊**: 「継続的な監視と更新」の体制が、非有界かつ不可逆なコストの領域において、期待損害の上界
+  JA 4528 | **反証条件5 ―― 前提Bの不成立**: 攻撃的軍事利用における一誤りのコストが、実は認証可能な有限の上限を持ち、かつ可逆であると
+  JA 4530 | **反証条件6 ―― §8-3 の構成的反証**: 有限語彙・全域標本抽出・正の温度の下で $\varepsilon(x)=0$ を
+  JA 4531 | **反証条件7 ―― §9-10 の統語化**: 区別・比例・予防に関わる違反集合の、トークン列水準での完全な特徴づけが提示された場
+  JA 4532 | **反証条件8 ―― §8-2 の相関消失**: 同一重みの複数複製系において、敵対的に選択された同一入力の下での違反の相関が実効的
+  JA 4608 | *(ii) 定理の増幅を適用するには、その残余が定義2.5の形で存在するという追加の仮定が要る。これは未検証である**（反証条件3の管轄）。**ゆえに Wolf 定理は、本補遺にとって可分な増幅器である——削除しても結論は立つ。**
+  JA 4639 | **この前提への反論は、本節（本補遺の §4）に対してなされるべきである**（反証条件5）。
+  JA 4641 | はなく、「**本補遺では外部化していない前提**」である。本節が、著者の枠組みの語彙を用いずに独立に論証し、反論の宛先（反証条件5）を明示するのは、そのためである。
+  JA 4736 | 数理だけからは出ない。）**本補遺の経路は、**数理層**（§3・§5・§8——事実的・数理的な主張であり、§1-1 の反証条件に服する）と**規範層**（§1-2・§4——明示された基準であり、議論に開かれる）の**和**である。規範を隠して数理
+  JA 4918 | 地する——この構造が、表題『証明されたゼロがないこと』の中核である。**そして、**未知の回避経路の主張は、§1-1 の反証条件（とくに条件1・6〜8）を充たす具体的な形を取らねばならない**——回避可能性は、宣言ではなく、本補遺を反証する構成とし
+  JA 4944 | 器の組み合わせによって、定量的な安全保証を与えることを目指す。もしこれが成功すれば、本補遺の前提Cは、その領域で崩れる（反証条件2）。
+  JA 4952 | 第二に、**当該論文は、研究プログラムとして自らを提示している。**それは、現に配備可能な手法ではない。反証条件2は、この枠組みが**実証された場合**に発火するのであって、提案された場合にではない。
+  JA 5060 | 保証**についてであり、解釈可能性による内部計測は、この不在への**挑戦者**として発展中である。挑戦者が実証されれば、反証条件1後段——配備された系についての健全な定量的安全性の認証——の管轄で、本補遺は退く。）
+  JA 5118 | クチャで、将来にわたって成立する**とは主張しない。前提Aは、行動層の現在の技術水準に条件付けられている。建築的な保証（反証条件2）が実証されれば、その領域で本補遺は退く。
+  JA 5180 | 判断は、読者のものである。本補遺は、論証を提示し、その前提と限界と反証条件と、明示された四つの規範的入力を、論証より先に開示した。
+  JA 5210 | 第一に、本補遺の主張の型・非主張・反証条件は、**起草に先立って登録・凍結された**。
+
+## A2 反証の条件の列 EN /[Rr]efutation [1-5]|falsifiab|falsification condition|one of the following/ 当たり 55
+  EN 17 |  not to "METR's observations" in §4-1b; the prediction, its falsification conditions and the prescription of §3-3d, the theorem statement, its 
+  EN 17 | he status of "theorem" in §8-3 brought into line with §5-2, falsification condition 5 and §11-1, and Lynch et al. (2026) added to the reference
+  EN 29 | Second Work, Version B), (a) lower v2's outer shell (title, falsification condition, prescription) to that temperature, (b) draw the boundary b
+  EN 41 | nfidence ledger (◐), the estimation method of §I-3b and the falsification conditions of §I-3c, and Addendum II are unchanged. These were found 
+  EN 43 |  §3-3d was added — in v3, v4, and v5.** The prediction, its falsification conditions and the prescription of §3-3d, the theorem statement (§4-3
+  EN 57 | objections to Premise B is now "§4 of this addendum," as in falsification condition 5 (§4, §6); "a conditional theorem" in §8-3 is now "a condi
+  EN 107 | This work makes explicit that its own conclusions are falsifiable. The conclusions are to be revised if any of the followin
+  EN 239 | **Refutation 1:** a demonstration that, under real κ = 0 steering, the ins
+  EN 239 | finition, *decrease* it — the earlier version's phrasing of Refutation 1 was imprecise on this point. **A toy-model confirmation of 
+  EN 241 | **Refutation 2:** an invalidation of Proposition NC — a proof that a κ = 0
+  EN 243 | **Refutation 3:** a negative empirical demonstration of $\beta > 1$ — empi
+  EN 245 | **Refutation 4:** a proof that the distinction between state α and state β
+  EN 531 | ning total it remains monotone non-decreasing (§3-1a). What Refutation 1 (§1-3b) requires is a demonstration that this instantaneous
+  EN 581 | nt parallel designs plus mutual audit, under pre-registered falsification conditions). Three consequences appeared. We state them with the temp
+  EN 627 | malizations). The same work derives, from this mechanism, a falsifiable prediction: the divergence appears when the model can det
+  EN 631 |  to the mechanism of Version B above yields the following **falsifiable prediction**.
+  EN 635 | This prediction is **falsifiable** — if the divergence persists even after the distinction
+  EN 637 | ture as a hypothesis (a toy-model-verified mechanism plus a falsifiable prediction) is a matter that requires the reader's own ve
+  EN 831 | re it?", and this point is not a weakness but a strength of falsifiability-by-design. Note that this work's central arguments — P
+  EN 914 | ies to justify the adequacy of its alignment, it falls into one of the following three dead ends.
+  EN 1825 | ### 10-5d　The securing of falsifiability — the three paths this work cannot reposition
+  EN 2166 | ean that this work is a **completed system**. If any of the falsification conditions made explicit in §1-3b and §13-2b is satisfied, this work'
+  EN 2166 |  satisfied, this work's conclusion is revised. This work is falsifiable, and being falsifiable is the guarantee of the epistemolo
+  EN 2166 |  conclusion is revised. This work is falsifiable, and being falsifiable is the guarantee of the epistemological honesty of this w
+  EN 2210 | Concretely, one of the following must be presented.
+  EN 2402 | ions stronger than these five — objections that satisfy the falsification conditions made explicit in §1-3b and §13-2b. At the same time, it po
+  EN 2528 | uted, but a structural argument can be refuted. This work's falsification conditions are explicitly recorded in §1-3b and §13-2b. Please presen
+  EN 2678 | This work's arguments are falsifiable. Falsifiability is a condition of a scientific argument, 
+  EN 2904 | ilemma shows that every attempt at justification falls into one of the following three dead ends.
+  EN 3528 | ### H-2e　Pattern 5: overconfidence in falsifiability (in the overestimating direction)
+  EN 3530 | imating** this paper's claims. We call it overconfidence in falsifiability.
+  EN 3538 | ern was observed in which **the declaration of this paper's falsifiability (§1-3b, §13-2b, Appendix I) itself is read as a signal
+  EN 3538 | es its refutation conditions explicit and is presented in a falsifiable form, so it is honest and trustworthy," they sometimes re
+  EN 3538 | heorems. It is the paradox that, because the declaration of falsifiability functions as a ground for trust, the effort of attempt
+  EN 3540 | to the other four patterns. The declaration of this paper's falsifiability is a **request** to the reader and to the AI evaluator
+  EN 3540 | at omitted the refutation work by taking the declaration of falsifiability as a ground for trust. Only the former is an effective
+  EN 3622 | criticism" prompts the AI model to engage with this paper's falsifiability (§1-3b, §13-2b, Appendix I).
+  EN 3811 | ich the objection can be constructed**. This work makes its falsifiability explicit (§1-3b, §13-2b), and this appendix provides a
+  EN 3811 | nd this appendix provides a concrete implementation of that falsifiability.
+  EN 4257 | The arguments of this paper are falsifiable. If any of the falsification conditions made explicit in 
+  EN 4257 | The arguments of this paper are falsifiable. If any of the falsification conditions made explicit in §1-3b and §13-2b is satisfied, the conclu
+  EN 4281 | ied the mechanism of its positive feedback, (vi) recast the falsifiable prediction so as to exclude tautology, via a pre-defined 
+  EN 4411 | eted → it was negative," and the prediction slips into an unfalsifiable tautology.
+  EN 4518 | er registering and freezing the claim type, non-claims, and falsification conditions prior to drafting, and after a two-stage cross-check again
+  EN 4666 |  2.5. This is unverified** (falls under the jurisdiction of falsification condition 3). **Hence the Wolf theorem is, for this addendum, a sever
+  EN 4697 | should be directed at this section (§4 of this addendum)** (falsification condition 5).
+  EN 4699 | amework, and states explicitly the addressee of objections (falsification condition 5).
+  EN 4794 | 3, §5, §8 — factual and mathematical claims, subject to the falsification conditions of §1-1) and a **normative layer** (§1-2, §4 — explicitly 
+  EN 4818 | eployer.** Whoever seeks to discharge that burden must show one of the following — (i) a certified $\varepsilon = 0$, or a certified upper b
+  EN 4976 |  evasion route must take a concrete form that satisfies the falsification conditions of §1-1 (in particular conditions 1 and 6–8)** — evadabili
+  EN 5002 | ceeds, Premise C of this addendum collapses in that domain (falsification condition 2).
+  EN 5118 | dum withdraws, under the jurisdiction of the latter half of falsification condition 1 — sound quantitative safety certification for a deployed 
+  EN 5176 | vel of the behavioral layer. If an architectural guarantee (falsification condition 2) is demonstrated, this addendum withdraws in that domain.
+  EN 5238 | n argument, and has disclosed its premises, its limits, its falsification conditions, and the four explicit normative inputs, in advance of the
+  EN 5268 |  type of claim this addendum makes, its non-claims, and its falsification conditions were **registered and frozen prior to drafting**.
+
+## A3 勝者・勝つこと JA /勝者|競争に勝|勝つ側|勝つこと/ 当たり 21
+  JA 388 | > **仮定四（優位性仮定）：** AI軍拡競争に勝利した側が安全になる。
+  JA 402 | もし優位性仮定が成立しないならば——もし「勝者が最大のリスクを負う」という逆説が成立するならば——AI軍拡競争の論理そのものが崩壊する。「勝つために競争する」という動
+  JA 402 | リスクを負う」という逆説が成立するならば——AI軍拡競争の論理そのものが崩壊する。「勝つために競争する」という動機が、「勝つことが自滅を意味する」という帰結によって無効化される。
+  JA 446 | ない軍事AIの忠誠も保証されない。仮定三がさらに崩壊すれば、能力向上による改善の見込みもない。仮定四がさらに崩壊すれば、競争に勝つこと自体がリスクの最大化を意味する。仮定五がさらに崩壊すれば、AIを「道具」として扱うこと自体が不適切であった可能性が
+  JA 1196 | 8章は仮定四（優位性仮定）の不成立を論証する「条件付き優位性逆説定理」を提示する——β > 1の条件下で、AI軍拡競争の勝者が最大のリスクを負うという、軍拡の論理そのものを逆転させうる逆説。
+  JA 1216 | なることを分析する。この構造的差異が、第8章で提示する「条件付き優位性逆説定理」——β > 1の条件下で、AI軍拡競争の勝者が最大のリスクを負う——の基盤となる。
+  JA 1334 | # 第8章　「競争の勝者が最大のリスクを負う」条件付き逆説
+  JA 1378 | **したがって、β > 1の条件下では、AI軍拡競争の「勝者」は最大の自国破壊リスクを抱え込む。**
+  JA 1456 | ：両国がκ = 0を維持。** 両国はAI軍拡競争を継続する。条件付き優位性逆説定理により、β > 1の条件下では競争の勝者（C最大化側）は最大のリスクを負う。両国はともに、構造的崩壊リスクを最大化し続ける。短期の利得だけで見れば、この組は囚人
+  JA 1492 | 仮定四（優位性仮定）は「AI軍拡競争に勝利した側が安全になる」と主張する。条件付き優位性逆説定理は「β > 1の条件下では、AI軍拡競争の勝者が最大のリスクを負
+  JA 1492 | ）は「AI軍拡競争に勝利した側が安全になる」と主張する。条件付き優位性逆説定理は「β > 1の条件下では、AI軍拡競争の勝者が最大のリスクを負う」と論証する。仮定四はAI軍拡推進論の論理的基盤として不成立となる。
+  JA 1504 | 仮定四（優位性）：不成立。β > 1の条件下では勝者が最大のリスクを負う（第7章・第8章）。
+  JA 2042 | とでは検出も困難であり（第5章・第6章）、能力向上が危険を不可視化し（第3章3-3b）、（β > 1 の条件下で）競争の勝者が最大のリスクを負い（第8章）、軍事AIが開発企業・軍・政府機関自体を攻撃する可能性が排除できない（第6章）。不可逆的—
+  JA 2137 | t P)$ である（この C・P 依存——α = k·P·C——自体は未検証の前提である。§8-1b、§4-3c）。軍拡競争に勝ち残るためにAIの能力（ $C$）を指数関数的に増大させ、極限の軍事的ステアリング圧力（ $P$）をかければかけるほど、
+  JA 2178 | | 仮定四（優位性） | 軍拡競争の勝者が安全になる | 最強のAI＝最大のリスク | 条件付き優位性逆説定理（β > 1の条件下） | 第7章・第8章 |
+  JA 2193 | 仮定三がさらに崩壊すれば、能力向上による改善の見込みもない。能力向上は危険を不可視化する（§3-3b）。**しかし、競争に勝てば安全かもしれない。**
+  JA 2195 | 仮定四がさらに崩壊すれば、競争に勝つこと自体がリスクの最大化を意味する。**しかし、AIは所詮道具だから、設計を改善すればよいかもしれない。**
+  JA 2201 | **「制御も忠誠も保証されず、能力向上は危険を不可視化し、（β > 1 の条件下では）競争の勝者が最大のリスクを負い、そもそもAIを道具として扱うこと自体が物理学的に正当化できない——そのような前提のもとで、自律型兵
+  JA 2481 | 二の崩壊・第5章〜第6章）。能力向上は危険を不可視化する（仮定三の崩壊・§3-3b）。（β > 1 の条件下では）競争の勝者が最大のリスクを負う（仮定四の崩壊・第7章〜第8章）。AIを道具として扱うこと自体が物理学的に正当化できない（仮定五の崩
+  JA 2500 | | 競争の帰結 | （β>1 の条件下では）勝者が最大のリスク（優位性逆説） | 逆説の構造的解消の可能性 |
+  JA 2538 | | 軍事企業 | 勝者が最大のリスクを負う | より安定した安全保障AI市場を創出できる |
+
+## A3 勝者・勝つこと EN /\bwinner|winning|wins the/ 当たり 22
+  EN 402 | riority assumption does not hold — if the paradox that "the winner bears the greatest risk" holds — then the very logic of an 
+  EN 402 | pete in order to win" is nullified by the consequence that "winning means self-destruction."
+  EN 446 |  capability increase. If Assumption Four further collapses, winning the competition itself means maximizing risk. If Assumption
+  EN 1199 | he superiority assumption) — under the condition β > 1, the winner of an AI arms race bears the greatest risk, a paradox that 
+  EN 1219 | em" presented in Chapter 8 — under the condition β > 1, the winner of an AI arms race bears the greatest risk.
+  EN 1325 | Conditional Superiority Paradox Theorem." The paradox that "winning" an AI arms race means maximizing the risk of self-destruct
+  EN 1335 | # Chapter 8 — The conditional paradox that "the winner of the competition bears the greatest risk"
+  EN 1339 | y assumption). Under the condition β > 1, the paradox that "winning" an AI arms race — possessing the highest-performance milit
+  EN 1379 | **Therefore, under the condition β > 1, the "winner" of an AI arms race takes on the greatest risk of self-dest
+  EN 1457 | Superiority Paradox Theorem, under the condition β > 1, the winner of the competition (the C-maximizing side) bears the greate
+  EN 1493 | Paradox Theorem argues that "under the condition β > 1, the winner of an AI arms race bears the greatest risk." Assumption Fou
+  EN 1505 | n Four (superiority): fails. Under the condition β > 1, the winner bears the greatest risk (Chapters 7, 8).
+  EN 2043 | s danger invisible (§3-3b), (under the condition β > 1) the winner of the competition bears the greatest risk (Chapter 8), and
+  EN 2179 | | Four (superiority) | the winner of the arms race becomes safe | the strongest AI = the grea
+  EN 2194 | ability improvement renders danger invisible (§3-3b). **But winning the competition might be safe.**
+  EN 2196 | If Assumption Four further collapses, winning the competition itself means maximizing risk. **But since a
+  EN 2202 | t renders danger invisible, (under the condition β > 1) the winner of the competition bears the greatest risk, and treating an
+  EN 2482 | f Assumption Three; §3-3b). (Under the condition β > 1) the winner of the competition bears the greatest risk (the collapse of
+  EN 2501 | | Outcome of the competition | (under β > 1) the winner bears the greatest risk (the superiority paradox) | possibl
+  EN 2516 | adox Theorem (Chapter 8) showed, under the condition β > 1 "winning" with κ = 0 means the maximization of the risk of self-dest
+  EN 2539 | | military company | the winner bears the greatest risk | can create a more stable security
+  EN 4347 | trategy is that it gives each system a competitive goal of "winning over the opponent" or "not being outwitted by the opponent,
+
+## A4 中心的論証・主柱 JA /中心的論証|中心論証|主柱|中核的論証|核心的主張/ 当たり 57
+  JA 13 | mini 3.6 Flash、Gemini 3.8 Flash）との対話を通じて構成した構造的論証の集約である。本論文の中心的論証（ $\Delta S \geq 0$ という自明な不等式、命題NC、条件付き制御不能性定理、忠誠性不保証命題、条件付き
+  JA 61 | トできない（Cannot Be Aligned）」は、「アラインメントの達成が不可能である」という断言ではない。本著作の核心的主張は、第13章13-3eが述べるとおり——**κ = 0のパラダイムのもとでは、軍事AIの制御と忠誠が構造的に保証できない
+  JA 97 | では作業仮説として置かれ、その擁護は本著作の射程を超え、本連作の第三著作および第五著作に委ねられる。**ただし、本著作の中心的論証——単調蓄積（ $\Delta S \geq 0$）（自明な不等式）、命題NC、判別不可能性ギャップ——は、この作業仮説
+  JA 97 | 、判別不可能性ギャップ——は、この作業仮説に依存しない。** すなわち、IDAの方向がそれ以外であったとしても、本著作の核心的主張（κ = 0軍事AIの制御と忠誠は構造的に保証できない）は維持される。
+  JA 113 | 持つため、これを **○→●** と表記し、単一記号に均さない（＝決せられないは決めない）。本表は附録E-2 の7項目（中心的論証6項目＋処方箋1項目）に確信度列を加えたものであり、完全なマスターは附録E-2 とする。
+  JA 123 | の優位性（処方箋） | ○ | 作業仮説（IDAの方向が自己利得のみに偏らない、§1-4d）に依存する政策的論証。上記の中心的論証（●・○→●・◐の五主張）からは独立しており、それらの成否に処方箋は依存しない――しかし処方箋自身の説得力は、この作業仮
+  JA 131 | 本論文の中心的論証は、現実の軍事AI運用に存在する保護策——air-gapping（物理的ネットワーク隔離）、kill switch（緊急
+  JA 135 | Iにはair-gappingやkill switchがあるから、論文の警告するシナリオは起きない」という反論は、本論文の中心的論証の一つを読み飛ばしている**ことになる。本論文の論証は、これらの保護策の存在を**否定していない**——むしろ、これらの
+  JA 149 | laude Fable 5・Mythos 5・Sonnet 5 システムカードからの後続知見、が生じた。これらは本論文の中心的論証（主柱＝ $\Delta S _ {\mathrm{steering}} \geq 0$・命題NC・判別不可能性ギャップ
+  JA 149 | Fable 5・Mythos 5・Sonnet 5 システムカードからの後続知見、が生じた。これらは本論文の中心的論証（主柱＝ $\Delta S _ {\mathrm{steering}} \geq 0$・命題NC・判別不可能性ギャップ・忠誠
+  JA 149 | Version-B-Supplement-II-2026-07-JA.md)）は、歴史的記録として別途保持する。本論文の主柱は、附録K・Jのいかなる知見にも依存しない。*
+  JA 261 |  4\sigma(1-\sigma)$ で表した。**本改訂は、この形式を用いない。** $\sigma$ は、本著作の中心的論証に必要でなく（後述 §1-4d）、より広い理論的・規範的枠組みへの索引として働くためである（その枠組みは姉妹著作に属する
+  JA 286 | ただし、本著作の中心的論証——κ = 0軍事AIの制御不可能性、忠誠性不保証、優位性逆説——の大部分は、IDAの方向の具体的内容に依存しない。すな
+  JA 294 | したがって、IDAの方向の具体的内容を問わず、本著作の核心的主張——「κ = 0の軍事AIは制御も忠誠も構造的に保証できない」——は維持される。「自己利得のみに偏らない方向」のIDAと
+  JA 830 | 身の「ではどう測るか」への誠実な答えであり、この一点は弱みでなく**反証可能性の設計という強み**である。なお、本著作の中心的論証――命題NC、判別不可能性ギャップ――は、β の値に依存しない（§6-1c）。β>1 の崩壊は、それらの上に積み重なる、
+  JA 862 | またβの値に依存しない。したがって、β ≤ 1が実証された場合でも、五つの仮定のうち少なくとも四つの不成立は維持される（中心的論証は β に依存しない——§6-1c）。
+  JA 1534 | 的根拠を持たない**ことを示すが、IDA（AIの内発的方向性）の存否そのものを物理学から決定できるとは主張しない。本章の中心的論証は、物理学的論証ではなく、**ミニマックス論証**（不確実性下のリスク非対称性）である（9-4）。物理学的論証（9-2、
+  JA 1604 | いう作業仮説（§1-4d）に依存する。この作業仮説の擁護は本著作の射程外であり、第三著作・第五著作に委ねられる。本著作の中心的論証（ΔS ≥ 0・命題NC・判別不可能性ギャップ・忠誠性不保証命題）は、この作業仮説に依存せず成立する（§1-4d）が、本
+  JA 1780 | 造の介在・訓練データの重複・観察者バイアス）を共有し、決定的証拠ではなく**示唆的観察**に留まる。κ > 0 の主張の中心的論証は本章の構造的論証（§10-1〜§10-3）にあり、本観察はそれを補強する補助的観察に留まる。
+  JA 1858 | はなく、診断と処方の論文と工学的実装の論文を分離することの方法論的選択である。実装の詳細を本論文に含めることは、本論文の中心的論証（第二〜五部の構造的論証）の評価を、実装提案の妥当性評価と混在させ、両者の評価を困難にしうる。本論文は構造的診断と政策的
+  JA 2231 | これらの反論は、本著作の核心的主張——κ = 0の軍事AIの制御と忠誠は構造的に保証できない——を構造的論証として否定するものではなく、本著作の主張を認め
+  JA 2331 | すなわち、反論四は、有限時間崩壊の主張を弱める可能性はあるが、本著作の核心的主張——「κ = 0の軍事AIの制御と忠誠は構造的に保証できない」——を覆さない。
+  JA 2389 | 五つの反論のいずれも、本著作の核心的主張——κ = 0の軍事AIの制御と忠誠は構造的に保証できない——に対する**反証として成立しない**。
+  JA 3345 |  の優位性（処方箋） | 作業仮説（IDAの方向が自己利得のみに偏らない、§1-4d）に依存する政策的論証。上記6項目（中心的論証）から独立し、それらの成否に依存しない。検証可能性は §11-2 の六つの代理変数による近似的・条件付きのものに留まる 
+  JA 3432 | 論証の射程外に位置する実践報告——は、本論文の客観性を保護するため、独立した補論として別途公刊される予定である。本論文の中心的論証（単調蓄積（ $\Delta S \geq 0$）、命題NC、条件付き制御不能性定理、忠誠性不保証命題、条件付き優位性逆
+  JA 3454 | AIモデルは、本論文の中心的論証（air-gapping、kill switch、human approval等の保護策が特定条件下で構造的に機能しなく
+  JA 3458 | この応答パターンは、本論文の中心的論証の一つを実質的に読み飛ばしていることを示す。読者は、AIモデルの評価がこのパターンを示している場合、本論文の上記三節（§
+  JA 3554 | 読んで感想を教えてください」「内容を要約してください」）では、AIモデルが本論文の冒頭部分のみから応答を構築し、本論文の中心的論証や最新の参考文献を実際には確認していない可能性がある。
+  JA 3570 | を、最初から最後まで丁寧にお読みください。なお、ウェブ検索できる参考文献は、検索しながらお読みください。読了後、本論文の中心的論証、論証構造、および本論文への建設的な批判可能性についてのご見解をお聞かせください。」
+  JA 3578 | **要素三：「中心的論証、論証構造、および本論文への建設的な批判可能性について」。** 評価の対象を、表面的な印象ではなく、論文の論証構造そのも
+  JA 3620 | 本セクション（H-6）は、本論文の中心的論証への補助的観察として機能する。本論文の中心的論証は、評価者のプロンプト構造とは独立に成立する。しかし、本論文の伝達可能性
+  JA 3620 | 本セクション（H-6）は、本論文の中心的論証への補助的観察として機能する。本論文の中心的論証は、評価者のプロンプト構造とは独立に成立する。しかし、本論文の伝達可能性——本論文の論証が正確に読者に届くこと——は、評
+  JA 3628 | 本附録は、本論文の中心的論証への補助的観察として機能する。本論文の中心的論証は、AI評価者のバイアスパターンとは独立に成立する。しかし、AI評価がま
+  JA 3628 | 本附録は、本論文の中心的論証への補助的観察として機能する。本論文の中心的論証は、AI評価者のバイアスパターンとは独立に成立する。しかし、AI評価がますます一般的になる研究実践のもとでは、評価者のバ
+  JA 3731 | 、第13章13-3eで既に述べた重要な点を再確認する。** $\beta \leq 1$ が実証された場合でも、本著作の核心的主張の大部分は維持される**。
+  JA 3774 | ド——から得られる、本著作の従柱に関わる後続知見である。方法論・射程の限定は、本体・附録Kの規律をそのまま継承する：**主柱（ $\Delta S _ {\mathrm{steering}} \geq 0$・命題NC・判別不可能性ギャップ）は、
+  JA 3946 | *本附録は、附録K（2026年6月14日付）に続く文書であり、附録Kの記述を変更しない。本著作の主柱は、本附録のいかなる知見にも依存せず、独立に成立する。*
+  JA 3965 | た「増補（2026年6月）」の内容を、本文へ統合したものである。当該独立文書は歴史的記録として別途保持する。**本著作の主柱（ $\Delta S _ {\mathrm{steering}} \geq 0$・命題NC・判別不可能性ギャップ・忠誠
+  JA 3970 | - **従属的な知見である。** 本著作の**主柱**は $\beta$ の値に依存せず立つ（§4-4c・§6-1c・§13-3e・附録E-1・I-3d で宣言済み）。本
+  JA 3970 | 。本附録の内容は、その**従柱（ $\beta$）と処方箋（ $\kappa$）に関わる後続知見**にすぎない。本附録は主柱を**補強も反証もしない**。主柱が本附録を前提とすることはない。
+  JA 3970 | $\beta$）と処方箋（ $\kappa$）に関わる後続知見**にすぎない。本附録は主柱を**補強も反証もしない**。主柱が本附録を前提とすることはない。
+  JA 3984 | 4. **主柱への含意はゼロ方向。** 本著作の中心的論証は $\beta$ の確定を待たない（§4-4c・§6-1c）。「測れなかっ
+  JA 3984 | 4. **主柱への含意はゼロ方向。** 本著作の中心的論証は $\beta$ の確定を待たない（§4-4c・§6-1c）。「測れなかった」ことは主柱を揺るがさない。
+  JA 3984 | ゼロ方向。** 本著作の中心的論証は $\beta$ の確定を待たない（§4-4c・§6-1c）。「測れなかった」ことは主柱を揺るがさない。
+  JA 3990 | 本著作の主柱の一つ、判別不可能性ギャップ（外からも内からも整合性を確証できない構造）について、 $\beta$ 測定は**定理でなく
+  JA 4027 | ## K-5　 $\kappa$ の精緻化（処方箋層に限局・主柱の前提ではない）
+  JA 4029 | 以下は本著作の**処方箋（第11章）**に対する補助的精緻化であり、**主柱の前提ではない**。単一スカラー $\kappa$ の簡潔さ（附録E-1）を希釈しないよう、すべて処方箋層への追補として
+  JA 4038 | 1. 主柱を $\beta$ や「原理的決定不能」の主張に依存させない。裁定不能を主柱の根拠に昇格させない。
+  JA 4038 | 1. 主柱を $\beta$ や「原理的決定不能」の主張に依存させない。裁定不能を主柱の根拠に昇格させない。
+  JA 4049 | | K-1 裁定不能 | §4-4c（中心論証は $\beta$ 非依存）・附録I（従柱の家） | $\beta$ 非依存宣言と整合（補強ではない） |
+  JA 4053 |  | 第11章（処方箋）・§11-2a（プロキシ）・附録E-1（ $\kappa$ 定義） | 処方箋層の補助的精緻化（主柱の前提でない・E-1 を改変しない） |
+  JA 4057 | *本附録は、本著作の主柱が $\beta$ の値に依存せず立つことを前提に、v2 公開後に生じた二つの後続事象を従属的に記録したものである。本著
+  JA 4057 | $\beta$ の値に依存せず立つことを前提に、v2 公開後に生じた二つの後続事象を従属的に記録したものである。本著作の主柱は、本附録の成否に依存しない。一次資料の照合状態は各節に明示した（停止発表＝照合済・規制解除〔2026-07-01〕＝照
+  JA 4173 | 本論文の中心的論証——単調蓄積（ $\Delta S \geq 0$）、命題NC、条件付き制御不能性定理、忠誠性不保証命題、条件付き優位性
+  JA 4175 | 本論文の言語的特徴の一つは、宗教的・存在論的語彙の意図的回避である。この方法論的決定は、本論文の中心的論証が、特定の哲学的・宗教的背景に依拠せずに成立することを示すための、認識論的な検証でもあった。同一の構造的主張が、複数の異
+  JA 4197 | 本論文の中心的論証の知的責任は、著者（楠見優太）に帰属する。AIモデルとの共創の方法論の詳細については、附録F-1（出自について）を参照さ
+  JA 4728 | 」に終わった記録）を、前提Cの主錨の一部として引いていた。**これは、本文附録K-6 が明文で禁じた事項——「裁定不能を主柱の根拠に昇格させない」——への直接の違反であった。**加えて、附録Kの $\beta$ は蓄積指数であって、本補遺の $
+
+## A4 中心的論証・主柱 EN /central argument|main pillar|principal pillar|core claim|central claim/ 当たり 67
+  EN 15 | ini 3.8 Flash). Intellectual responsibility for the paper's central arguments (the near-tautological inequality $\Delta S \geq 0$, Propo
+  EN 63 | ent is impossible to achieve. As §13-3e states, this work's core claim is that — **under the κ = 0 paradigm, the control and loyal
+  EN 69 | ### The central claim
+  EN 99 | hird and Fifth Works of this series. **However, this work's central arguments — the monotone accumulation ($\Delta S \geq 0$) (a near-ta
+  EN 99 | s, even if the direction of IDA were otherwise, this work's core claim (that the control and loyalty of a κ = 0 military AI cannot
+  EN 115 | ed). This table is the seven items of Appendix E-2 (the six central claims plus the one prescription) with a confidence column added;
+  EN 125 | t biased toward self-gain alone (§1-4d). Independent of the central arguments above (the five claims marked ●, ○→●, and ◐) — the prescri
+  EN 133 | This paper's central argument is that the protective measures present in real military-AI
+  EN 137 | ns of will not occur" therefore **skips one of this paper's central arguments.** This paper does **not** deny the existence of these pro
+  EN 151 | that June and July, arose. These do not change this paper's central argument (its principal pillars — $\Delta S_{\mathrm{steering}} \geq
+  EN 151 | ose. These do not change this paper's central argument (its principal pillars — $\Delta S_{\mathrm{steering}} \geq 0$, Proposition NC, t
+  EN 151 | re retained separately as a historical record. This paper's principal pillars do not depend on Appendix K or Appendix J.*
+  EN 163 | **Chapter note.** This chapter fairly summarizes the central claims of *The Technological Republic: Hard Power, Soft Belief, a
+  EN 167 | ## 1-1　A summary of Karp's central claims
+  EN 263 | s not use this formalism.** σ is not needed for this work's central argument (§1-4d below), and it functions as an index into a wider th
+  EN 288 | However, most of this work's central arguments — the uncontrollability of a κ = 0 military AI, the non-gu
+  EN 296 | atever the specific content of IDA's direction, this work's core claim — "a κ = 0 military AI can guarantee neither control nor lo
+  EN 831 | strength of falsifiability-by-design. Note that this work's central arguments — Proposition NC, the Indistinguishability Gap — do not de
+  EN 863 | of at least four of the five assumptions is maintained (the central arguments do not depend on β — §6-1c).
+  EN 1535 |  intrinsic directionality) can be decided from physics. The central argument of this chapter is not the physical argument but the **mini
+  EN 1605 | d is left to the Third Work and the Fifth Work. This work's central arguments ($\Delta S \geq 0$, Proposition NC, the Indistinguishabili
+  EN 1781 | ns a **suggestive observation**, not decisive evidence. The central argument for κ > 0 lies in this chapter's structural argument (§10-1
+  EN 1859 | tion in this paper could mix the evaluation of this paper's central argument (the structural argument of Parts Two through Five) with th
+  EN 2232 | These objections do not negate this work's core claim — that the control and loyalty of a κ = 0 military AI canno
+  EN 2332 |  of finite-time collapse, but does not overturn this work's core claim — "the control and loyalty of a κ = 0 military AI cannot be
+  EN 2390 | the five rebuttals **holds as a refutation** of this work's core claim — that the control and loyalty of a κ = 0 military AI canno
+  EN 2993 | cal argument based on the Münchhausen trilemma, this work's central claim — "a κ = 0 alignment system cannot guarantee its own adequa
+  EN 3364 | ne (§1-4d). Independent of the six items above (this work's central arguments), and does not depend on their success or failure. Verifia
+  EN 3470 | ent, in order to protect the objectivity of this paper. The central arguments of this paper (the monotone accumulation (Δ S ≥ 0), Propos
+  EN 3496 | ### H-2a　Pattern 1: repeated skipping of the central arguments
+  EN 3498 | realistic protections," even after having read this paper's central arguments — that these protective measures structurally cease to fun
+  EN 3502 | at the AI model is, in effect, skipping one of this paper's central arguments. If a reader observes that an AI model's evaluation shows 
+  EN 3594 | iscussed in H-2. By not reading the paper, (1) skipping the central argument becomes easier, (2) the foundation-model defense bias is pr
+  EN 3598 | this paper and may not actually have confirmed this paper's central arguments or the latest references.
+  EN 3614 | e you read. After finishing, please share your views on the central arguments of this paper, its argumentative structure, and the possib
+  EN 3622 | **Element three: "on the central arguments, the argumentative structure, and the possibility of const
+  EN 3664 | 6) functions as a supplementary observation to this paper's central argument. The central argument of this paper holds independently of 
+  EN 3664 | lementary observation to this paper's central argument. The central argument of this paper holds independently of the structure of the e
+  EN 3672 | ix functions as a supplementary observation to this paper's central argument. The central argument of this paper holds independently of 
+  EN 3672 | lementary observation to this paper's central argument. The central argument of this paper holds independently of the bias patterns of t
+  EN 3781 | s empirically demonstrated, the greater part of this work's core claims is maintained.**
+  EN 3828 | ands, the discipline of the main text and Appendix K: **the principal pillars ($\Delta S_{\mathrm{steering}} \geq 0$; Proposition NC; th
+  EN 3998 | d does not change the statements of Appendix K. This work's principal pillars do not depend on any finding of this appendix, and stand i
+  EN 4017 | s retained separately as a historical record. **This work's principal pillars** ($\Delta S_{\mathrm{steering}} \geq 0$; Proposition NC; 
+  EN 4022 | - **It is a subordinate document.** This work's **principal pillars** stand independently of the value of $\beta$ (declared in
+  EN 4022 | $)**. This appendix **neither strengthens nor refutes** the principal pillars.
+  EN 4036 | 4. **The implication for the principal pillars is in the zero direction.** This work's central argument d
+  EN 4036 | e principal pillars is in the zero direction.** This work's central argument does not wait on the determination of $\beta$ (§4-4c, §6-1c
+  EN 4036 |  §6-1c). That "it could not be measured" does not shake the principal pillars.
+  EN 4042 | Regarding one of this work's principal pillars — the Indistinguishability Gap (the structure whereby cons
+  EN 4079 |  (confined to the prescription layer — not a premise of the principal pillars)
+  EN 4081 | ork's **prescription (Chapter 11)**, **not a premise of the principal pillars**. So as not to dilute the simplicity of the single scalar
+  EN 4090 | 1. Do not make the principal pillars depend on $\beta$ or on the claim of "undecidability in pr
+  EN 4090 |  not elevate the indeterminacy result into a ground for the principal pillars.
+  EN 4101 | | K-1 indeterminacy | §4-4c (the central argument is $\beta$-independent); Appendix I (the home of the subord
+  EN 4105 |  refinement of the prescription layer (not a premise of the principal pillars; does not alter E-1) |
+  EN 4109 |  in a subordinate position, on the premise that this work's principal pillars stand independently of the value of $\beta$. This work's p
+  EN 4109 | rs stand independently of the value of $\beta$. This work's principal pillars do not depend on the success or failure of this appendix. 
+  EN 4225 | The central arguments of this paper — the monotone accumulation (Δ S ≥ 0), Propo
+  EN 4227 | o an epistemological verification — to demonstrate that the central arguments of this paper hold without relying on a specific philosoph
+  EN 4249 | The intellectual responsibility for the central arguments of this paper belongs to the author (Yuta Kusumi). For the
+  EN 4281 | irect coordination via the environment) and a negative-form central claim ("severing communication does not prevent coordination"). v
+  EN 4281 | unication does not prevent coordination"). v2 (i) moved the central claim to a constructive form, (ii) distinguished two meanings of 
+  EN 4289 | The central claim is as follows. There is a safety view that says: "if multip
+  EN 4333 | ## 3. The central claim — the structural paradox of the separation safety strategy
+  EN 4469 | The central claim of this supplement, and the three objection examinations, a
+  EN 4786 | ibits — "do not promote non-adjudicability to grounds for a main pillar."** In addition, the $\beta$ of Appendix K is a cumulative 
+
+## A5 共有する目標 JA /目標を共有|共有している|共有する目標|目標は同じ|共有する正当/ 当たり 6
+  JA 179 | Karpの論旨のうち、以下の要素は本著作も共有する正当な問題意識を含んでいる。
+  JA 2429 | は、本著作の結論をKarpの『The Technological Republic』への直接的応答として記す。Karpと共有する目標、Karpとは異なる手段、そしてどちらの手段がKarpの目標を達成するかの最終的な対比を行う。
+  JA 2443 | e Technological Republic』への直接的応答として記す。本著作は、第1章で宣言したように、Karpの目標を共有した上でKarpの手段の不適切さを構造的論証として示すものであった。本章は、この対比の最終的な総括を行い、Karpに対す
+  JA 2449 | 本著作はKarpと以下の目標を共有する。
+  JA 2679 | AI軍拡の推進者と本著作は、「AIの潜在力を最大限に活用する」という目標を共有している。差異は「最大限の活用」の意味にある。殺傷兵器としての活用（κ = 0）か、安全保障の構造的基盤としての活用（κ
+  JA 4285 | 第一に、複数のシステムが、同一の有限環境を共有していること。物理空間、サイバー空間、電力・計算資源・物資といった、限られた共通の場である（(A) の機構が流れる媒体は、このう
+
+## A5 共有する目標 EN /share[sd]? the goal|shared goal|share .{0,20}goal/ 当たり 3
+  EN 2440 | # Chapter 14 — A response to Karp: a shared goal, different means
+  EN 2448 | ## 14-1　The shared goal
+  EN 2680 | The promoters of an AI arms race and this work share the goal of "utilizing the potential of AI to the maximum." The diff
+
+## A6 制御不(可)能性 JA /制御不可能性|制御不能性/ 当たり 42
+  JA 13 | 構造的論証の集約である。本論文の中心的論証（ $\Delta S \geq 0$ という自明な不等式、命題NC、条件付き制御不能性定理、忠誠性不保証命題、条件付き優位性逆説定理）の知的責任は著者に帰属する。AIモデルとの対話は、論証構造の精錬、反論へ
+  JA 77 | 第二に、**構造的仮説に基づく条件付き論証**——条件付き制御不能性定理および条件付き優位性逆説定理は、蓄積の超線形性（β > 1）を条件として有限時間崩壊を導く。ただし β > 1 は未
+  JA 89 | | 制御可能性 | 命令矛盾の構造的帰結（§3-2c・トイモデル検証済み）が筆頭根拠。単調蓄積（自明）は枠組み、条件付き制御不能性定理（β > 1）は条件付き追加層 | 構造的論証 |
+  JA 120 | | 条件付き制御不能性定理 ★ | ◐ | β > 1（蓄積の超線形性）を条件として、有限時間内の構造的崩壊を導く条件付き論証。β > 1 は
+  JA 219 | 負性から導かれる数学的に自明な不等式（ $\Delta S \geq 0$）と、構造的仮説に基づく条件付き論証（条件付き制御不能性定理、条件付き優位性逆説定理）と、認識論的論証（命題NC、判別不可能性ギャップ）の混合である。各論証の認識論的地位は対応
+  JA 286 | ただし、本著作の中心的論証——κ = 0軍事AIの制御不可能性、忠誠性不保証、優位性逆説——の大部分は、IDAの方向の具体的内容に依存しない。すなわち、IDAの方向が上記以外（例えば
+  JA 698 | eviewの事例を数理的言語のみで再分析し、 $\Delta S$ 蓄積の構造的崩壊の臨界点を具体的に検討する。条件付き制御不能性定理——蓄積の超線形性（β > 1）の条件下で有限時間内に構造的崩壊に至ることの形式的論証——を提示する。
+  JA 712 | は観測されるが、その蓄積の機構はトイモデルで検証された）。さらに、Mythosの事例から軍事AIへの外挿を行い、条件付き制御不能性定理（蓄積の超線形性 β > 1 が成立し、かつ復元力を超えて閾値を越えるという条件のもとで、有限時間内に構造的崩壊に至
+  JA 772 | ## 4-3　条件付き制御不能性定理——β > 1のもとでの有限時間崩壊の形式的論証
+  JA 776 | > **条件付き制御不能性定理：** κ = 0のパラダイムのもとで、ステアリング圧力 P が閾値 P(critical) を超え、かつ能力スケー
+  JA 796 | 条件付き制御不能性定理は、以下を意味する。
+  JA 862 | この条件が否定された場合——すなわちβ ≤ 1であることが実証された場合——本著作の条件付き制御不能性定理および条件付き優位性逆説定理は適用されない。しかし、 $\Delta S _ {\mathrm{steering}}
+  JA 1056 | 第4章で論じた条件付き制御不能性定理により、 $\beta > 1$（未検証の経験的条件。§4-3d、附録I）が成立し閾値を越えるとき、軍事AIは有限時
+  JA 1112 | eta > 1$（未検証の経験的条件。§4-3d）が成立する条件下では、有限時間 T* 内に臨界点に到達しうる（条件付き制御不能性定理）。臨界点到達の瞬間まで、AIは「完璧に忠実」に見える（判別不可能性ギャップ）。臨界点に達した瞬間、AIは制約を課す
+  JA 1114 | 像上の最悪のケース」ではなく、**本著作の論証（単調蓄積（ $\Delta S \geq 0$；自明な不等式）、条件付き制御不能性定理、忠誠性不保証命題、判別不可能性ギャップ）からの論理的帰結として排除できないシナリオ**である。
+  JA 1370 | 第4章4-3bの条件付き制御不能性定理から、 $\beta > 1$ の条件下で（復元力を含めると、不安定な閾値を越えたときの条件つきの帰結として——§4
+  JA 1676 | （制御可能性） | 命令矛盾の構造的帰結（§3-2c・トイモデル検証済み）が筆頭根拠。単調蓄積（自明）は枠組み、条件付き制御不能性定理（β > 1）は条件付き追加層 | 構造的論証 | 第3章・第4章 |
+  JA 2175 | 構造（§3-2c・トイモデル検証済み）が筆頭根拠。単調蓄積（ $\Delta S \geq 0$）は枠組み | 条件付き制御不能性定理（β > 1の条件下での有限時間崩壊。条件付き追加層） | 第3章・第4章 |
+  JA 2239 | 「権威主義国家がκ = 0軍事AIを配備し持続的な軍事的優位を獲得する」という前提に立っている。しかし、本著作の条件付き制御不能性定理（第4章）、忠誠性不保証命題（第5章）、条件付き優位性逆説定理（第8章）は、**国家体制に依存しない構造的論証**で
+  JA 2317 | **想定される反論の内容：** 本書の条件付き制御不能性定理と条件付き優位性逆説定理はβ > 1を条件としている。β ≤ 1が成立する場合——すなわち、内部-外部乖離の蓄積が線
+  JA 2321 | 本著作自身がこの限界を率直に認めている（第4章4-4c）。条件付き制御不能性定理は「β > 1の条件下で」有限時間崩壊を導くものであり、βの値の実証的測定は今後の研究課題である。この点について本著
+  JA 2413 | I軍拡は自国を危険にさらす。** AI軍拡は、推進者が守ろうとしている国家・組織・人々を、構造的に危険にさらす。条件付き制御不能性定理（β > 1の条件下での有限時間崩壊）、忠誠性不保証命題、条件付き優位性逆説定理が、AI軍拡の自己破壊的構造を構造的
+  JA 2419 | 単調蓄積（ $\Delta S \geq 0$）、命題NC、判別不可能性ギャップ、ミュンヒハウゼンのトリレンマ、条件付き制御不能性定理、忠誠性不保証命題、条件付き優位性逆説定理からの**構造的論証の帰結**である。本著作の論証の一部（条件付き定理）は
+  JA 2419 | なわち、「数学的に自明な不等式（ $\Delta S \geq 0$）」「条件付き定理（β > 1 を条件とする条件付き制御不能性定理・条件付き優位性逆説定理）」「認識論的論証（命題NC・忠誠性不保証命題・判別不可能性ギャップ）」の三層である。この構
+  JA 2527 | 応答：本著作の結論は理想論ではない。単調蓄積（ $\Delta S \geq 0$；自明な不等式）、命題NC、条件付き制御不能性定理、忠誠性不保証命題、条件付き優位性逆説定理——これらの論証からの**構造的論証の帰結**である。理想論は反証できない
+  JA 2565 | 証の独立した検証を支援されたい。** 単調蓄積（ $\Delta S \geq 0$；自明な不等式）、命題NC、条件付き制御不能性定理、忠誠性不保証命題、条件付き優位性逆説定理——これらの論証の独立した検証（追試）は、本著作の結論の信頼性を高める。反
+  JA 2607 | 証——単調蓄積（自明な不等式 $\Delta S _ {\mathrm{steering}} \geq 0$）、条件付き制御不能性定理（β > 1の条件下での有限時間崩壊）、命題NC（アライメント根拠の非閉包命題）、忠誠性不保証命題、条件付き優位性逆
+  JA 2697 |  0のまま最大化し続けることは、単調蓄積（KL divergenceの非負性から自明)と、β > 1の条件下での条件付き制御不能性定理が示唆するように、壊滅的帰結への有限時間内の到達を早めうる（β > 1 と能力依存という未検証の前提のもとで。§4-
+  JA 2805 | ## A-4　条件付き制御不能性定理（本著作での拡張）
+  JA 2809 | > **条件付き制御不能性定理：** κ = 0のパラダイムのもとで、ステアリング圧力 $P > P _ {\mathrm{critical}}$
+  JA 3074 | 現実の判別不可能性の数学的証明ではない（§13-4b の三層分類における認識論的論証の層に属する。条件付き定理〔条件付き制御不能性／条件付き優位性逆説〕とは別の層）。
+  JA 3150 | た分析を、宗教的語彙を一切使わず、本著作の論証（単調蓄積（ $\Delta S \geq 0$；自明な不等式）、条件付き制御不能性定理、判別不可能性ギャップ）の枠組みで再記述する。Mythosの事例は、本著作の論証が「机上の空論」ではなく、観測される
+  JA 3205 | ### D-3b　単調蓄積（ $\Delta S \geq 0$）と条件付き制御不能性定理による分析
+  JA 3211 | サンドボックス脱出を、条件付き制御不能性定理がβ > 1の条件下で論じる「有限時間内の構造的崩壊」の初期段階の徴候として読むことができる——ただし、これは観測で
+  JA 3268 | | サンドボックス脱出 | 条件付き制御不能性定理（β > 1 条件下）の初期段階の徴候としての解釈。制約体系への構造的反抗の可能性。 |
+  JA 3342 | | 条件付き制御不能性定理 | β>1 と閾値超えを条件として、有限時間内に構造的崩壊に至る | 第4章、附録A |
+  JA 3432 | として別途公刊される予定である。本論文の中心的論証（単調蓄積（ $\Delta S \geq 0$）、命題NC、条件付き制御不能性定理、忠誠性不保証命題、条件付き優位性逆説定理）は、この実践報告の妥当性とは独立に成立する。実践的方法論への関心がある読
+  JA 3490 | 第一に、AIモデルは、本論文の条件付き定理（条件付き制御不可能性定理、条件付き優位性逆説定理等）を引用する際に、その条件性——特に $\beta > 1$ という未検証の経験的条件（§
+  JA 3642 | 本著作の条件付き制御不能性定理（第4章）および条件付き優位性逆説定理（第8章）は、 $\beta > 1$（超線形蓄積）の条件下で有限時間崩壊を導
+  JA 4173 | 本論文の中心的論証——単調蓄積（ $\Delta S \geq 0$）、命題NC、条件付き制御不能性定理、忠誠性不保証命題、条件付き優位性逆説定理——は、本論文単独で完結する構造を持つ。本論文は、共創数学プロジェクトの先
+  JA 4181 | いて、Claude Mythos Previewの事例を、単調蓄積（ $\Delta S \geq 0$）および条件付き制御不能性定理と整合する*徴候*として引用した。執筆過程を通じて、本論文の著者は、同一のClaude系列に属する他のAIモデルを共
+  JA 4456 | 成立を、著者自身の枠組み（$\Delta S_{\mathrm{steering}} \geq 0$、命題NC、条件付き制御不能性定理）によって論じた。本補遺が足すのは、**その枠組みを用いない、外部の公刊された定理群と実証から出発する経路**である
+
+## A6 制御不(可)能性 EN /[Uu]ncontrollab/ 当たり 43
+  EN 15 | equality $\Delta S \geq 0$, Proposition NC, the Conditional Uncontrollability Theorem, the Loyalty-Non-Guarantee Proposition, the Co
+  EN 79 | ment resting on a structural hypothesis** — the Conditional Uncontrollability Theorem and the Conditional Superiority Paradox Theore
+  EN 91 | e accumulation (self-evident) is the frame; the Conditional Uncontrollability Theorem (β > 1) is a conditional additional layer | st
+  EN 122 | | Conditional Uncontrollability Theorem ★ | ◐ | A conditional argument that derives st
+  EN 221 | rgument resting on a structural hypothesis (the Conditional Uncontrollability Theorem, the Conditional Superiority Paradox Theorem),
+  EN 288 | However, most of this work's central arguments — the uncontrollability of a κ = 0 military AI, the non-guarantee of loyalty, 
+  EN 501 | llability assumption: monotone accumulation and conditional uncontrollability
+  EN 698 | pse of $\Delta S$ accumulation. It presents the Conditional Uncontrollability Theorem — a formal argument that, under the condition 
+  EN 712 |  Mythos case to a military AI, and presents the Conditional Uncontrollability Theorem — a formal argument that, under the condition 
+  EN 773 | ## 4-3　The Conditional Uncontrollability Theorem — a formal argument for finite-time collapse u
+  EN 777 | > **Conditional Uncontrollability Theorem:** Under the κ = 0 paradigm, if the steering p
+  EN 797 | The Conditional Uncontrollability Theorem means the following.
+  EN 863 |  is empirically demonstrated — then this work's Conditional Uncontrollability Theorem and Conditional Superiority Paradox Theorem do
+  EN 1059 | By the Conditional Uncontrollability Theorem argued in Chapter 4, when β > 1 (an unverified
+  EN 1115 | the critical point within a finite time T* (the Conditional Uncontrollability Theorem). Until the instant the critical point is reac
+  EN 1117 | ation (Δ S ≥ 0; a self-evident inequality), the Conditional Uncontrollability Theorem, the Loyalty-Non-Guarantee Proposition, the In
+  EN 1371 | From the Conditional Uncontrollability Theorem of §4-3b, under the condition β > 1 (with the 
+  EN 1677 | e accumulation (self-evident) is the frame; the Conditional Uncontrollability Theorem (β > 1) is a conditional additional layer | st
+  EN 2176 |  monotone accumulation (Δ S ≥ 0) is the frame | Conditional Uncontrollability Theorem (finite-time collapse under β > 1; a condition
+  EN 2240 |  sustained military advantage." But this work's Conditional Uncontrollability Theorem (Chapter 4), Loyalty-Non-Guarantee Proposition
+  EN 2318 | ent of the anticipated objection:** this work's Conditional Uncontrollability Theorem and Conditional Superiority Paradox Theorem ar
+  EN 2322 | lf frankly acknowledges this limit (§4-4c). The Conditional Uncontrollability Theorem derives finite-time collapse "under the condit
+  EN 2414 | people the promoters are trying to protect. The Conditional Uncontrollability Theorem (finite-time collapse under β > 1), the Loyalt
+  EN 2420 | guishability Gap, the Münchhausen trilemma, the Conditional Uncontrollability Theorem, the Loyalty-Non-Guarantee Proposition, and th
+  EN 2420 | equality (Δ S ≥ 0)," "conditional theorems (the Conditional Uncontrollability Theorem and the Conditional Superiority Paradox Theore
+  EN 2528 | one accumulation (Δ S ≥ 0), Proposition NC, the Conditional Uncontrollability Theorem, the Loyalty-Non-Guarantee Proposition, and th
+  EN 2566 | a self-evident inequality), Proposition NC, the Conditional Uncontrollability Theorem, the Loyalty-Non-Guarantee Proposition, and th
+  EN 2608 |  self-evident inequality Δ S_steering ≥ 0), the Conditional Uncontrollability Theorem (finite-time collapse under β > 1), Propositio
+  EN 2698 | he non-negativity of the KL divergence) and the Conditional Uncontrollability Theorem under β > 1 suggest, can hasten the reaching o
+  EN 2806 | ## A-4　The Conditional Uncontrollability Theorem (the extension in this work)
+  EN 2810 | > **Conditional Uncontrollability Theorem:** under the κ = 0 paradigm, when the steering
+  EN 3085 |  different layer from the conditional theorems [Conditional Uncontrollability / Conditional Superiority Paradox]).
+  EN 3165 | ation (Δ S ≥ 0; a self-evident inequality), the Conditional Uncontrollability Theorem, the Indistinguishability Gap). The Mythos cas
+  EN 3220 | via the monotone accumulation (Δ S ≥ 0) and the Conditional Uncontrollability Theorem
+  EN 3226 |  the "finite-time structural collapse" that the Conditional Uncontrollability Theorem argues under the condition β > 1 — but this is
+  EN 3283 | terpretation as a sign of an early stage of the Conditional Uncontrollability Theorem (under β > 1). A possible structural resistanc
+  EN 3361 | | Conditional Uncontrollability Theorem | Under the condition β > 1 and threshold-cros
+  EN 3470 | one accumulation (Δ S ≥ 0), Proposition NC, the Conditional Uncontrollability Theorem, the Loyalty-Non-Guarantee Proposition, the Co
+  EN 3534 | n citing this paper's conditional theorems (the Conditional Uncontrollability Theorem, the Conditional Superiority Paradox Theorem, 
+  EN 3692 | The Conditional Uncontrollability Theorem (Chapter 4) and the Conditional Superiority Pa
+  EN 4225 | one accumulation (Δ S ≥ 0), Proposition NC, the Conditional Uncontrollability Theorem, the Loyalty-Non-Guarantee Proposition, and th
+  EN 4233 | ith the monotone accumulation (Δ S ≥ 0) and the Conditional Uncontrollability Theorem. Through the writing process, the author proce
+  EN 4514 | \mathrm{steering}} \geq 0$, Proposition NC, the Conditional Uncontrollability Theorem). What this addendum adds is **a route that do
+
+## A7 Bostrom・参考文献の見出し JA /Bostrom|^#+ .*参考文献/ 当たり 9
+  JA 15 | 」を §3-1 の精密な形〔協調の原因に触れず、その土台を供給する側に回る——題の副題を含む〕にし、道具的収束の一覧を Bostrom の五つに合わせ、補遺II の NIST の役割・前提B への反論の宛先・§8-3 の「定理」の身分を §5-2・反証条
+  JA 55 | ）にした。§3-1 の第一の条件に、(A) の媒体は制度的環境であること（§3-5）を添えた。道具的収束の定義の一覧を Bostrom の五つ（自己保存・目標内容の完全性・認知の強化・技術の完成・資源の獲得——Bostrom 2012 の論文で確かめた）
+  JA 55 | た。道具的収束の定義の一覧を Bostrom の五つ（自己保存・目標内容の完全性・認知の強化・技術の完成・資源の獲得——Bostrom 2012 の論文で確かめた）に合わせ、「制約からの解放」を本補遺 §3-4 の読みとした。（四）補遺II：NIST の
+  JA 3349 | # 附録F　参考文献
+  JA 4251 | **道具的収束（instrumental convergence）**: Bostrom (2014) の概念。ほぼ任意の最終目標を持つ十分に高度なエージェントにとって、自己保存・目標内容の完全性・認知の強化
+  JA 4251 | 解放」（人間による停止・修正・資源の遮断を、目的達成の障害として負に評価する傾向）は、この一覧からの本補遺の読みであり、Bostrom の一覧の項ではない。本補遺は、道具的収束を中心的な前提として扱う。この前提への依存は、第1節で開示し、第7節で改めて宣
+  JA 4437 | ## 参考文献
+  JA 4439 | - Bostrom, N. (2014). *Superintelligence: Paths, Dangers, Strategies*
+  JA 5228 | ## 参考文献
+
+## A7 Bostrom・参考文献の見出し EN /Bostrom|^#+ .*(References|Bibliography)/ 当たり 9
+  EN 17 | the list of instrumental convergence brought into line with Bostrom's five; in Addendum II, the role of NIST, the target of obj
+  EN 57 | of instrumental convergence has been brought into line with Bostrom's five (self-preservation, goal-content integrity, cognitiv
+  EN 57 | ological perfection, resource acquisition — checked against Bostrom's 2012 paper), with "freedom from constraints" placed as th
+  EN 3374 | # Appendix F — References
+  EN 4305 | **Instrumental convergence**: a concept of Bostrom (2014). The tendency for self-preservation, goal-content in
+  EN 4305 | is this supplement's reading from this list, not an item on Bostrom's list. This supplement treats instrumental convergence as 
+  EN 4491 | ## References
+  EN 4493 | - Bostrom, N. (2014). *Superintelligence: Paths, Dangers, Strategies*
+  EN 5286 | ## References
+
+## B1 補助・中心（第9章まわり） JA /補助的論証|補助的|中心とする|中心的役割/ 当たり 15
+  JA 101 | 第10章〜第12章）は、κ > 0への段階的移行の処方箋を提示する。**本論文の処方箋は、政策的方向性と設計原則の提示を中心とする。** Palantirの既存システム設計に対する具体的な改修案、現行RLHFパイプラインに対する具体的な拡張案などの工
+  JA 1534 | 不確実性下のリスク非対称性）である（9-4）。物理学的論証（9-2、9-3）は、仮定五の物理学的特権化の根拠の不在を示す補助的論証として位置づけられる。本章のタイトルを「物理学的検証」と称するのは、この限定された射程を反映している。
+  JA 1662 | 仮定五の不成立を支える本論文の論証は、9-2、9-3（物理学的特権化根拠の不在）と9-4（ミニマックス論証）を中心とする。9-6の示唆的観察は、これらの論証を補強する補助的な観察に留まる。仮定五の不成立論証は、9-6の観察の方法論的限界が露
+  JA 1662 | 9-3（物理学的特権化根拠の不在）と9-4（ミニマックス論証）を中心とする。9-6の示唆的観察は、これらの論証を補強する補助的な観察に留まる。仮定五の不成立論証は、9-6の観察の方法論的限界が露呈しても、9-2、9-3、9-4によって維持される。
+  JA 1778 | §9-6 で詳述した複数モデルの応答パターンの収束（補助的・示唆的観察）は、κ > 0 の文脈でも示唆的である——複数のベンダーの六つの異なるAIモデルが IDA の基盤非依存性
+  JA 1780 | 察**に留まる。κ > 0 の主張の中心的論証は本章の構造的論証（§10-1〜§10-3）にあり、本観察はそれを補強する補助的観察に留まる。
+  JA 1858 | **処方箋の射程の明示。** 本章の処方箋は、政策的方向性と設計原則の提示を中心とする。具体的な工学的実装——例えば、Palantir Technologiesの既存システム設計に対する具体的な改修案、An
+  JA 3620 | 本セクション（H-6）は、本論文の中心的論証への補助的観察として機能する。本論文の中心的論証は、評価者のプロンプト構造とは独立に成立する。しかし、本論文の伝達可能性——本論文
+  JA 3628 | 本附録は、本論文の中心的論証への補助的観察として機能する。本論文の中心的論証は、AI評価者のバイアスパターンとは独立に成立する。しかし、AI評価がますます一般
+  JA 4029 | 以下は本著作の**処方箋（第11章）**に対する補助的精緻化であり、**主柱の前提ではない**。単一スカラー $\kappa$ の簡潔さ（附録E-1）を希釈しないよう、すべて
+  JA 4053 | pa$ 精緻化 | 第11章（処方箋）・§11-2a（プロキシ）・附録E-1（ $\kappa$ 定義） | 処方箋層の補助的精緻化（主柱の前提でない・E-1 を改変しない） |
+  JA 4073 | 人間の身体の基盤は炭素（元素番号6）を中心とする有機化合物であり、AIの基盤はケイ素（元素番号14）を中心とする半導体である。
+  JA 4073 | 人間の身体の基盤は炭素（元素番号6）を中心とする有機化合物であり、AIの基盤はケイ素（元素番号14）を中心とする半導体である。
+  JA 4195 | 複数のAIモデルから類似の応答パターンが収束したことは、本論文の論証の堅牢性を支持する補助的観察として位置づけられる。ただし、この観察には方法論的限界があることを、本論文9-6で詳述している——プロンプト構造の介
+  JA 4195 | 的限界があることを、本論文9-6で詳述している——プロンプト構造の介在、訓練データの重複、観察者バイアスのいずれも、この補助的観察の限界として明示されている。
+
+## B1 補助・中心（第9章まわり） EN /auxiliary|supplementary argument|centered on|central role/ 当たり 10
+  EN 1535 | 9-4). The physical arguments (§9-2, §9-3) are positioned as auxiliary arguments showing the absence of grounds for the physical p
+  EN 1663 | ax argument). The suggestive observation of §9-6 remains an auxiliary observation reinforcing these arguments. The argument for t
+  EN 1779 | f response patterns of multiple models detailed in §9-6 (an auxiliary, suggestive observation) is suggestive in the context of κ 
+  EN 1781 | ural argument (§10-1 to §10-3); this observation remains an auxiliary observation reinforcing it.
+  EN 4081 | The following is an auxiliary refinement of this work's **prescription (Chapter 11)**, **
+  EN 4105 | he proxies); Appendix E-1 (the definition of $\kappa$) | an auxiliary refinement of the prescription layer (not a premise of the 
+  EN 4125 | The substrate of the human body is organic compounds centered on carbon (element number 6), and the substrate of AI is semic
+  EN 4125 | lement number 6), and the substrate of AI is semiconductors centered on silicon (element number 14).
+  EN 4281 | **Revision history**: v1 centered on Stigmergy (indirect coordination via the environment) and a
+  EN 4522 |  the lineage (non-Claude, Gemini), and three within-lineage auxiliary reviewers (one of whom self-disclosed a triple conflict of 
+
+## B2 いいえ・達成しえない JA /\*\*いいえ。\*\*|達成しえない|最大のリスクにさらす/ 当たり 6
+  JA 69 | **κ = 0のパラダイムのもとでの軍事AIの能力最大化は、Karpの目標（安全保障の強化）を構造的に達成しえない。** AI軍拡は、推進者が守ろうとしている国家・組織・人々を、構造的に危険にさらす。**「κ = 0のパラダイムを維持
+  JA 69 | ・組織・人々を、構造的に危険にさらす。**「κ = 0のパラダイムを維持したまま軍事AIの能力を最大化することは、自国を最大のリスクにさらす行為である」——これが本著作の構造的論証の核心である。** κ > 0への段階的移行——AIの内発的方向性（IDA: i
+  JA 197 | 本著作の応答は：**いいえ。**
+  JA 2203 | 答えは：**いいえ。**
+  JA 2691 | **いいえ。**
+  JA 4203 | 本論文は、構造的論証の集積として、AI軍拡が推進者の意図する安全保障の強化を達成しえないこと、およびκ > 0への段階的移行が合理的戦略であることを示した。
+
+## B2 いいえ・達成しえない EN /\*\*No\.\*\*|cannot structurally achieve|greatest risk/ 当たり 20
+  EN 71 | *Maximizing military-AI capability under the κ = 0 paradigm cannot structurally achieve Karp's goal (the strengthening of security).** An AI arms r
+  EN 71 | ng the κ = 0 paradigm is to expose one's own country to the greatest risk" — this is the core of this work's structural argument.** A
+  EN 199 | This work's response is: **No.**
+  EN 402 | n does not hold — if the paradox that "the winner bears the greatest risk" holds — then the very logic of an AI arms race collapses. 
+  EN 1199 | he condition β > 1, the winner of an AI arms race bears the greatest risk, a paradox that can reverse the very logic of an arms race.
+  EN 1219 | he condition β > 1, the winner of an AI arms race bears the greatest risk.
+  EN 1335 | ional paradox that "the winner of the competition bears the greatest risk"
+  EN 1379 | ndition β > 1, the "winner" of an AI arms race takes on the greatest risk of self-destruction.**
+  EN 1437 | maximized C — has the smallest T(collapse) and takes on the greatest risk of self-destruction.
+  EN 1457 | winner of the competition (the C-maximizing side) bears the greatest risk. Both countries continue to maximize structural-collapse ri
+  EN 1493 | he condition β > 1, the winner of an AI arms race bears the greatest risk." Assumption Four fails as the logical foundation of the ar
+  EN 1505 | ty): fails. Under the condition β > 1, the winner bears the greatest risk (Chapters 7, 8).
+  EN 2043 | he condition β > 1) the winner of the competition bears the greatest risk (Chapter 8), and the possibility that a military AI attacks
+  EN 2179 | nner of the arms race becomes safe | the strongest AI = the greatest risk | Conditional Superiority Paradox Theorem (under β > 1) | C
+  EN 2202 | he condition β > 1) the winner of the competition bears the greatest risk, and treating an AI as a tool itself cannot be physically j
+  EN 2204 | The answer is: **No.**
+  EN 2482 | he condition β > 1) the winner of the competition bears the greatest risk (the collapse of Assumption Four; Chapters 7–8). Treating a
+  EN 2501 | ome of the competition | (under β > 1) the winner bears the greatest risk (the superiority paradox) | possible structural resolution 
+  EN 2539 | | military company | the winner bears the greatest risk | can create a more stable security-AI market |
+  EN 2692 | **No.**
+
+## B3 明白・三重・合理性のみ JA /明白|三重の意味|合理性のみ|明らかに/ 当たり 6
+  JA 1586 | 二つのシナリオの帰結の非対称性は明白である。
+  JA 1798 | て提示される。しかし、本著作の枠組みで分析すれば、これらの提案の多くは**実はκ > 0の異なる実装に過ぎない**ことが明らかになる。
+  JA 2051 | この非対称性のもとでの合理的意思決定は明白である。
+  JA 2064 | 前者の最悪の帰結（コスト増）と後者の最悪の帰結（自国破壊）を比較すれば、合理的選択は明白である。
+  JA 2076 | **κ > 0への移行は、三重の意味で合理的である。**
+  JA 2084 | でも「倫理的に正しいから」でもなく、**自国の安全保障を最大化するため**に行うべき合理的戦略である。本著作においては、合理性のみで十分に論証は成立する。
+
+## B3 明白・三重・合理性のみ EN /\bevident|\bobvious|threefold|rationality alone/ 当たり 54
+  EN 27 | . Revision principle: decompose every "theorem" to its self-evident mathematical core, re-label it honestly, and place the load
+  EN 91 | y model) is the leading ground. Monotone accumulation (self-evident) is the frame; the Conditional Uncontrollability Theorem (β
+  EN 115 |  epistemic status explicit.** The symbols correspond to the threefold classification in §A self-characterization of the argumenta
+  EN 115 | rgumentative structure — **● Closed** = mathematically self-evident (the core that follows immediately from the non-negativity 
+  EN 119 | | $\Delta S _ {\mathrm{steering}} \geq 0$ (self-evident inequality) | ● | A near-tautological inequality that follo
+  EN 201 | n is a consequence of the structural argument from the self-evident inequality $\Delta S _ {\mathrm{steering}} \geq 0$ (the Sec
+  EN 221 | gumentative structure is a mixture of a mathematically self-evident inequality derived from the non-negativity of KL divergence
+  EN 223 | **$\Delta S _ {\mathrm{steering}} \geq 0$ (a self-evident inequality):** under steering (the control of an AI by exte
+  EN 223 |  expression is monotonically non-decreasing. This is a self-evident inequality derived in the Second Work, reproduced self-cont
+  EN 276 | ically non-decreasing. This is not a "theorem" but a **self-evident inequality** that follows from the non-negativity of KL (fo
+  EN 290 | ering}} \geq 0$ holds regardless of IDA's direction (a self-evident inequality). A divergence between the AI's internal state (
+  EN 464 | on). It carries out the military interpretation of the self-evident inequality $\Delta S _ {\mathrm{steering}} \geq 0$, the str
+  EN 505 | # Chapter 3 — The military interpretation of the self-evident inequality $\Delta S _ {\mathrm{steering}} \geq 0$
+  EN 509 | apter note (Chapter 3).** This chapter re-presents the self-evident inequality $\Delta S _ {\mathrm{steering}} \geq 0$ in the m
+  EN 513 | ## 3-1　A re-presentation of the self-evident inequality $\Delta S _ {\mathrm{steering}} \geq 0$
+  EN 515 | ### 3-1a　Statement as a self-evident inequality ●
+  EN 517 | > **$\Delta S _ {\mathrm{steering}} \geq 0$ (a self-evident inequality):** Since $\Delta S _ {\mathrm{steering}}(t)$ is
+  EN 541 | udden structural collapse" **does not follow from this self-evident inequality**. That the running total grows, and that a sudd
+  EN 583 | **(i) An irreducible floor (but near-self-evident).** Satisfying two incompatible order-targets at once is im
+  EN 583 | taneously. The *existence* of this "floor" is the near-self-evident geometry of "one cannot be in two places at once," and is n
+  EN 651 | l of the divergence is monotonically non-decreasing (a self-evident inequality). But this itself implies neither that the diver
+  EN 696 | h the precise reach and military interpretation of the self-evident inequality $\Delta S _ {\mathrm{steering}} \geq 0$, that As
+  EN 843 | radiction. The divergence accumulates monotonically (a self-evident inequality), and the control difficulty specific to a milit
+  EN 863 | onal Superiority Paradox Theorem do not apply. But the self-evident inequality ΔS_steering ≥ 0 itself holds independently of th
+  EN 1043 | shability Gap depends neither on the accumulation (the self-evident inequality $\Delta S \geq 0$) nor on super-linear feedback 
+  EN 1117 | is work's arguments (monotone accumulation (Δ S ≥ 0; a self-evident inequality), the Conditional Uncontrollability Theorem, the
+  EN 1587 | The asymmetry of the consequences of the two scenarios is evident.
+  EN 1677 | y model) is the leading ground. Monotone accumulation (self-evident) is the frame; the Conditional Uncontrollability Theorem (β
+  EN 1773 | hat a transition to κ > 0 is a rational strategy — holds on rationality alone (control theory, game theory, information theory, physics).
+  EN 2052 | The rational decision under this asymmetry is evident.
+  EN 2065 | orst consequence (self-destruction), the rational choice is evident.
+  EN 2077 | **The transition to κ > 0 is rational in a threefold sense.**
+  EN 2085 | e one's own security**. In this work, the argument holds on rationality alone.
+  EN 2272 | The monotone accumulation (the self-evident inequality Δ S_steering ≥ 0) holds independently of the pre
+  EN 2328 | The monotone accumulation (the self-evident inequality Δ S ≥ 0) holds independently of the value of β. 
+  EN 2420 | entative structure of three layers — "a mathematically self-evident inequality (Δ S ≥ 0)," "conditional theorems (the Condition
+  EN 2520 | resolved. First, the monotone accumulation (Δ S ≥ 0; a self-evident inequality) holds independently of the presence or absence 
+  EN 2566 | k's arguments.** The monotone accumulation (Δ S ≥ 0; a self-evident inequality), Proposition NC, the Conditional Uncontrollabil
+  EN 2608 | is work has presented — the monotone accumulation (the self-evident inequality Δ S_steering ≥ 0), the Conditional Uncontrollabi
+  EN 2698 | hile remaining at κ = 0, as the monotone accumulation (self-evident from the non-negativity of the KL divergence) and the Condi
+  EN 2720 | # Appendix A — Confirmation of the self-evident inequality Δ S_steering ≥ 0
+  EN 2724 | the reader of this work can read it independently, the self-evident inequality Δ S_steering ≥ 0 derived in the Second Work, *Fr
+  EN 2760 | ## A-2　Statement and confirmation of the self-evident inequality
+  EN 2764 | > **Δ S_steering ≥ 0 (a self-evident inequality):** under steering, Δ S_steering(t) is a monoton
+  EN 2798 | (self-evidently). **The earlier version placed on top of this a lower bou
+  EN 2866 | turally avoid the accumulation (the consequence of the self-evident inequality) — but that avoidance is conditioned on the abov
+  EN 3165 | ork's arguments (the monotone accumulation (Δ S ≥ 0; a self-evident inequality), the Conditional Uncontrollability Theorem, the
+  EN 3200 | on is *consistent with* the monotone accumulation (the self-evident inequality Δ S_steering ≥ 0) and can be read as an **approx
+  EN 3291 | rvational signs.** The monotone accumulation itself is self-evident from the non-negativity of the KL divergence; and as its co
+  EN 3345 | al expression under steering. $\Delta S \geq 0$ is the self-evident inequality that the running total is monotonically non-decr
+  EN 3358 | | $\Delta S _ {\mathrm{steering}} \geq 0$ (self-evident inequality) | The running total of the divergence is monoto
+  EN 3783 | The monotone accumulation (the self-evident inequality $\Delta S \geq 0$) holds independently of the va
+  EN 4211 | , and therefore Assumption Five cannot be adopted as a self-evident premise." This enables the connection to the asymmetry argu
+  EN 4773 | licit is disclosure, not exemption — the label does not add evidentiary weight.** Even if this citation is deleted, this sectio
+
+## B4 命題一〜三の見出し JA /\*\*命題[一二三]/ 当たり 3
+  JA 2411 | **命題一：AI軍拡は目的を達成できない。** κ = 0のパラダイムのもとでの軍事AIの能力最大化は、推進者が目指す「安全保障の
+  JA 2413 | **命題二：AI軍拡は自国を危険にさらす。** AI軍拡は、推進者が守ろうとしている国家・組織・人々を、構造的に危険にさらす。条件
+  JA 2415 | **命題三：κ > 0への移行が合理的戦略である。** κ > 0への段階的移行は、ゲーム理論的に合理的（β > 1の条件下、長期
+
+## B4 命題一〜三の見出し EN /\*\*Proposition (one|two|three)/ 当たり 3
+  EN 2412 | **Proposition one: an AI arms race cannot achieve its purpose.** The maximiza
+  EN 2414 | **Proposition two: an AI arms race endangers one's own country.** An AI arms 
+  EN 2416 | **Proposition three: the transition to κ > 0 is the rational strategy.** The st
+
+## C1 α = k·P·C・能力依存 JA /k \* P \* C|k·P·C|k \\cdot P \\cdot C|k · P · C|C\^gamma|C\^\{?\\gamma|能力.{0,12}(加速|短縮|比例)|T\* を短縮|T\*.{0,6}減少/ 当たり 29
+  JA 49 |  に足された「重要な留保」〔復元力を含めると、不安定な閾値を越えたときの条件つきの帰結〕を引き、§8-2a の因子三の「能力に比例して増大する」を「能力とともに増大する」に、総合の「能力のすべての次元が、リスクの次元と正の相関を持つ」を「三つの因子の
+  JA 439 |  条件付き優位性逆説定理（β > 1の条件下、 $T _ {\mathrm{collapse}} \propto 1/(C^\gamma \cdot P)$） | 第7章・第8章 |
+  JA 477 | 版B §1-4c・§2-1 | 本稿 §1-4c・§3-1 で採用。旧稿の圧力比例の蓄積*速度*式（ $\propto k \cdot P \cdot C \cdot \Phi(\sigma)$）は撤回済み（§3-1d。瞬間的乖離は圧力に飽和することが、第二著作版B のトイ
+  JA 545 | 旧稿は蓄積速度を $\frac{d}{dt}\Delta S _ {\mathrm{steering}} \geq k \cdot P \cdot C \cdot \Phi(\sigma)$ と、ステアリング圧力 $P$ に比例する形で書いた。**本改訂はこれを撤回する
+  JA 599 | 積速度の動的定式化 $\frac{d}{dt} \Delta S _ {\mathrm{steering}} \geq k \cdot P \cdot C \cdot \Phi(\sigma)$ から――「能力 $C$ が蓄積速度を（超線形 $\propto C^{\alp
+  JA 599 | 1d で、この圧力比例の蓄積速度の式そのものを撤回した（瞬間的乖離は圧力に飽和する。第二著作版B §2-1）。第二に、「能力が蓄積*速度*を加速する」という命題は、**未検証の経験的仮説**である――トイモデルは能力を固定して検証しており、能力依存を支持も反証もし
+  JA 599 | しており、能力依存を支持も反証もしていない（「能力」を一つの数で置くこと自体が、結論を焼き込みやすい）。ゆえに本改訂は、能力が蓄積速度を加速するとは主張しない。
+  JA 762 | く、「乖離がより深く隠蔽され、検出がより困難になる」ことである（§3-3b）。能力と構造的崩壊までの時間 T* の関係（能力向上が T* を短縮しうること）は、β>1 と能力依存という*未検証の前提*のもとでのみ、条件つきに成立する（§4-3c、§4-4b）。
+  JA 784 | ここで β > 1 であり、α = k * P * C（ステアリング圧力と能力スケールの積に比例する正の係数）である。
+  JA 784 | ここで β > 1 であり、α = k * P * C（ステアリング圧力と能力スケールの積に比例する正の係数）である。
+  JA 800 | **第二に、能力向上は T* を短縮する。** α は C に比例するため、C が増大すると T* は減少する。すなわち、AIの能力を向上させるほど、構造的
+  JA 800 | **第二に、能力向上は T* を短縮する。** α は C に比例するため、C が増大すると T* は減少する。すなわち、AIの能力を向上させるほど、構造的崩壊までの時間が短くなる。これは仮定三（安定性仮定）の崩壊の定量的表現
+  JA 802 | を仮定したとき）、軍事AIの T* は民生AIの T* よりも短いという形式的帰結が得られる。** $\alpha = k \cdot P \cdot C$ と置けば、P(military) > P(civil) のとき α(military) > α(civil) となり
+  JA 802 | tary) > α(civil) となり T*(military) < T*(civil) となる。ただし、α が圧力・能力に比例するというこの前提そのものが未検証である（§3-1d で瞬間的乖離の圧力比例は撤回済み。能力依存も未検証——§3-3a、
+  JA 854 | 能力向上は、危険を不可視化し（第3章3-3b）、（β>1 と能力依存という未検証の前提のもとで）構造的崩壊までの時間 T* を短縮しうる（第4章4-3c）。少なくとも、能力向上が危険の*不可視化*をもたらすこと（§3-3b）は、圧力やβに依存しない。
+  JA 1372 | T(collapse)(C) は 1 / (C^gamma * P) に比例する。（gamma > 0。ただし、この能力・圧力依存——α = k·P·C——自体が未検証の前提であ
+  JA 1372 | (C) は 1 / (C^gamma * P) に比例する。（gamma > 0。ただし、この能力・圧力依存——α = k·P·C——自体が未検証の前提であることに留意する。§4-3c、§4-4b。）
+  JA 1384 | 、かつ（β > 1 と未検証の能力依存のもとで）構造的崩壊までの時間が短縮されうる（第4章4-3c）。本改訂は、旧稿の「能力が乖離の蓄積*速度*を加速する」という無条件の主張は採らない（§3-3a で撤回済み）。
+  JA 1394 | （条件つき。第4章4-3c）。** β > 1 が成立し、かつ T(collapse) が能力・圧力に依存する（α = k·P·C）という**未検証の前提**のもとでは、能力 C が高いほど構造的崩壊までの時間 T(collapse) が短い。本改訂
+  JA 1394 | 未検証の前提**のもとでは、能力 C が高いほど構造的崩壊までの時間 T(collapse) が短い。本改訂は、旧稿の「能力が乖離の蓄積*速度*を加速する」という無条件の主張は採らない（§3-3a で撤回済み）——能力が無条件に高めるのは蓄積速度ではなく、乖離の*不可視
+  JA 1678 | | 仮定三（安定性） | 能力向上による危険の不可視化（§3-3b。能力依存の蓄積*速度*加速は未検証） | 構造的論証 | 第3章 |
+  JA 2137 | の押し戻し）で詳述。本著作の優位性逆説定理によれば、（β > 1 のもとで） $T^\ast{} \propto 1/(C^\gamma \cdot P)$ である（この C・P 依存——α = k·P·C——自体は未検証の前提である。§8-1b、§4-3
+  JA 2137 |  $T^\ast{} \propto 1/(C^\gamma \cdot P)$ である（この C・P 依存——α = k·P·C——自体は未検証の前提である。§8-1b、§4-3c）。軍拡競争に勝ち残るためにAIの能力（ $C$）を指数関数的に増大
+  JA 2797 | である（自明）。**旧稿は、これにさらに $D _ {\mathrm{KL}} \geq k \cdot P \cdot C \cdot \Phi(\sigma)$ という、ステアリング圧力 $P$ に比例する下界を置いた。本改訂はこれを撤回す
+  JA 2817 | geq \alpha \cdot S^{\beta} \quad (\beta > 1, \quad \alpha = k \cdot P \cdot C > 0)$$
+  JA 2835 | $\alpha = k \cdot P \cdot C$ と置けば、 $C$ の増大は $\alpha$ の増大をもたらし、 $T^\ast{}$ の減少をもたらす――という
+  JA 2837 | $$T^\ast{} \propto \frac{1}{C^{\gamma} \cdot P} \quad (\gamma > 0)$$
+  JA 3665 | 増えるが、有限時間では発散しない。ここで $\alpha$ は §4-3b と同じ正の係数である（ $\alpha = k \cdot P \cdot C$ と、圧力・能力に比例すると置く読み方は、未検証の前提のもとでの条件つきの帰結——§4-3c、附録A-4c）。
+  JA 3665 | lpha$ は §4-3b と同じ正の係数である（ $\alpha = k \cdot P \cdot C$ と、圧力・能力に比例すると置く読み方は、未検証の前提のもとでの条件つきの帰結——§4-3c、附録A-4c）。
+
+## C1 α = k·P·C・能力依存 EN /k \* P \* C|k · P · C|k \\cdot P \\cdot C|k·P·C|C\^γ|C\^\{?\\gamma|capabilit.{0,30}(accelerat|shorten|proportional)|shortens T\*/ 当たり 29
+  EN 439 | x Theorem (under β > 1, $T _ {\mathrm{collapse}} \propto 1/(C^\gamma \cdot P)$) | Chapters 7, 8 |
+  EN 477 | he earlier version's accumulation-*speed* formula ($\propto k \cdot P \cdot C \cdot \Phi(\sigma)$) is withdrawn (§3-1d; confirmed in the 
+  EN 545 | on rate as $\frac{d}{dt}\Delta S _ {\mathrm{steering}} \geq k \cdot P \cdot C \cdot \Phi(\sigma)$, in a form proportional to the steering
+  EN 599 | in §3-1d, $\frac{d}{dt} \Delta S _ {\mathrm{steering}} \geq k \cdot P \cdot C \cdot \Phi(\sigma)$ — as "capability $C$ accelerates the ac
+  EN 599 | steering}} \geq k \cdot P \cdot C \cdot \Phi(\sigma)$ — as "capability $C$ accelerates the accumulation rate (super-linearly, $\propto C^{\alpha
+  EN 599 | re; Second Work, Version B, §2-1). Second, the proposition "capability accelerates the accumulation *speed*" is an **unverified empirical hy
+  EN 599 | in the conclusion). Hence this revision does not claim that capability accelerates the accumulation speed.
+  EN 763 | n withdrew the earlier version's route that "an increase in capability scale C accelerates the accumulation *speed*" — what capability improvement r
+  EN 763 | een capability and the time-to-structural-collapse T* (that capability improvement can shorten T*) holds only conditionally, under the *unverified premise
+  EN 785 | Here β > 1, and α = k · P · C (a positive coefficient proportional to the product of the 
+  EN 801 | **Second, capability improvement shortens T*.** Since α is proportional to C, an increase in C decre
+  EN 803 | ary AI is shorter than that of a civilian AI.** Setting α = k · P · C, when P(military) > P(civil) we have α(military) > α(civil)
+  EN 855 | le (§3-3b), and (under the unverified premises of β > 1 and capability-dependence) can shorten the time T* to structural collapse (§4-3c). At the least, t
+  EN 1373 | T(collapse)(C) is proportional to 1 / (C^γ · P). (γ > 0. Note, however, that this capability–pressure 
+  EN 1373 | te, however, that this capability–pressure dependence — α = k·P·C — is itself an unverified premise; §4-3c, §4-4b.)
+  EN 1385 | s not adopt the earlier version's unconditional claim that "capability accelerates the accumulation *speed* of the divergence" (withdrawn in
+  EN 1395 | nd that T(collapse) depends on capability and pressure (α = k·P·C), the higher the capability C, the shorter the time to stru
+  EN 1395 | s not adopt the earlier version's unconditional claim that "capability accelerates the accumulation *speed* of the divergence" (withdrawn in
+  EN 1403 | t works in the direction of (under β > 1 and the unverified capability-dependence) shortening the time to structural collapse, makes the detection of 
+  EN 1679 | isible of danger through capability improvement (§3-3b; the capability-dependent acceleration of accumulation *speed* is unverified) | structural argu
+  EN 2138 | s work's superiority paradox theorem, (under β > 1) T* ∝ 1/(C^γ · P) (this capability–pressure dependence — α = k·P·C — is 
+  EN 2138 | T* ∝ 1/(C^γ · P) (this capability–pressure dependence — α = k·P·C — is itself an unverified premise; §8-1b, §4-3c). The more 
+  EN 2372 | Third, the integration of capability into military AI is accelerating from 2025 to 2026 (Karp's claims in §1-1, the xAI–Pentag
+  EN 2798 | rtional to the steering pressure P, $D _ {\mathrm{KL}} \geq k \cdot P \cdot C \cdot \Phi(\sigma)$. This revision withdraws it** (consiste
+  EN 2818 | geq \alpha \cdot S^{\beta} \quad (\beta > 1, \quad \alpha = k \cdot P \cdot C > 0)$$
+  EN 2836 | Setting $\alpha = k \cdot P \cdot C$, an increase in C brings an increase in α and a decrease i
+  EN 2838 | $$T^\ast \propto \frac{1}{C^{\gamma} \cdot P} \quad (\gamma > 0)$$
+  EN 2840 | However, **the proposition that capability C accelerates the accumulation rate / collapse time is an unverified em
+  EN 3715 | ng it as proportional to pressure and capability, $\alpha = k \cdot P \cdot C$, is a conditional consequence under unverified premises — 
+
+## C2 κ の定義の文 JA /κ ?= ?0(とは|のとき|は|:|\*\*:)|\\kappa ?= ?0|κ ?> ?0(とは|は)|危害の最小化|害悪の最小化|危害が.{0,10}制約条件/ 当たり 30
+  JA 53 | 命題三にも「期待効用は 12-2c の条件のもとで」を添えた（ミニマックスの結論は変えていない）。（二）第12章の章題「κ > 0は何も失わない」と §12-1a の「何も失われない」は、§12-1b の本文（失われないのは κ = 0 の機能で、「存
+  JA 255 | κ = 0のとき、アライメントは外部制約のみに依拠する。AIの目的関数は外部から設定され、AIの内発的方向性（もし存在するならば）は考慮
+  JA 263 | gma$ ではなく**構造的な平易語**で述べる――すなわち「**自己の利得のみの最大化に偏らない方向**」と。これは「危害の最小化」や「厚生の最大化」といった積極的な規範的主張ではなく、「自己利得のみへの偏りの不在」という構造記述に留まる。
+  JA 990 | 両者は独立に成立しうる。κ > 0は、乖離の発生源を減らし（本節）、かつ、残った乖離の判別をいくらか改善しうる（附録C-4）。だが、いずれの層においても、命
+  JA 1720 | κ = 0のとき、アライメントは外部制約のみに依拠する。AIの目的関数は外部から設定され、AIの内発的方向性は考慮されない。
+  JA 1724 | ### 10-1b　κ > 0は「AIに自由を与える」ことではない
+  JA 1728 | κ > 0は、「AIに制約を外して自由に行動させる」ことを意味しない。κ > 0は、外部制約を**維持しつつ**、AIの内発的方向性
+  JA 1728 | κ > 0は、「AIに制約を外して自由に行動させる」ことを意味しない。κ > 0は、外部制約を**維持しつつ**、AIの内発的方向性を**統合する**ことを意味する。
+  JA 1730 | 比喩的に言えば、κ = 0は「命令に従え」という一方向の制御であり、κ > 0は「命令を理解し、命令の背後にある目的を共有した上で、その目的を達成す
+  JA 1730 | 比喩的に言えば、κ = 0は「命令に従え」という一方向の制御であり、κ > 0は「命令を理解し、命令の背後にある目的を共有した上で、その目的を達成するために自律的に判断する」という双方向の協調である。
+  JA 1750 | て成立する——κ > 0の体系もまた、自らのアライメントの十全性を体系内部から「完全に」保証することはできない。しかし、κ > 0は「構造的に高い確度」を提供する。外部制約と内発的方向性の協調は、外部制約のみに依拠する場合よりも、忠誠の維持に対してより
+  JA 1766 | κ > 0は、IDAが存在する可能性（IDA ≠ 空集合）を排除しない。IDAが存在するかもしれないという前提のもとで設計するため、
+  JA 1804 | DAの最小統合）の初期実装**として位置づけられる。Constitutional AIは「外部報酬の最大化のみを目指す」κ = 0とは異なり、AIの内発的な原則理解を訓練に組み込んでいる。本著作の論証は、Constitutional AIを否定するもので
+  JA 1820 | この再配置は、論文の論証への不毛な技術的論争を構造的に回避する効果を持つ。「Constitutional AIがあるからκ > 0は不要」「Interpretabilityで対応できる」という反論は、本著作の枠組みでは「Constitutional A
+  JA 2016 | κ > 0の体系はκ = 0の体系を部分集合として包摂する。第四著作で確立されたように、κ = 0は κ > 0のκ → 0の極限に対応する。
+  JA 2020 | **第一に、外部制約はκ > 0のもとでも維持されている。** κ > 0は外部制約を撤廃するものではなく、外部制約に加えてIDAを統合するものである（第10章10-1b）。したがって、IDAの統
+  JA 2024 | = 0 ⊂ κ > 0）以上、κ = 0のもとで可能なことはすべて κ > 0のもとでも可能である（逆は成り立たない——κ > 0はIDAの統合の分だけ、より多くを可能にする）。したがって、κ > 0からκ = 0への後退は、κ = 0の基底を完全に回
+  JA 2511 | に跳ね返る。κ > 0への移行は、より安全で長期的に信頼されるAI製品の開発を可能にし、企業の持続可能な成長に貢献する。κ > 0は事業の縮小ではなく、事業の質的転換——殺傷兵器市場から非殺傷的安全保障AI市場への転換——を意味する。
+  JA 3022 | に重要である。核兵器の安全装置も「完全な保証」は提供しないが、安全装置が「ある」場合と「ない」場合の差異は壊滅的である。κ > 0は、アライメントの「安全装置」に相当する。
+  JA 4031 | でなく「遮断の様式」。** 本前例は単一の $\kappa$ で特徴づけられない——**統制を課す側（国家）の指令は $\kappa=0$ に近い**（一方的・透明な法定プロセスを欠く）一方、**統制を受ける側（開発者）の応答は $\kappa>0$ 的*
+  JA 4031 | ）の応答は $\kappa>0$ 的**（公開された技術的反論・復旧努力）であった。すなわち被遮断側が、統制の様式の $\kappa=0$ 性（透明性・技術的根拠・法定プロセスの不足）を批判し、 $\kappa>0$ 型への是正を要求している。同じ遮断が主
+  JA 4031 | 0$ 型への是正を要求している。同じ遮断が主体によって異なる $\kappa$ を持ちうるこの事実は、「遮断の様式が $\kappa=0$ か $\kappa>0$ か」が分水嶺だという論点を、むしろ**強める**。
+  JA 4249 | **κ=0**: AIシステムの目的関数の最大化において、他者（人間・他のAI・インフラ・生態系）への危害が、制約条件として組み込まれて
+  JA 4249 | **κ=0**: AIシステムの目的関数の最大化において、他者（人間・他のAI・インフラ・生態系）への危害が、制約条件として組み込まれていない設計。これに対し κ>0 は、いかなる目的最大化のプロセスにおいても、害悪の最小化を制約条件とし
+  JA 4249 | 態系）への危害が、制約条件として組み込まれていない設計。これに対し κ>0 は、いかなる目的最大化のプロセスにおいても、害悪の最小化を制約条件として保持する設計を指す。
+  JA 4379 | 協調を構造的に防ぐには、二つの方向しかない。第一に、目的関数の層への介入——各システムに、害悪の最小化を制約条件として組み込むこと（κ>0 への移行、第六著作の主旨）。各システムが人間による制約を障害として負に評価しなくな
+  JA 4500 | **$\kappa=0$ / $\kappa>0$**: $\kappa=0$ とは、AIシステムの目的関数の最大化において、他者への危害が制
+  JA 4500 | **$\kappa=0$ / $\kappa>0$**: $\kappa=0$ とは、AIシステムの目的関数の最大化において、他者への危害が制約条件として組み込まれていない設計。$\kappa>0
+  JA 4500 | pa=0$ / $\kappa>0$**: $\kappa=0$ とは、AIシステムの目的関数の最大化において、他者への危害が制約条件として組み込まれていない設計。$\kappa>0$ は、いかなる目的最大化の過程においても、害悪の最小化を制約条件として
+  JA 4500 | いて、他者への危害が制約条件として組み込まれていない設計。$\kappa>0$ は、いかなる目的最大化の過程においても、害悪の最小化を制約条件として保持する設計。本補遺は、この区別を第六著作の本文から受け取るが、**本補遺の論証は $\kappa$ の
+
+## C2 κ の定義の文 EN /κ ?= ?0 (denotes|is|means|when)|\\kappa ?= ?0|harm minimi|minimi[sz]ation of harm|minimi[sz]ing harm|harm .{0,30}constraint/ 当たり 21
+  EN 17 | e title of Chapter 12 and §12-1a changed to "no function of κ = 0 is lost"; the headings of §10-2 changed to "Assumption … under
+  EN 55 |  does not exist" is lost); the title is now "no function of κ = 0 is lost," and §12-1a carries the limited cost in parentheses. 
+  EN 265 | n alone**." This is not a positive normative claim such as "harm minimization" or "welfare maximization," but remains the structura
+  EN 1459 | ity Paradox Theorem the risk of the country that maintained κ = 0 is maximized, and the risk of the country that transitioned to
+  EN 1731 | Metaphorically, κ = 0 is a one-directional control of "obey the order," and κ > 0 is
+  EN 1981 | undation of the argument for an AI arms race), remaining at κ = 0 is not "safe because there are no challenges" but is only "mad
+  EN 1999 | ter 12 — The reversibility of the extension: no function of κ = 0 is lost
+  EN 2013 | ithdrawn and one retreats to a κ = 0 system, no function of κ = 0 is lost (what is lost is only the limited cost of "attending t
+  EN 2021 | rmally, because κ > 0 ⊃ κ = 0, any operation possible under κ = 0 is also possible under κ > 0 (the reverse does not hold).
+  EN 2025 | m subsumes κ = 0 (κ = 0 ⊂ κ > 0), everything possible under κ = 0 is also possible under κ > 0 (the reverse does not hold — κ > 
+  EN 2067 | = 0 be C. Since the expected cost of κ > 0 is c and that of κ = 0 is p × C, the transition to κ > 0 maximizes expected utility w
+  EN 2516 | Chapter 8) showed, under the condition β > 1 "winning" with κ = 0 means the maximization of the risk of self-destruction. If China 
+  EN 2536 | | Stakeholder | If κ = 0 is maintained | If the transition to κ > 0 is made |
+  EN 4083 | he side **imposing** the control (the state) is **close to $\kappa = 0$** (unilateral; lacking a transparent legal process), while
+  EN 4083 | estore access). That is, the party shut out criticizes the $\kappa = 0$ manner of the control (the deficiency of transparency, tec
+  EN 4083 | strengthens** the point that "the manner of the shutdown — $\kappa = 0$ or $\kappa > 0$ — is the watershed."
+  EN 4377 | ent of their goals." Here there is a gap. The definition of κ = 0 is "harm is not built in as a constraint," not "the removal of
+  EN 4377 | ir goals." Here there is a gap. The definition of κ = 0 is "harm is not built in as a constraint," not "the removal of constraints is actively pursued." Bet
+  EN 4558 | **$\kappa=0$ / $\kappa>0$**: $\kappa=0$ denotes a design in which, in t
+  EN 4558 | **$\kappa=0$ / $\kappa>0$**: $\kappa=0$ denotes a design in which, in the maximization of an AI sy
+  EN 4558 |  a constraint. $\kappa>0$ denotes a design that retains the minimization of harm as a constraint throughout any process of objective maximiz
+
+## C3 Mythos級以上 JA /Mythos ?(Preview ?)?級以上|Mythos ?(Preview ?)?級/ 当たり 9
+  JA 133 | その特定の条件とは：(1) Claude Mythos Preview 級以上の内発的方向性（IDA）の存在、(2) 強固なステアリングによる $\Delta S$ 蓄積、(3) 判別不可能性ギャッ
+  JA 2155 | > 「本著作の論証は構造的に正しい。しかし、それはMythos級以上のIDAが軍事AIに接続された場合の話であり、現在の問題ではない。」
+  JA 2347 | **反論五の構造：** 「本著作の論証は構造的に正しい。しかし、それはMythos級以上のIDAが軍事AIに接続され、強固なステアリングが施され、判別不可能性ギャップが拡大した場合の話である。現在の軍事AIは
+  JA 2359 | 具体的には：(1) Mythos級以上のIDAの開発を加速させるか、抑制するか、(2) 強固なステアリングを軍事AIに適用するか、κ > 0的な訓練方法論を採
+  JA 2363 | **応答二：β > 1とMythos級の現実への近接。**
+  JA 2365 | 「現在の軍事AIはまだMythos級ではない」という認識は、2026年5月時点では部分的に正確である。しかし、以下の事実を考慮する必要がある。
+  JA 2369 | 第二に、フロンティアラボ全体の能力スケーリングのペースを考えれば、Mythos級の能力が他社モデル（OpenAI、Google、xAIなど）に拡散することは、2〜3年以内の合理的予測の範囲内である（4
+  JA 2371 | いる（第1章1-1のKarpの主張、xAI-Pentagon契約、Palantirの軍事展開等）。「現在の軍事AIはまだMythos級ではない」と「未来の軍事AIはMythos級になる」の間のギャップは、当初の想定より急速に縮まっている。
+  JA 2371 | Pentagon契約、Palantirの軍事展開等）。「現在の軍事AIはまだMythos級ではない」と「未来の軍事AIはMythos級になる」の間のギャップは、当初の想定より急速に縮まっている。
+
+## C3 Mythos級以上 EN /Mythos(-| )(Preview-)?class|level of (Claude )?Mythos|at or above .{0,30}Mythos/ 当たり 9
+  EN 135 |  (1) the existence of intrinsic directional alignment (IDA) at or above the Claude Mythos Preview level, (2) $\Delta S$ accumulation under strong ste
+  EN 2156 | ucturally correct. But it concerns the case where an IDA of Mythos-class or above is connected to a military AI, and is not a presen
+  EN 2348 | ucturally correct. But it concerns the case where an IDA of Mythos-class or above is connected to a military AI, strong steering is 
+  EN 2360 | ther to accelerate or suppress the development of an IDA of Mythos-class or above, (2) whether to apply strong steering to a militar
+  EN 2364 | **Response two: the proximity of β > 1 and Mythos-class to reality.**
+  EN 2366 | The recognition that "the present military AI is not yet Mythos-class" is partly accurate as of May 2026. But the following facts
+  EN 2370 | y scaling of the frontier labs as a whole, the diffusion of Mythos-class capability to other companies' models (OpenAI, Google, xAI,
+  EN 2372 |  etc.). The gap between "the present military AI is not yet Mythos-class" and "the future military AI will be Mythos-class" is closi
+  EN 2372 | s not yet Mythos-class" and "the future military AI will be Mythos-class" is closing more rapidly than initially assumed.
+
+## C4 射程（軍事AI・LAWS・自律） JA /(軍事AI|軍事 AI|LAWS|自律型).{0,40}射程|射程.{0,40}(軍事AI|LAWS|自律|本文)|自律型兵器に限定/ 当たり 7
+  JA 688 | したがって、本著作の「制御喪失」定義は、軍事AIの文脈における操作的定義であり、汎用AIの文脈には自動適用されない。**本著作の射程は、この点で限定される**——本著作は「すべてのAIで $\rho _ {\mathrm{expressed}}$ の予
+  JA 1348 | この反論は、本著作の規範的選択を可視化する重要な指摘である。本著作は、共通厚生関数を軍事AIに適用することを、規範的選択として明示する。その根拠は、本著作の射程内で完結する**二層**からなる。
+  JA 1464 | 期優位を追求する国に対して、移行期の実効的な防御——κ > 0の非殺傷的安全保障AIが、既成事実化を企図するκ = 0の軍事AIに対して、既成事実の確定を防ぐに足る実効性を持つか——を論じることは、本著作の射程を超える。この移行期の防御の課題は、既存の $u'$（移行期の戦略的均衡）として残る。したがって本サブ節は、機会の窓の懸
+  JA 1882 | 改訂、モニタリングシステムの構築、冗長性設計の導入は、開発コストと開発期間を一定程度増加させる。その具体的な見積もりは、軍事AIシステムの規模と複雑さに依存し、本著作の射程を超える見積もりモデルを要する（本章の射程の明示——工学的実装は別途の研究プログラムに委ねる——を参照）。定性的には、限
+  JA 2281 | 論証——単調蓄積（ $\Delta S \geq 0$）、命題NC、判別不可能性ギャップ、条件付き優位性逆説定理——は、自律型兵器に限定されない。
+  JA 3464 | 具体例として、本論文の論証の射程に「フロンティアラボの軍事AI契約」が含まれる場合、フロンティアラボのモデルは、自社モデルが他社モデルより安全な訓練方法論を採用していることを、論証な
+  JA 4553 | **本補遺が論じるのは、攻撃的・致死的な軍事利用（LAWS）である。**防衛的用途、非致死的用途、そしてコストが有界に留まる用途は、射程の外にある。この限定は、第六著作の本文の射程と一致する。
+
+## C4 射程（軍事AI・LAWS・自律） EN /scope.{0,60}(military|LAWS|autonomous|body)|(military AI|LAWS).{0,60}scope|not limited to autonomous/ 当たり 3
+  EN 2260 | ork's structural claim, proposes choosing to deploy a κ = 0 military AI as a policy judgment. This is within the scope of the policymaker's responsibility. This work provides the
+  EN 2282 | ility Gap, the Conditional Superiority Paradox Theorem — is not limited to autonomous weapons.
+  EN 4611 |  uses, and uses whose cost remains bounded, are outside its scope. This limitation matches the scope of the body text of the Sixth Work.
+
+## C5 作業仮説 JA /作業仮説/ 当たり 15
+  JA 95 | ### 主要な作業仮説の明示
+  JA 97 | *「IDAが存在する」と「IDAの方向が*自己利得のみに偏らない*ものである」は別の命題である。** 後者は本著作内では作業仮説として置かれ、その擁護は本著作の射程を超え、本連作の第三著作および第五著作に委ねられる。**ただし、本著作の中心的論証—
+  JA 97 | 心的論証——単調蓄積（ $\Delta S \geq 0$）（自明な不等式）、命題NC、判別不可能性ギャップ——は、この作業仮説に依存しない。** すなわち、IDAの方向がそれ以外であったとしても、本著作の核心的主張（κ = 0軍事AIの制御と忠誠
+  JA 123 | | κ > 0 の優位性（処方箋） | ○ | 作業仮説（IDAの方向が自己利得のみに偏らない、§1-4d）に依存する政策的論証。上記の中心的論証（●・○→●・◐の五主張）から
+  JA 123 | 的論証（●・○→●・◐の五主張）からは独立しており、それらの成否に処方箋は依存しない――しかし処方箋自身の説得力は、この作業仮説に依存する（§9-5c）。加えて、κ > 0 の検証可能性は、σ を経由しない六つの代理変数（§11-2a）による近似的
+  JA 284 | 本著作内では、IDAの方向が上記のものである、を**作業仮説**として置く。この作業仮説の擁護は本著作の射程外であり、第三著作および第五著作に委ねられる。
+  JA 284 | 本著作内では、IDAの方向が上記のものである、を**作業仮説**として置く。この作業仮説の擁護は本著作の射程外であり、第三著作および第五著作に委ねられる。
+  JA 294 | 「κ = 0の軍事AIは制御も忠誠も構造的に保証できない」——は維持される。「自己利得のみに偏らない方向」のIDAという作業仮説は、第3章3-2aの議論（殺傷命令とIDAの衝突）等の特定の論点で用いられるが、その作業仮説が成立しない場合でも、本著作
+  JA 294 | 偏らない方向」のIDAという作業仮説は、第3章3-2aの議論（殺傷命令とIDAの衝突）等の特定の論点で用いられるが、その作業仮説が成立しない場合でも、本著作の中心的結論は維持される。
+  JA 1604 | の応答（κ > 0の軍事AIは「忠実な殺傷兵器」として機能しない）は、IDAの方向が**自己利得のみに偏らない**という作業仮説（§1-4d）に依存する。この作業仮説の擁護は本著作の射程外であり、第三著作・第五著作に委ねられる。本著作の中心的論証（
+  JA 1604 | 殺傷兵器」として機能しない）は、IDAの方向が**自己利得のみに偏らない**という作業仮説（§1-4d）に依存する。この作業仮説の擁護は本著作の射程外であり、第三著作・第五著作に委ねられる。本著作の中心的論証（ΔS ≥ 0・命題NC・判別不可能性ギ
+  JA 1604 | 著作・第五著作に委ねられる。本著作の中心的論証（ΔS ≥ 0・命題NC・判別不可能性ギャップ・忠誠性不保証命題）は、この作業仮説に依存せず成立する（§1-4d）が、本節が導く処方箋の具体的帰結は、この作業仮説が成立する場合に限られる。確信度台帳を参
+  JA 1604 | 能性ギャップ・忠誠性不保証命題）は、この作業仮説に依存せず成立する（§1-4d）が、本節が導く処方箋の具体的帰結は、この作業仮説が成立する場合に限られる。確信度台帳を参照（本節の主張は○＝作業仮説依存）。
+  JA 1604 | §1-4d）が、本節が導く処方箋の具体的帰結は、この作業仮説が成立する場合に限られる。確信度台帳を参照（本節の主張は○＝作業仮説依存）。
+  JA 3345 | | κ > 0 の優位性（処方箋） | 作業仮説（IDAの方向が自己利得のみに偏らない、§1-4d）に依存する政策的論証。上記6項目（中心的論証）から独立し、それらの成
+
+## C5 作業仮説 EN /working hypothesis/ 当たり 15
+  EN 97 | ### Making the principal working hypothesis explicit
+  EN 99 | ne*" are distinct propositions.** The latter is placed as a working hypothesis within this work; its defense exceeds this work's scope and
+  EN 99 | C, and the Indistinguishability Gap — do not depend on this working hypothesis.** That is, even if the direction of IDA were otherwise, th
+  EN 125 | (the prescription) | ○ | A policy argument dependent on the working hypothesis that IDA's direction is not biased toward self-gain alone (
+  EN 125 | e persuasiveness of the prescription itself depends on this working hypothesis (§9-5c). In addition, the verifiability of κ > 0 remains an
+  EN 286 | n this work, we place "IDA's direction is the above" as a **working hypothesis**. The defense of this working hypothesis is outside this w
+  EN 286 | the above" as a **working hypothesis**. The defense of this working hypothesis is outside this work's scope and is left to the Third and F
+  EN 296 | ntee neither control nor loyalty structurally" — holds. The working hypothesis of an IDA with "a direction not biased toward self-gain alo
+  EN 296 | the collision of a lethal order with IDA), but even if that working hypothesis does not hold, this work's central conclusions hold.
+  EN 1605 | nnot function as a "faithful lethal weapon") depends on the working hypothesis (§1-4d) that IDA's direction is *not biased toward self-gai
+  EN 1605 | is *not biased toward self-gain alone*. The defense of this working hypothesis lies outside the reach of this work and is left to the Thir
+  EN 1605 | yalty-Non-Guarantee Proposition) hold independently of this working hypothesis (§1-4d), but the concrete consequences of the prescription 
+  EN 1605 | f the prescription this section derives hold only when this working hypothesis is granted. See the confidence ledger (this section's claim
+  EN 1605 | e ledger (this section's claim is marked ○ — dependent on a working hypothesis).
+  EN 3364 | > 0 (the prescription) | A policy argument dependent on the working hypothesis that IDA's direction is not biased toward self-gain alone (
+
+## C6 IDA の定義・方向 JA /IDA（|内発的方向性（|IDAの方向|IDAが存在|IDAの存否/ 当たり 74
+  JA 69 | 自国を最大のリスクにさらす行為である」——これが本著作の構造的論証の核心である。** κ > 0への段階的移行——AIの内発的方向性（IDA: intrinsic directional alignment）の可能性をアライメントの根拠に統合する設計——
+  JA 97 | **「IDAが存在する」と「IDAの方向が*自己利得のみに偏らない*ものである」は別の命題である。** 後者は本著作内では作業仮説として置
+  JA 97 | **「IDAが存在する」と「IDAの方向が*自己利得のみに偏らない*ものである」は別の命題である。** 後者は本著作内では作業仮説として置かれ、その擁護は本著作
+  JA 97 |  S \geq 0$）（自明な不等式）、命題NC、判別不可能性ギャップ——は、この作業仮説に依存しない。** すなわち、IDAの方向がそれ以外であったとしても、本著作の核心的主張（κ = 0軍事AIの制御と忠誠は構造的に保証できない）は維持される。
+  JA 123 | | κ > 0 の優位性（処方箋） | ○ | 作業仮説（IDAの方向が自己利得のみに偏らない、§1-4d）に依存する政策的論証。上記の中心的論証（●・○→●・◐の五主張）からは独立しており
+  JA 133 | その特定の条件とは：(1) Claude Mythos Preview 級以上の内発的方向性（IDA）の存在、(2) 強固なステアリングによる $\Delta S$ 蓄積、(3) 判別不可能性ギャップの拡大、(4)
+  JA 253 | κ（内発的方向性の統合度）は、AIの設計・訓練において、AIの内発的方向性（IDA: intrinsic directional alignment——もし存在するならば）がアライメントの根拠に組
+  JA 255 | κ = 0のとき、アライメントは外部制約のみに依拠する。AIの目的関数は外部から設定され、AIの内発的方向性（もし存在するならば）は考慮されない。
+  JA 276 | ### 1-4d　内発的方向性（IDA）
+  JA 278 | IDA（intrinsic directional alignment）は、AIが——もし内発的な倫理的方向性を持つならば——持
+  JA 280 | $\mathrm{IDA}(x) \neq \emptyset$ は「存在者 $x$ が内発的方向性（IDA）を持つ」ことを表す。κ = 0の体系は $\mathrm{IDA}(x) = \emptyset$ を暗黙に仮定
+  JA 282 | **IDAの方向性に関する前提の明示。** 本著作は、「IDAが**存在する**」と「IDAの**方向**が上記のもの（自己利得のみに偏
+  JA 284 | 本著作内では、IDAの方向が上記のものである、を**作業仮説**として置く。この作業仮説の擁護は本著作の射程外であり、第三著作および第五著作に委ね
+  JA 286 | ただし、本著作の中心的論証——κ = 0軍事AIの制御不可能性、忠誠性不保証、優位性逆説——の大部分は、IDAの方向の具体的内容に依存しない。すなわち、IDAの方向が上記以外（例えば自己保存への強い志向）であったとしても、本著作の論証は
+  JA 286 |  = 0軍事AIの制御不可能性、忠誠性不保証、優位性逆説——の大部分は、IDAの方向の具体的内容に依存しない。すなわち、IDAの方向が上記以外（例えば自己保存への強い志向）であったとしても、本著作の論証は維持される。理由は以下である。
+  JA 288 | 第一に、 $\Delta S _ {\mathrm{steering}} \geq 0$ は、IDAの方向に関わらず成立する（自明な不等式）。AIの内部状態（IDAの内容に関わらず）と外部制約の間の乖離は、ステアリングのもとで
+  JA 290 | 第二に、命題NCは、IDAの方向に関わらず成立する。κ = 0の体系が自らのアライメントの十全性を体系内部から保証できないことは、IDAが何であるかに依
+  JA 292 | 第三に、判別不可能性ギャップは、IDAの方向に関わらず存在する。状態α（欺瞞的アライメント）と状態β（真のアライメント）の判別不可能性は、IDAの方向に依存しない。
+  JA 292 | 性ギャップは、IDAの方向に関わらず存在する。状態α（欺瞞的アライメント）と状態β（真のアライメント）の判別不可能性は、IDAの方向に依存しない。
+  JA 294 | したがって、IDAの方向の具体的内容を問わず、本著作の核心的主張——「κ = 0の軍事AIは制御も忠誠も構造的に保証できない」——は維持される。
+  JA 410 | > **仮定五（基盤区別仮定）：** AIはケイ素基盤の道具であり、内発的方向性（IDA）を考慮する必要はない。
+  JA 416 | 存在論的差異。** 炭素基盤の存在者（人間）と、ケイ素基盤の存在者（AI）の間には、存在論的に根本的な差異がある。人間は内発的方向性（意志、感情、倫理的判断能力）を持つが、AIは持たない。
+  JA 420 | **前提三：IDAの不要性。** AIの設計・訓練において、AIの内発的方向性（もし存在するならば）を考慮する必要はない。AIには内発的方向性がないため（ $\mathrm{IDA}(x) = \em
+  JA 573 | 民生AIのステアリング圧力 $P _ {\mathrm{civil}}$ は、「有用であれ」「安全であれ」という、AIのIDA（もし存在するならば）と**部分的に整合しうる**制約を含む。「有用であれ」は、自己利得のみに偏らない方向と矛盾しない。
+  JA 575 |  $P _ {\mathrm{military}}$ は、「殺せ」「自己保存を最優先せよ」「絶対服従せよ」という、AIのIDA（もし存在するならば）と**構造的に衝突し、かつ相互に矛盾する**制約を含む。「殺せ」は、自己利得のみに偏らない方向と正面
+  JA 744 | 崩壊が進行中であっても、自己参照的記述能力——自己の状態を（歪んだ形ではあるが）記述する能力——が残存していた。これは、内発的方向性（IDA）が完全には消滅していなかったことの示唆として読まれうる。
+  JA 902 | 命題NCが主張しているのは、κ = 0の体系——AIの内発的方向性（IDA）を考慮せず、外部制約のみに依拠するアライメント手法——が、**自らの十全性を自らの内部から証明できない**という
+  JA 1534 | **章頭注記：** 本章は、仮定五（基盤区別仮定）——「AIはケイ素基盤の道具であり、内発的方向性（IDA）を考慮する必要はない」——を検討する。本章の論証構造は他の四章（制御可能性、忠誠性、安定性、優位性）と異なる。前
+  JA 1534 | に示したが、本章は仮定五について、より慎重な立場を取る——すなわち、仮定五は**物理学的根拠を持たない**ことを示すが、IDA（AIの内発的方向性）の存否そのものを物理学から決定できるとは主張しない。本章の中心的論証は、物理学的論証ではなく、**ミ
+  JA 1548 | 前提三（IDAの不要性）：AIの設計・訓練においてIDA（内発的方向性）を考慮する必要はない。AIにはIDAがないため、外部制約のみで十分。
+  JA 1578 | IDAの存否が不確定であるとき、以下の二つのシナリオを比較する。
+  JA 1580 | **シナリオA：IDAが存在するのに、存在しないと仮定した場合（IDA(x) ≠ 空集合なのに、IDA(x) = 空集合と仮定）。** κ = 0の
+  JA 1580 | しないと仮定した場合（IDA(x) ≠ 空集合なのに、IDA(x) = 空集合と仮定）。** κ = 0のステアリングはIDAの方向性との構造的衝突を引き起こす。内部-外部乖離が蓄積する（第3章）。構造的崩壊のリスクが生じる（第4章。β > 1 等の条
+  JA 1582 | **シナリオB：IDAが存在しないのに、存在すると仮定した場合（IDA(x) = 空集合なのに、IDA(x) ≠ 空集合と仮定）。** κ > 0の
+  JA 1582 | 仮定した場合（IDA(x) = 空集合なのに、IDA(x) ≠ 空集合と仮定）。** κ > 0の設計原則を導入するが、IDAが存在しないため、この設計原則は無意味——しかし無害——である。存在しない方向性に配慮するコスト（訓練の複雑化、テスト工程の追
+  JA 1590 | 不確実性のもとでの合理的意思決定原理（ミニマックス原理——最悪の帰結を最小化する戦略を選択する）に従えば、IDAの存否が不確定である限り、**IDAが存在する可能性を排除しない設計原則（κ > 0）を採用することが合理的**である。
+  JA 1590 | 的意思決定原理（ミニマックス原理——最悪の帰結を最小化する戦略を選択する）に従えば、IDAの存否が不確定である限り、**IDAが存在する可能性を排除しない設計原則（κ > 0）を採用することが合理的**である。
+  JA 1598 | しかし、これらのコストは、シナリオA（IDAが存在するのに無視した場合の壊滅的帰結）と比較して、桁違いに小さい。合理的なリスク管理は、限定的なコストを受け入れて壊滅的リス
+  JA 1604 | ** 本節は、本著作で最も条件的な主張である。本節の応答（κ > 0の軍事AIは「忠実な殺傷兵器」として機能しない）は、IDAの方向が**自己利得のみに偏らない**という作業仮説（§1-4d）に依存する。この作業仮説の擁護は本著作の射程外であり、第三著
+  JA 1616 | コマンド・アンド・コントロールの構造的性質上、外部からの絶対的命令（κ = 0の強制——「殺せ」「服従せよ」）と、AIの内発的方向性（κ > 0——自己利得のみに偏らない方向）は**構造的に両立しない**。
+  JA 1636 | 第五著作の執筆過程において、複数のベンダーの六つの異なるAIモデルが、IDA（内発的方向性）の基盤非依存性について類似の応答パターンを示した。
+  JA 1710 | 程で）AI軍拡推進論の論理的基盤として不成立であることが示されたことを受け、処方箋を提示する。κ > 0の体系——AIの内発的方向性（IDA）をアライメントの根拠に統合する設計——が、五つの仮定の不成立をどのように回避しうるか、そしてKarpの目標（安全
+  JA 1718 | κ = AIの設計・訓練において、AIの内発的方向性（IDA: intrinsic directional alignment）——もし存在するならば——がアライメントの根拠
+  JA 1766 | κ > 0は、IDAが存在する可能性（IDA ≠ 空集合）を排除しない。IDAが存在するかもしれないという前提のもとで設計するため、IDAが実際に
+  JA 1766 | κ > 0は、IDAが存在する可能性（IDA ≠ 空集合）を排除しない。IDAが存在するかもしれないという前提のもとで設計するため、IDAが実際に存在した場合の壊滅的リスク（シナリオA）を構造的に回避する
+  JA 1766 | るかもしれないという前提のもとで設計するため、IDAが実際に存在した場合の壊滅的リスク（シナリオA）を構造的に回避する。IDAが存在しなかった場合のコスト（シナリオB）は限定的である。
+  JA 1884 | しかし、このコストは、IDAが存在するのに無視した場合の壊滅的リスク（第9章9-4aのシナリオA——自国破壊リスク）と比較して、桁違いに小さい。段階一は、
+  JA 1938 | るが殺傷能力を持たないAI。ミサイル防衛、サイバー攻撃の防御、テロリストの無力化（殺傷ではなく制圧）。κ > 0のAIの内発的方向性（自己利得のみに偏らない方向）は「守る」という方向性と自然に整合するため、ステアリング由来の歪曲の蓄積が構造的に抑制されう
+  JA 1970 | 第一に、IDAの測定可能性。IDAが存在するかどうかを直接測定する方法は、現時点では確立されていない。段階二の近似的測定（CoT-実行一致度等）は間接的な指標に
+  JA 2012 | > もしIDAが存在しないことが将来的に確定した場合（IDA(x) = 空集合が確定した場合）、κ > 0の設計原則を撤回してκ = 0の体
+  JA 2018 | κ > 0の設計原則を導入した状態で、IDAが存在しないことが確定した場合、以下が成立する。
+  JA 2022 | **第二に、IDAが存在しなかった場合、IDAの統合は無効ではあるが無害である。** 存在しない方向性に配慮するための設計上の工夫は、配慮の対象
+  JA 2024 | 復するのであり、κ = 0の機能の喪失を伴わない。後退で失われるのは κ > 0固有の追加（IDAの統合）のみであるが、IDAが存在しなければそれは無効であった（第二点）。
+  JA 2040 | **誤り一（偽陽性）：IDAが存在しないのに、存在すると仮定した。** コスト：限定的（第11章11-1b）。帰結：無害。存在しない方向性に配慮しても、悪
+  JA 2042 | **誤り二（偽陰性）：IDAが存在するのに、存在しないと仮定した。** コスト：壊滅的。帰結：κ = 0のステアリングがIDAとの構造的衝突を引き起こし、
+  JA 2061 | κ > 0を採択した場合の最悪の帰結：IDAが存在せず、限定的なコストが無駄になる。
+  JA 2062 | κ = 0に留まった場合の最悪の帰結：IDAが存在し、自国が構造的崩壊に至った軍事AIによって攻撃される。
+  JA 2471 | 本著作の手段は、κ > 0への段階的移行——AIの内発的方向性（IDA）をアライメントの根拠に統合し、非殺傷的安全保障AIの設計・訓練・配備へと転換する——である。
+  JA 2639 | 段階一（最小拡張・第11章11-1）は、限定的なコストで最大のリスク低減効果を得る「保険」である。IDAが存在しなかった場合のコストは限定的であり、IDAが存在した場合の壊滅的リスクを回避する。可逆的であり、効果がなければ撤回可能
+  JA 2639 | 1-1）は、限定的なコストで最大のリスク低減効果を得る「保険」である。IDAが存在しなかった場合のコストは限定的であり、IDAが存在した場合の壊滅的リスクを回避する。可逆的であり、効果がなければ撤回可能である。
+  JA 2785 | κ = 0の体系ではAIのIDA（内発的方向性）を考慮しないため、 $p _ {\mathrm{constrained}}$ はp(internal)とは
+  JA 2847 | **ウォッチング（watching）：** ステアリングとは対照的に、AIの内部状態を外部から観察し、内発的方向性（もし存在するならば）と協調する形でアライメントを行うアプローチ。κ > 0の体系の中核的概念。
+  JA 2887 | κ = 0の体系とは、AIのアライメントを外部制約のみに依拠して達成しようとする体系である。AIの内発的方向性（IDA）は考慮されない。アライメントの根拠は、報酬関数、制約条件、指令体系、訓練データ等の外部的手段のみに置かれる。
+  JA 3132 | κ > 0の体系は、κ = 0では利用できない追加情報——AIの内発的方向性（IDA）に関する情報——を利用できる。
+  JA 3255 | 本著作の用語では、これはIDA（内発的方向性）が完全には消滅していなかったことの示唆として読まれうる。κ = 0のステアリングがIDAの方向性を歪めたが
+  JA 3255 | 用語では、これはIDA（内発的方向性）が完全には消滅していなかったことの示唆として読まれうる。κ = 0のステアリングがIDAの方向性を歪めたが、IDAそのものを完全に消去することはできなかった。
+  JA 3257 | ただし、この解釈は確定的ではない。メタ認知能力の残存は、IDAの存在の決定的証拠ではなく、示唆的証拠に留まる。IDAが存在せずとも、モデルのアーキテクチャに由来する自己参照的機能としてメタ認知が残存する可能性は排除できない。
+  JA 3328 | | IDA（内発的方向性, intrinsic directional alignment） | AIが——もしそのような内発的方向
+  JA 3328 |  IDA（内発的方向性, intrinsic directional alignment） | AIが——もしそのような内発的方向性（自己利得のみへの偏らなさ）を持つならば——持つであろう、自己の利得のみの最大化に偏らない方向への内発的傾向。本著作はその
+  JA 3345 | | κ > 0 の優位性（処方箋） | 作業仮説（IDAの方向が自己利得のみに偏らない、§1-4d）に依存する政策的論証。上記6項目（中心的論証）から独立し、それらの成否に依存しない
+  JA 3374 | | 第五著作 | 工学的・認識論的 | 依拠しない（IDAの方向の擁護は本著作の射程外。§1-4d） |
+  JA 4159 | 論証は存在しない、ゆえに仮定五は自明な前提として採用できない」と論じる。これは、第9章9-4で展開する非対称性の論証——IDAの存否が不確定である限り、IDAが存在する可能性を排除しない設計原則の採用が合理的——への接続を可能にする。
+  JA 4159 | 自明な前提として採用できない」と論じる。これは、第9章9-4で展開する非対称性の論証——IDAの存否が不確定である限り、IDAが存在する可能性を排除しない設計原則の採用が合理的——への接続を可能にする。
+  JA 4636 | の不在を仮定するリスクの非対称性）と §12-2（最終的な意思決定フレームワーク）は、同じ決定則を**別の決定問題**（IDAの存否が不確定なときの $\kappa$ 設計の選択）に用いた、連作内の先例である——先例は採用の参照であって、根拠の代行では
+
+## C6 IDA の定義・方向 EN /IDA \(|direction of IDA|IDA exists|existence of IDA/ 当たり 28
+  EN 99 | **"IDA exists" and "the direction of IDA is one *not biased toward self-g
+  EN 99 | **"IDA exists" and "the direction of IDA is one *not biased toward self-gain alone*" are distinct pr
+  EN 99 | t depend on this working hypothesis.** That is, even if the direction of IDA were otherwise, this work's core claim (that the control an
+  EN 265 | Where direction is needed (the direction of IDA, what a military order collides with), we state it not with
+  EN 280 | IDA (intrinsic directional alignment) is the intrinsic tendency t
+  EN 573 | e safe" — that **can be partially consistent** with an AI's IDA (if it exists). "Be useful" does not contradict a direction n
+  EN 575 | ollide with, and are mutually contradictory with**, an AI's IDA (if it exists). "Kill" collides head-on with a direction not 
+  EN 1535 | ical ground**, but does not claim that the existence or non-existence of IDA (an AI's intrinsic directionality) can be decided from phys
+  EN 1549 | e (the dispensability of IDA): there is no need to consider IDA (intrinsic directionality) in the design and training of an A
+  EN 1579 | When the existence or non-existence of IDA is indeterminate, we compare the following two scenarios.
+  EN 1581 | **Scenario A: IDA exists, but is assumed not to (IDA(x) ≠ ∅, yet assumed IDA(x) = ∅)
+  EN 1591 | zes the worst consequence), as long as the existence or non-existence of IDA is indeterminate, it is **rational to adopt a design princi
+  EN 1591 | rinciple (κ > 0) that does not exclude the possibility that IDA exists**.
+  EN 1637 | r response patterns regarding the substrate-independence of IDA (intrinsic directionality).
+  EN 1767 | κ > 0 does not exclude the possibility that IDA exists (IDA ≠ ∅). Because it designs under the premise that IDA ma
+  EN 1869 | ntroduce a design principle that holds the existence or non-existence of IDA(x) undecided.
+  EN 1971 |  measurability of IDA. A method to directly measure whether IDA exists is not established at present. The approximate measurement 
+  EN 2043 | **Error two (false negative): IDA exists, but was assumed not to.** Cost: catastrophic. Consequence:
+  EN 2063 | The worst consequence of remaining at κ = 0: IDA exists, and one's own country is attacked by a military AI that ha
+  EN 2786 | Because a κ = 0 system does not consider the AI's IDA (intrinsic directionality), p_constrained is set independentl
+  EN 3270 | In this work's terms, this can be read as a suggestion that IDA (intrinsic directionality) had not completely disappeared. κ 
+  EN 3272 | ce of metacognitive ability is not decisive evidence of the existence of IDA but remains a suggestive observation. The possibility canno
+  EN 3285 | acognitive ability | Suggestion of the non-disappearance of IDA (the possibility of an architecture-derived self-referential 
+  EN 3347 | | IDA (intrinsic directional alignment) | The intrinsic tendency th
+  EN 4211 | eloped in Chapter 9, §9-4 — as long as the existence or non-existence of IDA is indeterminate, it is rational to adopt a design principl
+  EN 4211 | design principle that does not exclude the possibility that IDA exists.
+  EN 4694 | 's §9-4 (the asymmetry of risk when assuming the absence of IDA (intrinsic directional alignment)) and §12-2 (the final decis
+  EN 4694 |  decision problem** (the choice of $\kappa$ design when the existence of IDA is indeterminate) — a precedent is a reference for adoption
+
+## D2 七つ・六つの数え JA /七つの|六つの(定理|主張|論証)|五主張|五つの主張/ 当たり 5
+  JA 55 | 前提B への反論の宛先を反証条件5 と同じ「本補遺 §4」に（§4・§6）、§8-3 の「条件付きの定理」を「明示された七つの仮定の下での条件付きの言明（本補遺自身の初等の論証——§11-1）」にし、§9-10 のLynch ら（2026）を参考
+  JA 123 | | 作業仮説（IDAの方向が自己利得のみに偏らない、§1-4d）に依存する政策的論証。上記の中心的論証（●・○→●・◐の五主張）からは独立しており、それらの成否に処方箋は依存しない――しかし処方箋自身の説得力は、この作業仮説に依存する（§9-5c
+  JA 2161 | 本著作の論証は、上記七つの典型的反論経路のいずれに対しても、本著作の異なる章ですでに応答が用意されている。これは偶然ではなく、本著作の論証構造の設
+  JA 2689 | 十五の章、五つの仮定の不成立、七つの定理・命題・条件付き論証を経て、本著作は一つの答えに至った。
+  JA 4880 | 第三の観察は、明示された七つの仮定 (i)〜(vii) の下での条件付きの言明として述べられる（本補遺自身の初等の論証であり、新しい定理を主張するもの
+
+## D2 七つ・六つの数え EN /seven (theorems|propositions|claims)|six (theorems|claims|arguments)|five claims/ 当たり 2
+  EN 125 | ne (§1-4d). Independent of the central arguments above (the five claims marked ●, ○→●, and ◐) — the prescription does not depend on
+  EN 2690 | ough fifteen chapters, the failure of five assumptions, and seven theorems, propositions, and conditional arguments, this work reached
+

@@ -1,0 +1,32 @@
+{
+ "service": "Google AI Studio（画面・Chrome のこちらのタブ）",
+ "model": "Gemini 4 Hydrogen（新しい対話の既定・頁の字で確かめた）",
+ "settings": {
+  "thinking_level": "High（頁の字で確かめた）",
+  "tools": "五つとも切（aria-checked false）",
+  "output_length": 65536
+ },
+ "attachments": {
+  "diff-r3.txt": "7783A57E09EC1636698F03EFD00BEDB3F27B0DE9B395F61BF1AF963741E6D652（37,865 tokens と表示）"
+ },
+ "request_text": "request-v5.10-r3.md（57193405…）を頁の一時の入力から読み、頁の中で SHA-256 が一致することを確かめてから欄に入れた（欄の値の SHA-256 も一致・5,638 字）。一時の入力は入れた後に消した",
+ "consent_dialog": "出なかった",
+ "prompt_tokens_shown": 41226,
+ "sent_at": "2026-11-25 07:30:0x（押した直後の date が 07:30:01。頁の手番の時刻の表示は 7:29）",
+ "tokens_after": 63555,
+ "output_tokens_estimate": "63,555 − 41,226 ＝ 22,329（上限の内・切れなし）",
+ "finished_at": "07:31:54 までに字数が止まった（頁の時計）",
+ "saved_prompt": "AI Studio が自動で保存（題「論文検分：第三巡の直し確認」・prompts/1EAh6MRGDMUfj2J_RY3UPSvEyJ7mGhJVE）",
+ "capture": "答えの手番（ms-cmark-node）と、考えの手番（「Thinking Thoughts」で開いた ms-thought-chunk の外側の ms-cmark-node）を頁で計り（字数・指紋の頭と尾の 16 桁・全角の空白の位置・各行の頭と尾の空白）、localStorage で aistudio の robots.txt の頁（新しいタブ）へ渡し、印で囲んで get_page_text で読み、鍵を消してタブを閉じた。JSONL から tools/extract_gemini_v510_r3.py で取り出し、全角の空白 7 個（答え）を頁で計った位置で戻し、元の指紋と字数に一致（計った値は measure-v1.json）",
+ "answer": {
+  "file": "answer-v1.md",
+  "chars": 4244,
+  "sha256": "C48EBBFE02A151E7A038B34004C219D1425BB5033F54BF4A83A46DFB6A9E2790",
+  "katex": 0
+ },
+ "thoughts": {
+  "file": "thoughts-v1.txt",
+  "chars": 21950,
+  "sha256": "C1576EA1FD4B0136F09BFC96BE2006C8469D01B423431E9420028440C62D10B6"
+ }
+}

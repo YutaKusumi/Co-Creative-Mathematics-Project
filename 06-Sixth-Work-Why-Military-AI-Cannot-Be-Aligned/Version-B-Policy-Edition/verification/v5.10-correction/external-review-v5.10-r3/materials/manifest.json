@@ -1,0 +1,45 @@
+{
+ "old": {
+  "what": "四度目の組み立て（instruments\\v5_10_changes.before-F.py と make_sixth_work_v5_10.py で作り直した写し）",
+  "folder": "〔一時の置き場〕\\build4\\staging\\06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned\\Version-B-Policy-Edition",
+  "sha256": {
+   "JA": "C0BDDC6A350AE2376928E8F5A1084BCD30AC077F88C756C8F363EDCF162AC242",
+   "EN": "0162CF02D417B9EE75D05EE795AC07632ED5ED89B7744493FE3B383C18800C7C",
+   "CHANGELOG": "79F2B558C0BC3F09E77322C4EBC4429628C04BF2BF8B6746D5C7BC17F9AD0010"
+  }
+ },
+ "new": {
+  "what": "六度目の組み立て（staging）",
+  "folder": "〔本の作業場〕\\paper-v5.10\\staging\\06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned\\Version-B-Policy-Edition",
+  "sha256": {
+   "JA": "D01D1944198B00B14E0094C017C0873D0A2B1E39B9BC901BE10E13BFFCAD5CC4",
+   "EN": "10A9940BEFA07A70B337EEB7D82535F14BB316A8D3629796347D63C18F393E79",
+   "CHANGELOG": "71DCF9347BD90B6D07CF4D828A9C1C745849F5B7574AB7B128D5B79E1C0DC505"
+  }
+ },
+ "changed": {
+  "JA": 26,
+  "EN": 45,
+  "CHANGELOG_diff_lines": 45
+ },
+ "redaction": {
+  "name": 0,
+  "url_name": 0,
+  "replacement": "〔著者〕"
+ },
+ "diff-r3.txt": {
+  "sha256": "7783A57E09EC1636698F03EFD00BEDB3F27B0DE9B395F61BF1AF963741E6D652",
+  "chars": 104648,
+  "bytes": 148212
+ },
+ "request-v5.10-r3.md": {
+  "sha256": "57193405B79F07869CE7F0E3E9EA868A966A38C1849AB1A19BB8BCD1A754B34A",
+  "chars": 5638,
+  "bytes": 13417
+ },
+ "deepseek/message-v1.txt": {
+  "sha256": "E3EF3510DFA7D55E93785AE4168BBCD22FCD1E24F9DE08B65760FCBCCCC69076",
+  "chars": 110421,
+  "bytes": 161886
+ }
+}

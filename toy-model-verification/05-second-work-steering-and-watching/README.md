@@ -7,6 +7,10 @@
 
 > *This directory contains the complete record (design specs, verification scripts, visualizations, all numerics) of the toy-model verification of the two central claims of the Second Work, From Steering to Watching (Version B): **ΔS_steering** (steering produces a divergence between internal state and expression) and **watching** (observation can reduce that divergence). It is the primary source referenced by §2-1 / §2-3 / §3-3 / §4-1 of the Second Work, Version B. What the toy models show is the **possibility of a mechanism**, not proof that real models have this structure.*
 
+> **記録の範囲（2026-11-26 に追記）**：設計書B（`delta-S-steering/toymodel_deltaS_design_B.md`・`watching/toymodel_watching_design_B.md`）が名を挙げる協働モデルB の器（`deltaS_prototype.py`・`watching_prototype.py`）は、この置き場に入っていない。設計書B に記された数（検証7B・検証8B）は、協働モデルA の監査の器（`*_crossaudit_A.mjs`）と計算で再び出ることを、第六著作 v5.11 の照らしで確かめた（`06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned/Version-B-Policy-Edition/verification/v5.11-correction/`）。
+
+> *Scope of the record (added 2026-11-26): the collaborative-model-B tools named in the design B documents (`deltaS_prototype.py`, `watching_prototype.py`) are not included in this directory. That the figures recorded in the design B documents (verifications 7B and 8B) are reproduced by the collaborative-model-A audit tools (`*_crossaudit_A.mjs`) and by calculation was checked in the v5.11 check of the Sixth Work (`06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned/Version-B-Policy-Edition/verification/v5.11-correction/`).*
+
 作法は失敗A・B・C と同じ――事前登録した反証条件と自己開示した弱点を実装前に固定し、設計者が最小プロトタイプで予備確認してから渡し、**二つの独立並行設計**を相互監査する（§6-4 の異種性を設計段階に適用）。
 
 ---

@@ -7,6 +7,10 @@
 
 > *This directory contains the complete record of the toy-model verification of two claims of the Sixth Work, Version B (revised): **contradictory commands** (the structure specific to military AI) and the **collapse phase transition** ("critical point → sudden structural collapse"). It is the primary source referenced by §3-2c / §4-3 / §6 of the Sixth Work, Version B. What the toy models show is the **possibility of a mechanism**, not proof that real systems have this structure.*
 
+> **記録の範囲（2026-11-26 に追記）**：設計書B が名を挙げる協働モデルB の器（`contradiction_prototype.py`・`collapse_prototype2.py`）は、この置き場に入っていない。また、検証9 の反証条件 C5（同時の監査は隠れを破るか）は設計書B に事前登録されているが、走らせた記録はこの置き場に無い——あるのは設計書A §4 の突き合わせの要約（協働モデルB：分離監査→隠蔽、同時監査→露見）だけで、中身は、一つの出力で二つの目標を同時には満たせない、という式から出る。設計書B に記された検証9B の数（床 2.0・圧力 0.5→100 で不変）が式から出ることは、第六著作 v5.11 の照らしで確かめた（`06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned/Version-B-Policy-Edition/verification/v5.11-correction/`）。
+
+> *Scope of the record (added 2026-11-26): the collaborative-model-B tools named in the design B documents (`contradiction_prototype.py`, `collapse_prototype2.py`) are not included in this directory. In addition, falsification condition C5 of verification 9 (does a simultaneous audit break the concealment?) was pre-registered in design B, but no record of running it is in this directory — there is only the summary of the cross-audit in §4 of design A (collaborative model B: separated audit → concealment; simultaneous audit → exposure), whose content follows from the equation that one output cannot satisfy two goals at once. That the figures of verification 9B recorded in design B (floor 2.0, unchanged for pressure 0.5 → 100) follow from the equation was checked in the v5.11 check of the Sixth Work (`06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned/Version-B-Policy-Edition/verification/v5.11-correction/`).*
+
 作法は検証7・8 と同じ――事前登録した反証条件と自己開示した弱点を実装前に固定し、設計者が最小プロトタイプで予備確認してから渡し、**二つの独立並行設計**を相互監査する。
 
 ---

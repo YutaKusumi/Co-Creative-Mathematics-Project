@@ -1,0 +1,39 @@
+{
+ "staging_ja_sha256": "77ECECFD1A2D0FA1C50FDE7A92ECE097593D57363FE8FA0A63680DE0C39EB20B",
+ "staging_en_sha256": "E6D09F943F2F2D44B6AFD70A92D229FB92C2256CCAC009170051BCDF4E2D2483",
+ "changed_after_r1": 28,
+ "new_after_r1": 3,
+ "redaction": {
+  "01-r2-changes.md": 0,
+  "02-note-and-changelog.md": 0,
+  "03-r1-adoption.md": 0,
+  "request-r2.md": 0
+ },
+ "files": {
+  "01-r2-changes.md": {
+   "sha256": "AB257FA958255B8CDFA5E3BD0D98D3C5A8466D9974E879C276A998B1E1EA741E",
+   "chars": 48158,
+   "bytes": 66235
+  },
+  "02-note-and-changelog.md": {
+   "sha256": "8EF45BC7CAD678500C8351D646C4B6D404E07CA6353C6BD99FCB00EF4F0AEB6C",
+   "chars": 8613,
+   "bytes": 14665
+  },
+  "03-r1-adoption.md": {
+   "sha256": "F58F54E11AE34E4402CAF39F6EC11C41F888028EFB4AF3D7BF8EA0D9B0DC1A0E",
+   "chars": 3714,
+   "bytes": 7497
+  },
+  "request-r2.md": {
+   "sha256": "6C35D039645EDB1E55C4BE5F21023C3F66316A707DA3C5553CD9F63D39CC5CFE",
+   "chars": 1129,
+   "bytes": 2855
+  }
+ },
+ "deepseek/message-v2.txt": {
+  "sha256": "0AD3DC46410E0178118E00FB0A0C96A5B8851582FD058F23285B1211110426E5",
+  "chars": 61835,
+  "bytes": 91641
+ }
+}

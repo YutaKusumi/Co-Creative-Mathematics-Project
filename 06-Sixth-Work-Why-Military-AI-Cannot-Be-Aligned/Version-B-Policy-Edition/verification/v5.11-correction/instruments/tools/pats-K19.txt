@@ -1,0 +1,5 @@
+# K19：危険の不可視化の言い切り（足場は可能の形）
+不可視化
+隠蔽を上げ
+render(?:s|ed|ing)? (?:danger )?invisible
+rendering-invisible

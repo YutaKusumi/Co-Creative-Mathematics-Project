@@ -1,0 +1,6 @@
+# 二巡目の所見を照らす句（その三）——英語版の束の行と版の注記
+D3 束 ||| en ||| no threshold
+G7 注記 ||| en ||| This was found
+G7 注記 ||| ja ||| 系統外
+G7 注記 ||| en ||| outside the Claude
+G8 URL ||| ja ||| URL

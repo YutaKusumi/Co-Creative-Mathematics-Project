@@ -1,0 +1,14 @@
+# 二巡目の所見を照らす句（その一）
+G2 K6 台帳 ||| ja ||| 定理の文の P(critical) とは別の閾値
+G2 K6 台帳 ||| en ||| distinct from the P(critical)
+G3 英0545 ||| en ||| crosses an unstable threshold sufficiently
+G4 K21 1092 ||| ja ||| この読みの足場になりうる
+G4 K21 1095 ||| en ||| what could ground this reading
+G5 K24 0661 ||| ja ||| 0.001%
+G5 K24 0661 ||| en ||| 0.001%
+G6 K6 0115 ||| ja ||| 未検証の経験的
+G6 K6 0117 ||| en ||| unverified empirical
+D2 K36 0125 ||| ja ||| 処方箋そのもの
+D2 K36 0127 ||| en ||| prescription itself
+D4 K10 0013 ||| ja ||| 応答パターンの収束
+G12 1274 ||| ja ||| 不可能である』

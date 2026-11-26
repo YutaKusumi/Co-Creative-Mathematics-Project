@@ -1,0 +1,3 @@
+凍結の一つ目（登録と頼みの文——系統外に送る前）：2026-11-26 20:30:49
+5af744390be9f322ef1fdac05eea22162bdc06fa7d87d4f19cd3e31f0ada7ef2 *00-prereg-r2.md
+6c35d039645edb1e55c4be5f21023c3f66316a707da3c5553cd9f63d39cc5cfe *request-r2-src.md

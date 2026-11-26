@@ -1,0 +1,5 @@
+# K10：冒頭の「繰り返し検証された」／K18：表題の言い方の英語
+繰り返し検証
+repeatedly (?:verified|validated|tested)
+構造的論証の根拠を欠く
+lacks? (?:the )?(?:grounds?|basis) of (?:a )?structural argument

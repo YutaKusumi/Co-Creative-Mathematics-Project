@@ -1,0 +1,39 @@
+{
+ "settings": {
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "temperature": 0.6,
+  "max_tokens": 128000,
+  "reasoning": {
+   "effort": "medium"
+  },
+  "provider": {
+   "only": [
+    "deepinfra/fp8"
+   ],
+   "allow_fallbacks": false
+  },
+  "usage": {
+   "include": true
+  },
+  "stream": true
+ },
+ "message_sha256": "0AD3DC46410E0178118E00FB0A0C96A5B8851582FD058F23285B1211110426E5",
+ "message_chars": 61835,
+ "start": "2026-11-26 20:31:03",
+ "keepalive_comments": 0,
+ "chunks": 0,
+ "end": "2026-11-26 20:31:12",
+ "elapsed_sec": 8.3,
+ "finish_reason": null,
+ "native_finish_reason": null,
+ "usage": null,
+ "error": {
+  "http_status": 429,
+  "body": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"deepseek/deepseek-v4.1-flash-1017 is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"DeepInfra\",\"is_byok\":false,\"provider_error_code\":\"engine_overloaded\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key to use your own limits (https://openrouter.ai/workspaces/default/byok), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing.\"}},\"user_id\":\"〔伏せた〕\"}"
+ },
+ "answer_chars": 0,
+ "reasoning_chars": 0,
+ "answer_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+ "reasoning_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+ "stream-raw_sha256": "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B"
+}

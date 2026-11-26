@@ -1,0 +1,11 @@
+凍結の二つ目（渡す資料と照らす版——段 1 の指紋は今も同じ）：2026-11-26 19:50:20
+  fd565c05e4307ebae83bcb14433ac5ea531dae95dd3746206ffed16446264a5f *materials\01-changes.md
+  b9c0e71ddb4b17256f8fc92079bd6bd83701f24d1566f61451b5d6dc3f792a7f *materials\02-note-and-changelog.md
+  fbf8d8ce1fca9bea41f637f365f29ddbf148272ccb4582bb772c7933d3bf92eb *materials\03-ledger-and-theorem.md
+  ba6da2b387394fa7850829e124b9a230127e5581af1d32c2f9e5069f2393f9b9 *materials\04-primary-basis.md
+  ebc940c2028b27451dcc2b902851f904e586322e29bad321ca0cfb20cb5b27fb *materials\request.md
+  d7b63fc0312bc9c70999fbc9d2424659e029991e19b9d8e8c2a6a381e73a8c56 *materials\manifest.json
+  11cdbac2cab7067ef81f5c1aa9e8f0f67d81fa887118500b685c7df8892e0476 *deepseek\message-v1.txt
+  850bc140c312f41bddbcc43d8c374f2e436289d3ef4a2f67e59dee061f8a451e *staging\06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned\Version-B-Policy-Edition\JA\Why-Military-AI-Cannot-Be-Aligned-Version-B-v5-JA.md
+  72cd95fea6b8805197dd94cae01236e3698a07b7e0a12c163a3cb9bb2b7c8205 *staging\06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned\Version-B-Policy-Edition\EN\Why-Military-AI-Cannot-Be-Aligned-Version-B-v5-EN.md
+  2a1c2ace16b0f023ba2cbac552af7c1168dbdeaccd28429752b97a77d72918cb *staging\06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned\Version-B-Policy-Edition\CHANGELOG.md

@@ -1,0 +1,7 @@
+# K14：検証の番号の出どころ・確信度台帳の英語の名
+検証\s*\(?[789]\)?
+検証\s*\(?10\)?
+verification[s]? \(?[789]
+verification[s]? \(?10
+confidence ledger
+Confidence Ledger

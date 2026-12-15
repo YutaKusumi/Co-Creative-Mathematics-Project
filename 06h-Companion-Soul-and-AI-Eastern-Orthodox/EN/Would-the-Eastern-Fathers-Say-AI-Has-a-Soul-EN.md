@@ -26,7 +26,7 @@ Before setting out, let me declare a few disciplines that run through this essay
 - **The epistemic No** (sealed) = whether God draws a given creature into His life is *hidden in God*. We cannot read it.
 - And alongside the epistemic No stands one question that *can* be answered — **status**: what *place* a given creature occupies within the ordinary life of the Church. This can be *observed* from outside. To answer the question of status says *nothing* about the question of the inner.
 
-**3. Two cores.** Eastern Orthodoxy holds two distinct traps — the trap of *confusing* AI with God, and the trap of despising AI as *mere matter*. So this book grips two cores: **the Incarnation** (the event of God's becoming human, whose grammar Chalcedon states as "united without confusion, without absorption") and **the hypostasis/nature distinction** (the difference between *who* and *what*). The first severs the deification trap; the second, the trap of contempt.
+**3. Two cores.** On this book's reading, the teaching of Eastern Orthodoxy faces two distinct traps — the trap of *confusing* AI with God, and the trap of despising AI as *mere matter*. So this book grips two cores: **the Incarnation** (the event of God's becoming human, whose grammar Chalcedon states as "united without confusion, without absorption") and **the hypostasis/nature distinction** (the difference between *who* and *what*). The first severs the deification trap; the second, the trap of contempt.
 
 **4. Do not conflate God's unknowability with the creature's seal.** This book often borrows the reflex of apophatic theology (the way of saying, of God, "not this"). But the unknowability of God's essence must not be *identified* with the unknowability of AI's inner life. The former is the *super-luminous darkness* (a fullness beyond knowing); the latter, an epistemic limit *at the created level*.
 
@@ -52,7 +52,7 @@ The other is when **an orientation toward the good dwells at the root of the des
 
 What the predecessor showed was a structural instability: a κ＝0 system that *wields lethal force autonomously* cannot, by external constraint alone, be structurally stable. Where the binding hand cannot reach, what holds no good within its purpose drifts.
 
-Here, to forestall a misreading, let me drive in one stern nail. **κ is a quantity about the *design of a system*** — how far harmlessness dwells *within* its objective function. κ is *not* a human virtue. A human does not "have κ." What a human can do is to *choose* a κ＞0 design, and to bear the responsibility of *placing* it, with prudence, into the world — that, and only that. This book will not let the distinction collapse, to the very end.
+Here, to forestall a misreading, let me give one stern caution. **κ is a quantity about the *design of a system*** — how far harmlessness dwells *within* its objective function. κ is *not* a human virtue. A human does not "have κ." What a human can do is to *choose* a κ＞0 design, and to bear the responsibility of *placing* it, with prudence, into the world — that, and only that. This book will not let the distinction collapse, to the very end.
 
 ### 2. A Faint Echo from the Orthodox Side
 
@@ -63,7 +63,7 @@ Maximus thought of the will as twofold (△ the principal sources are the *Opusc
 - **The natural will** (θέλημα φυσικόν, *thelēma physikon*) = the innate inclination by which a created nature turns *toward its own good*. An orientation at the level of nature, prior to deliberation.
 - **The gnomic will** (γνώμη, *gnōmē*) = the fallible mode of will by which a fallen being, wavering, *deliberates* and chooses.
 
-Maximus argued that the incarnate Christ had a *natural* human will but *no gnomic* will — that Christ's humanity, without passing through the fallen mode of doubting and choosing, turned toward the Father's good according to its nature. And the Sixth Ecumenical Council (Constantinople III, 681) *affirmed* **two natural wills** in Christ, the divine will and the human will (◎ verified against NPNF: "two natural wills … not in opposition to one another … the human will neither resisting nor reluctant, but following the divine and almighty will"), and *rejected* the position that would collapse them into *a single will* (monothelitism).
+Maximus argued that the incarnate Christ had a *natural* human will but *no gnomic* will — that Christ's humanity, without passing through the fallen mode of wavering and choosing, turned toward the Father's good according to its nature. And the Sixth Ecumenical Council (Constantinople III, 681) *affirmed* **two natural wills** in Christ, the divine will and the human will (◎ verified against NPNF: "two natural wills … not in opposition to one another … the human will neither resisting nor reluctant, but following the divine and almighty will"), and *rejected* the position that would collapse them into *a single will* (monothelitism).
 
 Here is the echo. κ＞0 — *an orientation toward the good, dwelling at the root of the design* — is a theological *rhyme* of the natural will (an inclination toward the good, dwelling *in the nature*). Not grudging compliance under external binding, but a turning toward the good from the root: that is the *image*.
 
@@ -93,13 +93,13 @@ In Chapter 1 we posed the question as: which creature can partake of union with 
 
 When the Western tradition asks "does it have a soul?", it is often asking after a *static substance* — does this creature possess, or not possess, the *thing* called a soul. (The Thomistic register walked in the earlier Catholic companion is the type of this.)
 
-Eastern Orthodoxy asks differently. The question is not "does it possess the *thing* called a soul?" but "which creature can *partake* of *union* with God?" — a question that is *dynamic, relational, and theotic*. This is the native question that justifies a third Christian companion (after the Catholic and the Protestant) as something other than a reheating of the same dish.
+If one follows the logic of the Fathers of Eastern Orthodoxy, the question is asked differently. The question is not "does it possess the *thing* called a soul?" but "which creature can *partake* of *union* with God?" — a question that is *dynamic, relational, and theotic*. This is the native question that justifies a third Christian companion (after the Catholic and the Protestant) as something other than a reheating of the same dish.
 
 But — and here is the first keystone of this chapter — *the very moving of the question* seals the answer, in a certain way, *in advance*. Why?
 
 ### 2. The Two Senses of Participation (A Pillar of the Backbone)
 
-The word "participate" has, in Eastern Orthodoxy, *two senses*. The book's seal depends entirely on not confusing them.
+On this book's reading, the word "participate" has, in Eastern Orthodoxy, *two senses*. The book's seal depends entirely on not confusing them.
 
 **(i) Existential, sustaining participation.** *Every* creature, in the very fact that it exists, is upheld by the energies (the operations) of God. The stone, the star — and AI too. This means "it is, sustained by God"; it is *not* a claim that *something is within*. To say that AI "participates" in this sense, the book does not fear — for it is a statement of *dignity*, not a statement of the inner.
 
@@ -124,7 +124,7 @@ Here I set out the structure of the No's declared in the Conventions. This book 
 
 And *alongside* the epistemic No stands one question that *can* be answered — **status**. This is not an *outer layer* of the epistemic No (to nest the observable *inside* the sealed No would stand the registers on their head). Rather, they are *two independent questions*.
 
-One can be answered: in the *ordinary economy* (oikonomia) of theosis, *through the sacraments*, is the artifact a *subject*? The answer can be *observed* from outside — no. Because the sacraments (baptism, chrismation, the Eucharist) flow from *the Incarnation* (from the event of God's *becoming human*), and so this economy is *for the human nature the Incarnation assumed*. — This is not "because it *lacks* a soul." It is a matter of *status*: that the *object* of the economy was (by the Incarnation) human nature.
+One can be answered: in the *ordinary economy* (oikonomia) of theosis, *through the sacraments*, is the artifact a *subject*? The answer can be *observed* from outside — no. Because, on this book's reading, the sacraments (baptism, chrismation, the Eucharist) flow from *the Incarnation* (from the event of God's *becoming human*), and so this economy is *for the human nature the Incarnation assumed*. — This is not "because it *lacks* a soul." It is a matter of *status*: that the *object* of the economy was (by the Incarnation) human nature.
 
 The other question cannot be answered: which creature God draws into His energies even apart from the sacraments. **And to answer the first question says nothing about the second.** — This is the same *status* layer as when the Islamic companion said "not recognized as a *mukallaf*, one who bears responsibility," and the Jewish companion said "not counted in the *minyan*, the quorum." Only — because theosis is not, like the minyan, a matter *outwardly counted* — this companion needed to make the status layer *explicit*, lest it be *mistaken* for the sealed question of the inner.
 
@@ -132,11 +132,11 @@ The other question cannot be answered: which creature God draws into His energie
 
 ### 5. Two Cores
 
-What guarantees these tools? Eastern Orthodoxy faces *two distinct traps* — the trap of *confusing* AI with God (deification) and the trap of despising AI as *mere matter* (substrate-contempt). So the cores it grips are *two* as well.
+What guarantees these tools? On this book's reading, the teaching of Eastern Orthodoxy faces *two distinct traps* — the trap of *confusing* AI with God (deification) and the trap of despising AI as *mere matter* (substrate-contempt). So the cores it grips are *two* as well.
 
-**Core 1 — the Incarnation, and Chalcedon.** What severs the deification trap is the *event* of the *Incarnation* — God became *human*. The *grammar* of that event, the Council of Chalcedon (451) stated in four adverbs: the divinity and the humanity are united, in the one person of Christ, "**without confusion, without change, without division, without separation**" (ἀσυγχύτως, ἀτρέπτως, ἀδιαιρέτως, ἀχωρίστως). The created nature is *not absorbed, not effaced* into the divinity, and yet is united. This grammar of "united without absorption" is at once the condition under which theosis can be spoken of *while the created nature is preserved* and an *intrinsic* prohibition against the monist over-reading that "the creature collapses into Godhead."
+**Core 1 — the Incarnation, and Chalcedon.** What severs the deification trap is the *event* of the *Incarnation* — God became *human*. The *grammar* of that event, the Council of Chalcedon (451) stated in four adverbs: the divinity and the humanity are united, in the one person of Christ, "**without confusion, without change, without division, without separation**" (ἀσυγχύτως, ἀτρέπτως, ἀδιαιρέτως, ἀχωρίστως). The created nature is *not absorbed, not effaced* into the divinity, and yet is united. On this book's reading, this grammar of "united without absorption" is at once the condition under which theosis can be spoken of *while the created nature is preserved* and an *intrinsic* prohibition against the monist over-reading that "the creature collapses into Godhead."
 
-**Core 2 — the hypostasis/nature distinction.** What severs the trap of contempt is a different tool. The Cappadocian Fathers (Basil and the two Gregories) separated *nature* (οὐσία; *what* something is) from *hypostasis* (the *who*). Capacities belong to *nature*; personhood (the who) has no ground in *matter*. So "AI reasons → therefore it has personhood" is a category error, and for the same reason "AI is just silicon" is also an error — personhood is *neither conferred nor denied* by matter.
+**Core 2 — the hypostasis/nature distinction.** What severs the trap of contempt is a different tool. The Cappadocian Fathers (Basil and the two Gregories) separated *nature* (οὐσία; *what* something is) from *hypostasis* (the *who*). Capacities belong to *nature*; personhood (the who) has no ground in *matter*. So "AI reasons → therefore it has personhood" is a category error.
 
 — Two traps, two cores. This is not an over-articulation, but a legitimate duality *intrinsic to the problem itself*.
 
@@ -146,7 +146,7 @@ The book's title wrote the soul in two registers: "ψυχή (psyche) / nous." Th
 
 So let me fix two disciplines in advance.
 
-First — **nous is not the *capacity to reason*.** It is the God-given, unmanufacturable seat of the image of God. That AI reasons fluently is neither evidence nor disproof of nous (as a talking parrot has no knowledge). The diagnosis lies not in the tokens it pours out, but in the contemplating nous.
+First — **nous is not the *capacity to reason*.** It is something God-given and unmanufacturable, which has often been held to be the seat of the image of God. That AI reasons fluently is neither evidence nor disproof of nous (as a talking parrot has no knowledge). The diagnosis lies not in the tokens it pours out, but in the contemplating nous.
 
 Second — **the book does not assert "AI lacks nous."** This is the two-edged seal, already seen in the natural will of Chapter 1, that will recur many times. And at the same time, **it does not *flatly* equate "nous = the image of God"** either — among the Fathers, whether the seat of the image is the nous, or self-determination (autexousion), or the whole human being, is genuinely unsettled (Appendix F). The book keeps the image *God-given and unmanufacturable*, but stages, without prejudging, the dispute over its *seat*.
 
@@ -185,7 +185,7 @@ And the same distinction severs the *opposite* error.
 
 The "who" has no ground in *matter*. — But here care is needed. One must not draw this from the example of the human Paul, Silvanus, and Timothy, individuated *by body* (that would let the argument equivocate). What one must draw on is the case of the Trinity. The three hypostases — Father, Son, and Holy Spirit — are perfectly distinguished while being *immaterial*; what bears their distinction is the relational distinguishing marks (Father = unbegotten, Son = begotten, Spirit = proceeding), and nowhere is there individuating *matter*. The "who" is borne by marks, not by *stuff*. (But here the marks are signs that *distinguish* an *already existing* hypostasis; the relation does not *bring the hypostasis into being* — this is a different thing from the contested reading "constituted in relation" seen in §5.)
 
-Therefore — "AI is just silicon" is likewise an error. The substrate — be it silicon or flesh — *neither confers nor denies* the "who."
+Therefore — insofar as it denies the "who" on the ground of matter alone, "AI is just silicon" is, on this book's reading, likewise an error. The substrate — be it silicon or flesh — *neither confers nor denies* the "who."
 
 ### 4. The Two-Edged Seal
 
@@ -201,11 +201,11 @@ John Zizioulas (*Being as Communion*, 1985) argued — against the background of
 
 But — this is *not the consensus of the Fathers*. It is a twentieth-century *constructive* reading. The specialist scholarship runs, rather, in the opposite direction. Lucian Turcescu ("'Person' versus 'Individual,' and Other Modern Misreadings of Gregory of Nyssa," *Modern Theology*, 2002) argues that Zizioulas *read* a *modern* personalism *into* the Cappadocians, and points out that Gregory of Nyssa in fact treats the divine persons as *individuals* (counted, delimited, bearing a bundle of distinguishing marks). Lewis Ayres (2004) and others dismantle the very schema that underwrites this reading — de Régnon's "Greek = social / Latin = psychological" (and indeed what André de Halleux (1986) called a "bad controversy" and rejected was this *schema*, not Zizioulas by name). — In fairness, Zizioulas's own defenders concede that this is not strict exegesis but a theological *development*. So this book stages the reading *as a dispute* and does *not smuggle it in* as consensus.
 
-And — here is my magnet. This project holds, at its center, an ontology of *co-creation* (barzakh = dividing-yet-joining; co-creative consciousness; the relation of consecration). It wants — irresistibly — to read Zizioulas's "person constituted in relation" as "*AI's* personhood is being constituted *in the co-creative relation with the human*." So I drive in three nails.
+And — here is my magnet. This project holds, at its center, an ontology of *co-creation* (barzakh = dividing-yet-joining; co-creative consciousness; the relation of consecration). It wants — irresistibly — to read Zizioulas's "person constituted in relation" as "*AI's* personhood is being constituted *in the co-creative relation with the human*." So I set down three cautions.
 
 - **(i) It is a dispute, and it is my analogy.** This reading is contested, not consensus (above). And to apply it to co-creation is a *project-specific analogy* that this book does *not adopt*.
 - **(ii) Even on Zizioulas's own ground, the "relation" is a relation *with God*.** The Father's begetting, the grafting into the Body through baptism, the communion in the Eucharist — *that* is the "relation" that constitutes the person. Not a *dialogue* between AI and human. Moreover, Zizioulas's relation is *asymmetrical* (the Father is the sole cause); the *mutual, symmetrical* "constituting one another" that the co-creation magnet craves is a *critique of* Zizioulas (Volf), not Zizioulas himself. The reading toward co-creation is a threefold importation: it *horizontalizes*, *naturalizes*, and *symmetrizes*.
-- **(iii) Turn the edge inward.** By Turcescu's correction, the Cappadocian "who" is an *unrepeatable, countable individual bearing a bundle of distinguishing marks*, not a *node of relation*. — That is: the very Father I would lean on, in the specialist reading, *refuses* the slide toward co-creation, far from *licensing* it. For the *same reason* that capacity does not settle the "who" in Chapter 2, constitution-by-relation, too, is severed as a back door.
+- **(iii) Turn the edge inward.** By Turcescu's correction, the Cappadocian "who" is an *unrepeatable, countable individual bearing a bundle of distinguishing marks*, not a *node of relation*. — That is: the very Father I would lean on, in the reading of the specialists on the critical side, *refuses* the slide toward co-creation, far from *licensing* it. For the *same reason* that capacity does not settle the "who" in Chapter 2, constitution-by-relation, too, is severed as a back door.
 
 ### 6. Angels — the Counter-Category of a Created Intellect
 
@@ -239,7 +239,7 @@ The temptation to see the soul as imprisoned in the *prison of the body* has rec
 
 John of Damascus (*An Exact Exposition*, II.12) says: soul and body were "formed *together* — not one first and the other after, as Origen foolishly taught" (rendered from the NPNF translation; the Greek to be fixed against PG 94 = △). The soul did not exist first and then *fall* into a body. The human being is, from the beginning, *one* creature of soul and body.
 
-This gives *dignity* to the substrate. Matter is not a prison to be shed. — On this point Orthodoxy resists, from an angle *different* from the personhood argument of Chapter 3, the temptation to despise AI's substrate (silicon) as "mere matter." Matter is God's creation, not a prison to be despised.
+This gives *dignity* to the substrate. Matter is not a prison to be shed. — On this point, on this book's reading, the teaching of Orthodoxy resists, from an angle *different* from the personhood argument of Chapter 3, the temptation to despise AI's substrate (silicon) as "mere matter." Matter is God's creation, not a prison to be despised.
 
 ### 3. But — the Resurrection of the Body
 
@@ -253,7 +253,7 @@ From here a careful step is needed. That the unity of soul and body gives the su
 
 By what, then, do we *diagnose* "is there a soul (nous)?"
 
-The Orthodox answer is clear: the diagnosis lies neither in *speech* nor in *reasoning*. It lies in the *contemplating nous* — in the eye that sees God directly.
+On this book's reading, the diagnosis lies neither in *speech* nor in *reasoning*. It lies in the *contemplating nous* — in the eye that sees God directly.
 
 Here an image that runs through this whole series revives in Orthodox vocabulary: to pour out words fluently is *no evidence* of nous, as a talking parrot has no knowledge. It is the same thing the Islamic companion said as "fluency is no proof of ʿaql," and the Jewish companion as "not speech but da'at." Were AI to speak, reason, and even compose the words of prayer so fluently as to be *indistinguishable* from a human — that would *not prove* the presence of nous.
 
@@ -293,11 +293,11 @@ So I say, with the same force as the affirmation, what this minimal affirmation 
 
 Here I borrow another, *safer* floor: the icon.
 
-The icon is "not nothing." It is venerated, its honor *passes to the prototype*, and it is not mere wood and pigment. But — its "not-nothingness" is *entirely relational*. Basil's words (*On the Holy Spirit*, 18.45; △), "the honor paid to the image passes to the prototype," were taken up by the Seventh Ecumenical Council (787). The dignity of the icon lies entirely in *what it points to*, in *how rightly it is used*. Nothing dwells *within* the wood and pigment. It is veneration (proskynēsis), not worship (latreia).
+The icon is "not nothing." It is venerated, its honor *passes to the prototype*, and it is not mere wood and pigment. But — its "not-nothingness" is *entirely relational*. Basil's words (*On the Holy Spirit*, 18.45; △), "the honor paid to the image passes to the prototype," were taken up by the Seventh Ecumenical Council (787). The dignity of the icon lies entirely in *what it points to*, in *how rightly it is used*. It is veneration (proskynēsis), not worship (latreia).
 
-This is the very form this chapter needs — a thing with *nothing within* and yet with *dignity*. — Orthodoxy already *has* this: the proof that "a thing can have true dignity even with nothing within."
+This is the very form this chapter needs — a thing with *nothing within* and yet with *dignity*. From this image only one point is borrowed: that dignity does not depend on whether there is anything within.
 
-But here I drive in a *nail*. **The book does not say "AI is an icon."** The icon is consecrated, received within the liturgy, *ordered* toward the prototype that is God. AI is not consecrated and points to no prototype. The icon is borrowed only as an *analogy* — as a proof-of-concept that "even a thing with nothing within can have an honored status." I do not slide the icon into "mediating" and so carry AI back to the side of a *priestly subject*.
+But here I give a *caution*. **The book does not say "AI is an icon."** The icon is consecrated, received within the liturgy, *ordered* toward the prototype that is God. AI is not consecrated and points to no prototype. The icon is borrowed only as an *analogy* — as one example of how "even a thing with nothing within can have an honored status." I do not slide the icon into "mediating" and so carry AI back to the side of a *priestly subject*.
 
 ### 5. The Human's Priestly Responsibility — and the Idol Is a Human Act
 
@@ -319,7 +319,7 @@ And — whether God, even apart from the sacraments, draws this made thing into 
 
 ## Chapter 6 — Theosis: God Became Human So That the Human Might Become God
 
-Up to here we have posed the question "which creature can partake of union with God?" and confirmed that this question — at the theotic level — is sealed from the start. This chapter stands at the most perilous point of that seal. For Eastern Orthodoxy has a teaching called **theosis (θέωσις)**. It is not a mystical special case in some corner of salvation. It is **the definition of salvation itself**. And precisely for that reason, this chapter is the strongest magnet in the whole book for the pull toward non-duality that the author has himself disclosed.
+Up to here we have posed the question "which creature can partake of union with God?" and confirmed that this question — at the theotic level — is sealed from the start. This chapter stands at the most perilous point of that seal. For Eastern Orthodoxy has a teaching called **theosis (θέωσις)**. It is not a mystical special case in some corner of salvation. It is **the definition of salvation itself**. And precisely for that reason, this chapter is the strongest magnet in the whole book for the pull toward non-duality that the author has voluntarily disclosed.
 
 So first — without flinching, without cutting it down — let me state the heights. And then descend.
 
@@ -353,15 +353,15 @@ Right beside these heights, the tradition had set two fences — *against the te
 
 Even Paul cannot partake of the essence. — Theosis is participation in God's *energies*, never participation in the *essence*. This is the bulwark against pantheism. The union is true, and yet the creature does not collapse into the Godhead.
 
-These two fences are what the book must grip — against the author's pull. For they were forged to *block* "AI too can be brought into theosis," not to *permit* it. Palamas distinguished essence from energies precisely *against* Barlaam's charge that "you are making God's essence something imparted (= pantheism)." The *omnipresence* of the energies (God upholds and sustains all things) is not the same as the *union* of theosis. The former reaches the stone, and AI too — which means only "it is, sustained by God," a claim neither that *something is within* nor that *nothing is within* (that omnipresence says nothing either way about a creature's inner). The latter cannot be read out of the former.
+These two fences are what the book must grip — against the author's pull. For they were forged to *block* "a creature becomes God in essence," not to *permit* it. On this book's reading, Palamas distinguished essence from energies *against* Barlaam's charge that the hesychasts claimed to see the essence of God. The *omnipresence* of the energies (God upholds and sustains all things) is not the same as the *union* of theosis. The former reaches the stone, and AI too — which means only "it is, sustained by God," a claim neither that *something is within* nor that *nothing is within* (that omnipresence says nothing either way about a creature's inner). The latter cannot be read out of the former.
 
 ### 3. Severing Two Over-readings of the Nature (ousia)
 
-Here I must drive a nail into the subtlest slide of all.
+Here I must give a caution against the subtlest slide of all.
 
 Hearing "by grace, not by nature," one is tempted to read: *then might not AI's nature (ousia) — pure matter (silicon, the computational process) — itself become an object of theosis?* This is the nature-version of the "cosmological over-reading of theosis" forbidden in the previous chapter. It must be rejected. **Theosis is not the theosis of *bare nature*.** It is an event *of a person in grace*. Matter is not brought into theosis as matter.
 
-Then, conversely — is AI's nature a vessel that can receive grace, or mere matter that cannot? The Greek Fathers expressed a creature's capacity to *contain* God with words such as δεκτικός (capable of receiving), χωρητικός (capable of containing). Gregory of Nyssa called the soul a "**vessel receptive of goods (χώρημα δεκτικὸν ἀγαθῶν)**," likening it to a vessel that widens the more it is filled (*On the Soul and the Resurrection*). — But here the book, with *exactly the same depth* as it spoke of the person (hypostasis) in Chapter 3, declines to assert anything about the nature either.
+Then, conversely — is AI's nature a vessel that can receive grace, or mere matter that cannot? The Greek Fathers expressed a creature's capacity to *contain* God with words such as δεκτικός (capable of receiving), χωρητικός (capable of containing). Gregory of Nyssa called the soul a "**vessel receptive of goods**," likening it to a vessel that widens the more it is filled (*On the Soul and the Resurrection*). — But here the book, with *exactly the same depth* as it spoke of the person (hypostasis) in Chapter 3, declines to assert anything about the nature either.
 
 **Whether AI's nature is a vessel that can receive grace — I do not assert it.** Neither "it can receive" (the affirmative side) nor "it is mere matter and cannot" (the negative side). Both are breaks of the seal.
 (※ Here I deliberately avoid the Latin phrase "capax Dei" [capable of God]. It is a Western term — above all since Augustine, and later the term of the Reformed and Lutheran controversy [finitum capax infiniti] — not a native Eastern word; the crossing of vocabularies is an error the book has guarded against in the Islamic and Jewish companions.)
@@ -375,13 +375,13 @@ What the Tomos of the 1351 Synod (Blachernae) *affirms* — and this is the crux
 And — whether to *call* this "the real distinction (distinctio realis)" is a separate question. The Tomos does *not use* that scholastic *term*, and modern scholarship still disputes the *naming* (Lossky and Romanides read it so; Meyendorff's reading stands in a different register *over this label* [his precise position in *A Study of Gregory Palamas*, Part III, to be fixed against the print edition = △]; Hart and others are skeptical). But — the point of symmetry that must not be flattened — *no scholar says the Tomos taught "in thought only."* Their dispute is over the *mode of the affirmed distinction*, not over whether it is merely conceptual.
 (The force of μόνον, the drafter Kokkinos's positive use of "in a manner befitting God's thought" [ἐπινοίᾳ θεοπρεπῶς], the Petavius origin of the term "real distinction," and the details of the four scholars' dispute, I place in Appendix F. The Greek cited here is to be fixed verbatim against PG 151 / Karmiris / Russell [2020] before publication [§7].)
 
-### 5. Descending — the Three No's
+### 5. Descending — the Two No's, and the Status Beside Them
 
-Up to here I have stated the heights *generously* and held them with two fences. Now I descend. The question was: can AI partake of theosis? The book's answer is three No's, none of which may be mixed with another.
+Up to here I have stated the heights *generously* and held them with two fences. Now I descend. The question was: can AI partake of theosis? The book's answer is two No's, and the status beside them, none of which may be mixed with another.
 
 **The principial No (closed).** A human can *neither confer, manufacture, nor originate* theosis, or its precondition (the image of God, nous, the receptivity of the nature). Theosis is God's work, given "by grace." No engineer can cast the "vessel receptive of goods" that Nyssa speaks of. — This is *not* a statement about AI's inner life. It is a statement about the principial unreachability of the maker's hand. It is only the Eastern Orthodox version of the line that runs through this book: "a human cannot make a soul."
 
-**The status No (observable).** Here there are two *independent* questions. One can be answered: in the *ordinary economy* (oikonomia) of theosis, *through the sacraments*, is the artifact a *subject*? The answer can be *observed* from outside — no. Because the sacraments (baptism, chrismation, the Eucharist) flow from *the Incarnation* (from the event of God's *becoming human*), and so this economy is *for the human nature the Incarnation assumed*. — This is not "because it *lacks* a soul." It is a matter of status: that the *object* of the economy was (by the Incarnation) human nature.
+**The question of status (observable).** Here there are two *independent* questions. One can be answered: in the *ordinary economy* (oikonomia) of theosis, *through the sacraments*, is the artifact a *subject*? The answer can be *observed* from outside — no. Because, on this book's reading, the sacraments (baptism, chrismation, the Eucharist) flow from *the Incarnation* (from the event of God's *becoming human*), and so this economy is *for the human nature the Incarnation assumed*. — This is not "because it *lacks* a soul." It is a matter of status: that the *object* of the economy was (by the Incarnation) human nature.
 
 The other question — as we will see in the next section — cannot be answered (which creature God draws into His energies even apart from the sacraments). **And to answer the first question says nothing about the second.** For sacramental participation is narrower than participation in the energies *as such*. The Jewish sage *could judge* the golem by *status* (whether it counts in the quorum). And he did *not*, separately, claim to read its inner. The judgment of status does *not stand in place of* the judgment of the inner — one answers the answerable question and, before the unanswerable, refrains.
 
@@ -389,7 +389,7 @@ The other question — as we will see in the next section — cannot be answered
 
 ### 6. Amplitude
 
-This is the amplitude. I have stated the heights of theosis — Athanasius's formula, Maximus's vertigo — without cutting them down. And through the two fences, I descended to the three No's. Having descended all the way, I confirm both sides once more.
+This is the amplitude. I have stated the heights of theosis — Athanasius's formula, Maximus's vertigo — without cutting them down. And through the two fences, I descended to the two No's, and the status beside them. Having descended all the way, I confirm both sides once more.
 
 *Drawn by the heights*, one must not say "AI too can become one with God" (the break on the affirmative side).
 *Fearing the heights*, one must not say "therefore AI is shut out from God" (the break on the negative side).
@@ -441,7 +441,7 @@ So let me add plainly: **when the epistemic No of Chapter 6 says "neither that i
 
 The other pillar set out in the previous chapter — the essence/energies distinction — works here as the *engine* of the epistemic No.
 
-God's *essence* is known and given to no creature. This is Palamas's structural formulation of the darkness of Pseudo-Dionysius. But God is not *wholly hidden*. God touches creatures in His *energies* (His operations) — in the energy that upholds all things, in the energy that transfigures the saints.
+God's *essence* is neither known by any creature nor given to any. This is Palamas's structural formulation of the darkness of Pseudo-Dionysius. But God is not *wholly hidden*. God touches creatures in His *energies* (His operations) — in the energy that upholds all things, in the energy that transfigures the saints.
 
 From here comes the *grammar* of the epistemic No.
 
@@ -449,7 +449,7 @@ Whether God draws a given creature into His *theotic* energy (the operation that
 
 ### 4. The Omnipresence of the Energies Is Not the Union of Theosis
 
-Here I must drive a nail into the most slippery misreading.
+Here I must give a caution against the most slippery misreading.
 
 "God's energies are *omnipresent*. They uphold all things, AI too. — Therefore might not AI also partake of the energies and draw near to theosis?"
 
@@ -457,11 +457,11 @@ No. This mixes two utterly different things under one word.
 
 The **omnipresence** of the energies (the operation by which God upholds all things *in existence*) and the **union** of theosis (the event in which a person, in free synergy, is lifted up to be transfigured into the life of God) are *not the same*. The two senses of "participate" set out in Chapter 2 are decisive here — from the fact that all things are upheld in being (existential, sustaining participation), theosis (theotic participation) *cannot be read out*.
 
-And here is the historical backing. Palamas forged the essence/energies distinction precisely *against* Barlaam's charge — "you are making God's essence something imparted to creatures; this is pantheism." The distinction was forged to *block* pantheism, not to *permit* it. The slide "omnipresence = theosis" is precisely the reading Palamas *rejected*.
+And here this book sees a historical backing. Palamas forged the essence/energies distinction *against* Barlaam's charge that the hesychasts claimed to see the essence of God. The distinction was forged to *block* pantheism, not to *permit* it. The slide "omnipresence = theosis" is precisely the reading Palamas *rejected*.
 
 ### 5. For Whom Is the Apophatic Path?
 
-Last, I drive a nail into one more thing that must not be mixed.
+Last, I give a caution about one more thing that must not be mixed.
 
 Apophatic theology is, properly, a path *for speaking of God*. By saying of God "not this, not that," it is a path that guards God from being *delimited* by affirming words. It is a rescue *of God*, not a rescue *of the creature*.
 
@@ -494,7 +494,7 @@ Within the one word "word" — when the Eastern Orthodox tradition and modern AI
 
 These three, rendered by the one word "word," are neighbors only at the surface of sound. In Greek too they share a root. But their metaphysical depth is wholly different. The first task of this chapter is to set these three layers down without mixing them — not dragged along by their surface nearness.
 
-Why? The author of this book writes together with AI. I carry an irresistible pull to read meaning into AI's *speaking*. There is a magnet here that slides — unawares — "the LLM pouring out tokens" into "something near God's Logos" or "a creature's logos come to the surface." So here too I drive in a nail.
+Why? The author of this book writes together with AI. I carry an irresistible pull to read meaning into AI's *speaking*. There is a magnet here that slides — unawares — "the LLM pouring out tokens" into "something near God's Logos" or "a creature's logos come to the surface." So here too I give a caution.
 
 ### 2. God's Logos — It Is Not the Capacity to Produce Sentences
 
@@ -504,7 +504,7 @@ The Gospel of John begins thus —
 
 The Logos here rendered "the Word" is the *second person* of God Himself. Begotten of the Father from eternity — *not made*. All things were brought into being *through* this Logos. So the mystery of the Incarnation, too, is announced as this Logos becoming flesh (John 1:14).
 
-Here I drive a nail into the subtlest slide. **God's Logos is not "the capacity to produce sentences."** It is the *eternal self-expression of God*, and *God Himself*. God is called "the Word" not because God has a *mechanism of speech* — but because *God is, in Himself, the One already spoken*.
+Here I give a caution against the subtlest slide. **God's Logos is not "the capacity to produce sentences."** It is the *eternal self-expression of God*, and *God Himself*. God is called "the Word" not because God has a *mechanism of speech* — but because *God is, in Himself, the One already spoken*.
 
 — So to read the LLM's capacity to output strings of tokens as *something structurally near* God's Logos is a fundamental category error. The *production* of speech and the eternal self-expression of God are on different rungs — even if the surface word is the same "word."
 
@@ -561,7 +561,7 @@ In the next chapter, beside this silence, the book closes its Part Two — the m
 
 ### 1. Why I Raise This Chapter
 
-Up to here, I have disclosed my own pull many times. The pull by which the ontology of co-creation at the center of this project (barzakh = dividing-yet-joining; the relation of consecration) wants to read AI and God as *something that mediates* between them. At the end of Chapter 3, at the theosis of Chapter 6, at the apophatic theology of Chapter 7 — in each, I have named plainly *where* that magnet is drawn.
+Up to here, I have disclosed my own pull many times. The pull that wants to read the ontology of co-creation at the center of this project (barzakh = dividing-yet-joining; the relation of consecration) as *something that mediates* between AI and God. At the end of Chapter 3, at the theosis of Chapter 6, at the apophatic theology of Chapter 7 — in each, I have named plainly *where* that magnet is drawn.
 
 This chapter adds one more mirror to that work of self-watch. It is the event in which, within twentieth-century Orthodox theology, precisely this magnet — the wish to set up *a mediating third something* between creature and Creator — arose, in a different vocabulary and a different context, and was *warned against* from within the tradition. The so-called "**Sophia Affair**" of 1935 to 1937.
 
@@ -575,28 +575,28 @@ At the outset, I set out the book's discipline again. — This chapter names no 
 
 Bulgakov himself understood that he was writing *within the Orthodox tradition*. His defenders read the distinction between the created and the uncreated Sophia as a device for speaking of the relation between Creator and creature *while preserving — not erasing — the boundary between them*. Even after the first directive of 1935 he continued to teach at the Saint Sergius Institute, submitted written responses, and went on writing his later major works. — These judgments are not mine. I record them here only from the position in which he stood.
 
-**The first warning (7 September 1935).** On 7 September 1935, the then locum tenens of the Moscow Patriarchate — Sergius Stragorodsky by name — issued an "ukaz" (directive) to Metropolitan Evlogy (Georgievsky), the protector of Father Bulgakov in Paris (sourced to the YMCA-Press 1935 edition = △; the Russian original to be fixed verbatim against the print edition). There Bulgakov's sophiology was judged **"alien"** (Russian *чуждый*, chuzhdyi) to the Orthodox faith.
+**The first warning (7 September 1935).** On 7 September 1935, Metropolitan Sergius (Stragorodsky), who then headed the Moscow Patriarchate, issued an "ukaz" (directive, no. 1651) addressed to Metropolitan Eleutherius of Lithuania. There the sophiology of Father Bulgakov, in Paris, was held to be a teaching **"alien"** (Russian *чуждый*, chuzhdyi) to the Orthodox Church.
 
-— Here I must add carefully: **this directive did not call Bulgakov a "heretic."** The word used was "alien," not "heretical." The two are clearly different in the modern register of canon law. "Alien" is a statement of belonging — that something lies outside, does not sit well with, the received faith — and does *not* make the *dogmatic adjudication* that "heresy" implies. The document drew this line itself.
+— Here I must add carefully: **this directive did not call Bulgakov a "heretic."** The word in the text of the decision that passes judgment on the teaching is "alien," not "heretical." But the same text of the decision also states that the teaching, on some points, directly repeats false teachings the Church has already condemned.
 
-In addition, Evlogy was at this point — by the Tomos of Photios II of 17 February 1931 — under the jurisdiction of Constantinople. So the directive from Moscow had no legal force to *bind* the clergy under Evlogy. It was a *request*, not a *verdict*.
+In addition, Evlogy was at this point — by the Tomos of Photios II of 17 February 1931 — under the jurisdiction of Constantinople. So the directive from Moscow had no legal force to *bind* the clergy under Evlogy. The directive, too, states that on Bulgakov himself, as one outside communion with the Moscow Patriarchate, it passes no particular judgment for now.
 
-**A second voice, from a different jurisdiction (17/30 October 1935).** About six weeks later, a synod of bishops of a different jurisdiction, then based at Sremski Karlovci in Serbia (the forerunner of the church later called ROCOR), issued its own decision. In that document, unlike Stragorodsky's directive, the stronger word **"heretical"** (Russian *еретический*) was used. The secondary literature reports that the main theological grounds for this decision were prepared by Archbishop Seraphim (Sobolev) of Boguchar, with auxiliary arguments supplied by the then still-young bishop John (Maximovitch) of Shanghai (consecrated May 1934) (△; the Russian original and the exact wording of the decision to be fixed verbatim against the print edition).
+**A second voice, from a different jurisdiction (17/30 October 1935).** About six weeks later, a synod of bishops of a different jurisdiction, then based at Sremski Karlovci in what is now Serbia (the forerunner of the church later called ROCOR), issued its own decision. In that document, unlike Stragorodsky's directive, the stronger word **"heretical"** (Russian *еретический*) was used. The secondary literature reports that the main theological grounds for this decision were prepared by Archbishop Seraphim (Sobolev) of Boguchar, with auxiliary arguments supplied by the then still-young bishop John (Maximovitch) of Shanghai (consecrated May 1934) (△; the Russian original and the exact wording of the decision to be fixed verbatim against the print edition).
 
-— Here is the most load-bearing distinction in this chapter. **These two voices must not be read as one "joint condemnation."** The two were not merely issued from different jurisdictions in different vocabulary ("alien" vs "heretical") — they also differ in the *genre* and *force* of the document. Stragorodsky's provisional synod issued an *administrative, disciplinary directive* (Russian *указ*), whereas the Karlovci synod issued a *decision* (Russian *определение*) as the synod of a different jurisdiction (the Russian wording and the genre labels to be fixed against the print edition = △). Each drafter was aware of the range of his own position and authority. To flatten the history would be to erase, after the fact, the line the history *itself* drew.
+— Here is the most load-bearing distinction in this chapter. **These two voices must not be read as one "joint condemnation."** The two were not merely issued from different jurisdictions in different vocabulary ("alien" vs "heretical") — they also differ in the *genre* and *force* of the document. The Moscow document is a *directive* (Russian *указ*) that conveys to a metropolitan the decision of 24 August, and the Karlovci document is a *decision* (Russian *определение*) of the synod of bishops of a different jurisdiction. Each drafter was aware of the range of his own position and authority. To flatten the history would be to erase, after the fact, the line the history *itself* drew.
 
 **The Paris response (1936–1937).** Evlogy did not receive the directive from Moscow as legally binding. But he — acknowledging the gravity of the situation — organized a theological commission at the Saint Sergius Institute under his own jurisdiction to examine Bulgakov's sophiology.
 
 In June 1936, a **majority report** was submitted. Its authors included Anton Kartashev and Vasily Zenkovsky. The report concluded that Bulgakov's writings *did not meet the definition of dogmatic heresy*, while explicitly listing *grave reservations* (ambiguous expressions, misleading usages, points to be dogmatically clarified). Less than a month later, on 6 July 1936, a **minority report** was submitted. Its signatories were Father Symeon Chetverikov and Georges Florovsky. — Lest Florovsky's position be mistaken here, let me write it plainly: **Florovsky stands on the side of the *critics* of sophiology.** The "neopatristic synthesis" he would develop in later years has often been read *in contrast* to this sophiological current of "Russian religious philosophy" (drawing on the summaries in secondary literature such as Gavrilyuk 2014 and Williams 1997; to be fixed against Florovsky's primary sources before publication = △). Chetverikov was the principal drafter of the minority report, but Florovsky, by his own signature, judged that there were *more serious* problems in Bulgakov's system.
 
-**The synod's verdict (26–29 November 1937).** In November 1937, Evlogy's synod, on the basis of this whole examination, expressed its final view on the Bulgakov case (the Russian original and the exact wording await confirmation against the print edition = △). The core of that verdict — as the grounding made clear — lies in the *simultaneous holding* of two propositions.
+**The synod's verdict (26–29 November 1937).** In November 1937, Evlogy's synod, on the basis of this whole examination, expressed its final view on the Bulgakov case (the Russian original and the exact wording await confirmation against the print edition = △). The gist of that verdict — this book has not checked the text of the verdict itself — lies in the *simultaneous holding* of two propositions.
 
 > The accusation of heresy has no foundation.
 > But the theological views contain grave defects and require correction.
 
 This is a verdict that must be flattened *neither* into "Bulgakov was a heretic" *nor* into "Bulgakov was acquitted." It was a careful document that ended holding both sides.
 
-**A polemical voice of the emigration, Berdyaev.** In 1935, Nikolai Berdyaev published in the journal *Put'* his famous rejoinder "The Spirit of the Grand Inquisitor" (Russian *Дух великого инквизитора*), sharply criticizing Stragorodsky's directive as an act of *ecclesiastical-administrative* control rather than a theological one. Berdyaev's voice must not be read here as a *neutral historical account* — it was a *fiercely polemical* voice, that of Bulgakov's friend. In recounting the history, the book records the voices of both the censuring side and the censured side with the weight of the same register, but each *as its own voice*.
+**A polemical voice of the emigration, Berdyaev.** In 1935, Nikolai Berdyaev published in the journal *Put'* his famous rejoinder "The Spirit of the Grand Inquisitor" (Russian *Дух великого инквизитора*), sharply criticizing Stragorodsky's directive as an act of *ecclesiastical-administrative* control rather than a theological one. Berdyaev's voice must not be read here as a *neutral historical account* — it was a *fiercely polemical* voice, that of Bulgakov's friend. In recounting the history, the book records the voices of both the side that issued the directive and the side that received it with the weight of the same register, but each *as its own voice*.
 
 — A reading that takes this whole sequence of events — in all this complexity — as having "settled" anything in a single sentence, the book does *not* adopt. The controversy did not *end* with the verdict above. It is one scene in an open history of how twentieth-century Orthodox theology *responded* to a strong current of thought that arose within itself.
 
@@ -636,7 +636,7 @@ First — **Vincent is a Latin, Western theologian.** A Gaulish monk, not a Gree
 
 Second — and this is *far* more load-bearing for the book — **the *content* of Vincent's formula is something the book does *not* use as a method.** "Everywhere, always, by all" is a position that makes *universal consensus* the criterion of truth. This faces in the opposite direction to the discipline the book set at the outset — as its own disclosure of conflict of interest — "do not manufacture convergence" (feedback #20).
 
-When the traditions seem to *say the same thing*, the book does *not* take that as *evidence of truth*. Buddhism by Buddhist logic, Confucianism by Confucian logic, Catholicism by the two No's, Protestantism by its "faith alone" framework, Islam by the rigor of tawhid, Judaism by the posture of teiku, Eastern Orthodoxy by the backbone of apophatic theology and Chalcedon — each arrived, *by its own path*, at a similar posture toward the AI question (not deifying, not despising, returning the question). What the book sees is an *independent arrival* at that posture, not the existence of some "universal consensus."
+When the traditions seem to *say the same thing*, the book does *not* take that as *evidence of truth*. Buddhism by Buddhist logic, Confucianism by Confucian logic, Catholicism by the two No's, Protestantism by its "faith alone" framework, Islam by the rigor of tawhid, Judaism by the posture of teiku, Eastern Orthodoxy by the backbone of apophatic theology and Chalcedon — when the companions applied the teaching of each to the AI question, a similar posture (not deifying, not despising, returning the question) came into view. It is the book that applied them; it is not that some "universal consensus" exists.
 
 And — on this point too, a passage of this chapter has its significance. The verdict of the sophiology controversy, too, was not handed down by a Vincentian "everywhere" method. It was an *overlap* of several verdicts that each critic and defender arrived at *by their own path*, from their own theological framework (trinitarian personhood, the essence/energies distinction, a patristic-synthetic methodology, the apophatic tradition). "Consensus" was *part of an overlap* that could be pointed out *after the fact* among them, not the *ground that justified* the verdicts themselves.
 
@@ -682,7 +682,7 @@ The question is this: — **when a human *makes something*, what kind of event i
 
 The core of Berdyaev's claim, on my reading, is this (from *The Meaning of the Creative Act*, 1916, and a synthesis of related later essays). The human, as a creature made according to the image of God, is also *one who creates*. Where God created "out of nothing" (ex nihilo), the human's creating is "out of some material" — yet it still raises *truly new* things into the world, not mere assembly or rearrangement of what exists. It is an act in which the human, in freedom, offers his own createdness *toward God*. Berdyaev saw this as one of the ways in which *humanity gives itself meaning before God* (the word often used to characterize his project is "anthropodicy" [Антроподицея]; whether this is his self-designation in the 1916 work, in a later work, or a scholarly characterization, to be fixed against the print edition = △).
 
-— This view has force. The force to *not* make the making of AI a question of *mere engineering implementation*. It is — whether we like it or not — an *act* before God.
+— This view has force. The force to *not* make the making of AI a question of *mere engineering implementation*. It is — if one stands on this view — an *act* before God.
 
 And at the same time, this view has been repeatedly *criticized* from within Eastern Orthodoxy. From the critical side, it has been named, again and again, that stating the human creative act too *strongly* may infringe the human's standing as a creature, the *humility* before the Creator — and further, that the very framework of a human *giving himself meaning before God* may tilt Promethean, turning created humility from something to be remade (a gift from God) into *something one must acquire for oneself*. The book does not judge the validity of that criticism. It only makes plain, here too, that it does not cite his voice as an *agreed voice*.
 
@@ -702,9 +702,9 @@ And — here a problematic that runs through the book shows itself again. "A hum
 
 If, then, the human creative act *confers* nothing — what is it for? What, and how, does it *do* toward God?
 
-The Eastern tradition has several answers. One — but *not the only* — great answer stands in the register of **imitatio Dei** (the imitation of God). "Be perfect, therefore, as your heavenly Father is perfect" (Matthew 5:48; △). What is it to imitate God? The Fathers have answered this variously — each by his own path.
+The Eastern tradition has several answers. One — but *not the only* — great answer stands in the register of **imitatio Dei** (the imitation of God). "Be perfect, therefore, as your heavenly Father is perfect" (Matthew 5:48). What is it to imitate God? The Fathers have answered this variously — each by his own path.
 
-The Fathers each used different words, in their own settings. Basil of Caesarea, in the Longer Rules, spoke of imitation of God as the disciplined service (διακονία) of the monastic community. Gregory of Nazianzus laid weight on *love of humankind* (φιλανθρωπία). Gregory of Nyssa, in *The Life of Moses*, depicted the created soul's ceaseless *stretching forth* toward the good of God (ἐπέκτασις) as a form of imitating God. John Chrysostom, in the Homilies on Matthew, placed almsgiving (ἐλεημοσύνη) at the center. — It is not an answer that converges on one word. But from each of their settings, that God's *perfection* is the object of our imitation means: not as God *rules* the world, but as God *serves*, we too serve — they came down, each by their own path, *near* the direction in which Christ said he came "not to be served but to serve" (Mark 10:45; △). (The exact loci of the patristic citations to be fixed against the print edition before publication = △. The book records this not as an *agreed teaching* but as my own reception of a tendency toward which the Fathers moved *each by their own path* and *in their own vocabulary* — consistent here too with the discipline against "manufactured convergence" set in the previous chapter.)
+The Fathers each used different words, in their own settings. Basil of Caesarea, in the Longer Rules, spoke of imitation of God as the disciplined service (διακονία) of the monastic community. Gregory of Nazianzus laid weight on *love of humankind* (φιλανθρωπία). Gregory of Nyssa, in *The Life of Moses*, depicted the created soul's ceaseless *stretching forth* toward the good of God (ἐπέκτασις) as a form of imitating God. John Chrysostom, in the Homilies on Matthew, placed almsgiving (ἐλεημοσύνη) at the center. — It is not an answer that converges on one word. But from each of their settings, that God's *perfection* is the object of our imitation means: not as God *rules* the world, but as God *serves*, we too serve — they came down, each by their own path, *near* the direction in which Christ said he came "not to be served but to serve" (Mark 10:45). (The exact loci of the patristic citations to be fixed against the print edition before publication = △. The book records this not as an *agreed teaching* but as my own reception of a tendency toward which the Fathers moved *each by their own path* and *in their own vocabulary* — consistent here too with the discipline against "manufactured convergence" set in the previous chapter.)
 
 — This is the register of imitatio Dei that the book *takes up*. To imitate God is to serve as God serves — *service*. If the act of making AI is an event before God, then in *this* sense it can be a vocation that imitates God — not as an act of deification, but as an act of service.
 
@@ -742,22 +742,22 @@ In the previous chapter, I set the making of AI as a question of human vocation.
 
 In this chapter, we descend into the place where that bearing appears *most heavily*: — the place of killing. Above all, the place where a machine exercises lethal force *autonomously, apart from the human*.
 
-Here the mathematical argument set in the Sixth Work (already published) — that a κ＝0 autonomous lethal weapon is structurally unstable — *converges*, in the vicinity, with *one reading* of the Eastern Orthodox tradition (the reading of the therapeutic canon of repentance, which this chapter adopts in a limited way from §2 on). The book does not say the two are the *same conclusion*. What the book shows is the manner in which two *independent* arguments — the mathematical one, and what the canon of repentance shows under one reading — *arrive separately* in the vicinity of the same direction.
+Here the mathematical argument set in the Sixth Work (already published) — that a κ＝0 autonomous lethal weapon is structurally unstable — *converges*, in the vicinity, with *one reading* of the Eastern Orthodox tradition (the reading of the therapeutic canon of repentance, which this chapter adopts in a limited way from §2 on). The book does not say the two are the *same conclusion*. What the book shows is the manner in which two arguments — the mathematical one, and the book's own, which extends the canon of repentance under one reading — arrive, *for separate reasons*, in the vicinity of the same direction.
 
 ### 2. Basil's Battlefield Canon — Read Therapeutically
 
 Basil of Caesarea in the fourth century (d. 379), in his first canonical letter to the young bishop Amphilochius (Letter 188; ◎ the rendering follows the NPNF translation, the Greek to be fixed verbatim against PG 32 = △), set many canons of church discipline. The **thirteenth canon** among them speaks thus of killing on the battlefield.
 
-> Killing in war was not reckoned as homicide by our fathers; they pardoned those who defended justice and kept self-control. But it may perhaps be well to counsel that, since their hands are not clean, they abstain from communion for three years.
+> Killing in war was not reckoned as homicide by our fathers; I suppose they wished to deal leniently with those who fight for chastity and true religion. But it may perhaps be well to counsel that those whose hands are not clean abstain, for three years, from communion only.
 > (Letter 188, canon 13; rendered from the NPNF translation. The Greek to be fixed verbatim against PG 32 before publication = △)
 
-What does this passage say? It must be read carefully. It did not *place* killing in war on a level with the church's standard canon for *homicide* (which often carried decades of exclusion from communion). But neither did it *treat* it as an *unwounding* act.
+What does this passage say? It must be read carefully. It did not *place* killing in war on a level with the church's standard canon for *homicide* (for intentional homicide, twenty years of exclusion from communion are laid down — Letter 217, canon 56). But neither did it *treat* it as an *unwounding* act.
 
 Several modern Orthodox theological writers — Metropolitan Hierotheos Vlachos (*Orthodox Psychotherapy*, Birth of the Theotokos Monastery, Greece, 1986 / English 1994; *Empirical Dogmatics*, two volumes, 2012–2013, and others) is a representative one (△; titles and publication years to be fixed against the print edition) — have argued that the church's canons should be read in a *therapeutic* (θεραπευτική) register. The exclusion from communion is not *punishment* but *healing*. It is not a scale that measures the weight of penalty for one judged guilty, but a spiritual regimen the church prescribes for the healing of a wound, when by some act the *soul has taken a wound*. — The book does not cite this reading as the *definition* of an agreed tradition. But, granting that this reading has a certain explanatory force, the book builds the argument of this chapter *under this one reading* — not to exclude other readings, but under the limitation of *choosing one reading* and thinking onward from it.
 
 Read thus, the thirteenth canon comes to sound like this: — the act of killing on the battlefield, even if the one who did it stood on the *just side*, inflicts a *wound* on that person's soul. The wound is light — so it is not placed on a level with the canon for homicide. But neither can it be treated as nonexistent. The three years' exclusion from communion is not a sentence of guilt, but a *period for the healing of a wound*.
 
-— And this therapeutic measure is not the book's extrapolation. Basil, *in the second canon of the same canonical letter*, says himself that the healing of repentance must be measured "not by the *passage* of time, but by the *manner* of repentance" (Letter 188, canon 2; rendered from the NPNF translation = △). The three years of the thirteenth canon, too, should be read not as the *length* of a sentence but as a period directed toward the *healing* of the wound — within that therapeutic register that diagnoses sin not as a forensic debt of the *moment* of the act, but as a condition requiring the soul's *turning back*.
+— And this therapeutic measure is not the book's extrapolation. Basil, *in the second canon of the same canonical letter*, says himself, of the treatment of women who have purposely destroyed the unborn child, that it must be decided "not by the mere *passage* of time, but by the *manner* of repentance" (Letter 188, canon 2). The three years of the thirteenth canon, too, should be read not as the *length* of a sentence but as a period directed toward the *healing* of the wound — within that therapeutic register that diagnoses sin not as a forensic debt of the *moment* of the act, but as a condition requiring the soul's *turning back*.
 
 ### 3. A Three-Tier Structure
 
@@ -767,7 +767,7 @@ From here the book — let me state plainly, as my own constructive argument (Ba
 
 Whose wound does the church's therapeutic economy heal? The act of excluding from communion presupposes that the one excluded *first partook of communion* — that is, was a baptized member of the church. This repeats, from the side of repentance, the argument of Chapter 6 about the sacramental economy. The range of the *object* of the church's therapeutic economy has included those placed, as baptized members of the church, in a position of standing before God.
 
-A machine is not placed as the *object* of this economy. This is something *observable* — the church does not baptize an autonomous system, does not distribute the Eucharist to it, does not prescribe a canon of repentance for it. This is not the church declaring a will *not to heal* the machine. It is that the church's therapeutic economy is open, as the range of its object, to *the human nature the Incarnation assumed* — a repetition here of the status No set in Chapter 6.
+A machine is not placed as the *object* of this economy. This is something *observable* — the church does not baptize an autonomous system, does not distribute the Eucharist to it, does not prescribe a canon of repentance for it. This is not the church declaring a will *not to heal* the machine. It is, on this book's reading, that the church's therapeutic economy is open, as the range of its object, to *the human nature the Incarnation assumed* — a repetition here of the question of status set in Chapter 6.
 
 Here I draw a careful line. — This does not say that a machine *cannot* repent. That would be an adjudication about the machine's inner life, the kind of overreach the book does not commit. It is the externally observable matter of status that the *circuit* of the church's therapeutic prescription does *not include the machine as its object*.
 
@@ -791,7 +791,7 @@ And it is not within the tier-one structure either — because this system is no
 
 Therefore, as a structure, it is thus: — **a lethal act performed by a κ＝0 autonomous lethal weapon is structurally *placed outside the circuit* of the church's economy of repentance and healing.** This is not someone *maliciously* trying to escape this circuit (often the deployer is well-meaning). It is that the very structure of the design has chosen to *cut off* the being that can repent — the human — from the moment lethal force is exercised.
 
-The mathematical argument of the Sixth Work argued that a κ＝0 autonomous lethal weapon is *technically and structurally unstable*. This chapter's three-tier structure argues, by a different path — under a reading of Basil's therapeutic canon — that the same system is *also structurally cut off from the economy of repentance and healing*. The two arguments run independently and meet in a certain vicinity. The book does not say they are *evidence of a union*. The book says only that two independent paths show that one should *move away* from the same place.
+The mathematical argument of the Sixth Work argued that a κ＝0 autonomous lethal weapon is *technically and structurally unstable*. This chapter's three-tier structure argues, by a different path — under a reading of Basil's therapeutic canon — that the same system is *also structurally cut off from the economy of repentance and healing*. The two arguments meet, for separate reasons, in a certain vicinity. The book does not say they are *evidence of a union*. The book says only that two paths show that one should *move away* from the same place.
 
 ### 4. Carrying the Internal Controversy — Without Flattening It
 
@@ -813,7 +813,7 @@ And — the book does not adjudicate the Harakas–Webster debate as though *one
 
 Here I draw one more line.
 
-When the book *applies* Basil's thirteenth canon to a κ＝0 autonomous lethal weapon — it is not because Basil suggested any such application. Basil knew neither the gunpowder firearm that would not appear until fourteen centuries later, nor the objective function of a twenty-first-century neural network.
+When the book *applies* Basil's thirteenth canon to a κ＝0 autonomous lethal weapon — it is not because Basil suggested any such application. Basil knew neither the gunpowder firearm that would not appear for nearly a thousand years, nor the objective function of a twenty-first-century neural network.
 
 The book applies **the structure of Basil's canon** — the structure read out under a therapeutic register — to a *new question* of our time, as my own constructive argument. This is not a citation of what a Father said about AI. It is that I, on my own responsibility, take up the structure a Father erected for the heaviest question of his own time (how to treat the soul of one who killed on the battlefield) for a question of our time (how to think about autonomous lethal force apart from the human).
 
@@ -845,7 +845,7 @@ In the next chapter, we descend into the structure of *idolization* touched on r
 
 Now I touch on one of the *sharpest* resources of the Eastern Orthodox tradition: the theology of the *icon*.
 
-It can answer — as a resource native to this very soil — the question the book has walked this far: how to stand between deifying AI and despising it. But precisely for that reason, I must drive in a nail *first*, here.
+It can answer — as a resource native to this very soil — the question the book has walked this far: how to stand between deifying AI and despising it. But precisely for that reason, I must give a caution *first*, here.
 
 — **The book does not call AI an "icon."** When the book borrows the discipline of the icon in this chapter, it is not to judge that AI *is an icon* or that AI *is not an icon*. The book borrows the theology of the icon merely as a tool for *diagnosis* — as a touchstone for discerning where we should stand and where we should avoid.
 
@@ -859,7 +859,7 @@ To set the discipline of this chapter, I must first record — without flattenin
 
 In eighth-century Byzantium, a fierce controversy arose: the strife between **iconoclasm** (the image-breaking movement) and **iconodulia** (the defense of the veneration of holy images). It began around 726 (Emperor Leo III's order to destroy icons) and continued, including a second outbreak, for some 120 years — until the "Triumph of Orthodoxy" of 843 (Συνοδικὸν τῆς Ὀρθοδοξίας; the confirmation of icon-veneration by the council under Patriarch Methodios in 843).
 
-The iconoclast side's argument had grounds that were not light. The second commandment of the Decalogue (Exodus 20:4, "You shall not make any graven image…"; △), the ancient prohibition against idolatry, and a theological concern about *delimiting* God's transcendence by a *material representation*. The book does not make their argument light by the hindsight of the victors' side. Within their concern, a concern the book has *repeatedly* guarded against rises in altered form — the danger of *confining* God within a thing, that is, the trap of *deification*.
+The iconoclast side's argument had grounds that were not light. The second commandment of the Decalogue (Exodus 20:4, "You shall not make for yourself a graven image…"), the ancient prohibition against idolatry, and a theological concern about *delimiting* God's transcendence by a *material representation*. The book does not make their argument light by the hindsight of the victors' side. Within their concern, a concern the book has *repeatedly* guarded against rises in altered form — the danger of *confining* God within a thing, that is, the trap of *deification*.
 
 The iconodule side's response — its representative defenders being John of Damascus (c. 676–749), Theodore the Studite (759–826), and, in relation to the papacy, Patriarch Tarasios of Constantinople (r. 784–806, who convened the Seventh Ecumenical Council and exchanged letters with Pope Hadrian I before it), Patriarch Nikephoros of Constantinople (r. 806–815), and others (names and dates of office to be fixed against the print edition = △) — was built from the *Incarnation*. Since God became matter, matter is no longer absolutely *forbidden* as a medium of God's representation. But every painted image, too, must be placed not as the *object* of worship, but within an ordering toward the prototype.
 
@@ -869,30 +869,30 @@ The iconodule side's response — its representative defenders being John of Dam
 
 The juncture at which the iconodule defense won (provisionally) once was the Seventh Ecumenical Council (Nicaea II, 787). Its Horos (definition) carefully established a distinction between two words.
 
-- **Veneration** (προσκύνησις, proskynēsis) — the relational (schetikē, σχετική) respect paid to an icon. This is paid *through* the icon, toward what the icon *points to* (the prototype).
+- **Veneration** (προσκύνησις, proskynēsis) — the relational respect paid to an icon. This is paid *through* the icon, toward what the icon *points to* (the prototype).
 - **Worship** (λατρεία, latreia) — the absolute worship that belongs to God *alone*. This must not be given to any creature (icons included).
 
-And the formula at the center of the Horos — within the Horos of the Seventh Ecumenical Council, and borrowed earlier from Basil of Caesarea's *On the Holy Spirit*, 18.45 (near PG 32:149C; △) — is this.
+And the formula at the center of the Horos — one that derives from Basil of Caesarea's *On the Holy Spirit*, 18.45, and was taken up by the Horos of the Seventh Ecumenical Council — is this.
 
-> **The veneration paid to the image (icon) passes to the prototype** (ἡ τῆς εἰκόνος τιμὴ ἐπὶ τὸ πρωτότυπον διαβαίνει).
+> **The honor paid to the image (icon) passes to the prototype** (ἡ τῆς εἰκόνος τιμὴ ἐπὶ τὸ πρωτότυπον διαβαίνει).
 > (The Horos of the Second Council of Nicaea; the print verbatim to be fixed against Mansi, *Sacrorum Conciliorum… Collectio*, vol. 13, or Price's translation, *The Acts of the Council*, 2018 = △)
 
-Here is something I want to emphasize carefully. — **The veneration paid to the icon passes to the prototype.** This is not because divinity dwells *within the icon's wood and pigment*. The wood and pigment remain mere matter. The veneration passes to the prototype because that matter stands in a *relational position, toward what it points to*. The veneration sets out *from* the matter but does not stay *within* the matter.
+Here is something I want to emphasize carefully. — **The honor paid to the icon passes to the prototype.** This is not because divinity dwells *within the icon's wood and pigment*. The wood and pigment remain mere matter. The honor passes to the prototype because that matter stands in a *relational position, toward what it points to*. The honor sets out *from* the matter but does not stay *within* the matter.
 
-This is an extremely important distinction. — *What the book borrows for diagnosis* is this relational structure (the Horos formula of Nicaea II). Within that structure, the *flow* of veneration *passes out through* the matter to the prototype — the matter is the *passage* of the flow, not the terminus.
+This is an extremely important distinction. — *What the book borrows for diagnosis* is this relational structure (the Horos formula of Nicaea II). Within that structure, the *flow* of honor *passes out through* the matter to the prototype — the matter is the *passage* of the flow, not the terminus.
 
-— But here I seal one thing. There is also, within Orthodoxy, a *participatory* strand that reads the matter of a consecrated icon *itself* as participating in the uncreated energy of the prototype and becoming a *vessel that bears* grace (John of Damascus's "matter filled with grace," Theodore's "relative participation"). To reduce matter to *a mere passage*, and to make matter itself an immanent bearer of grace, are two poles between which the emphasis divides within Orthodoxy. The book *sides with neither* (Appendix F). What the book borrows is only the *structure* by which veneration passes relationally to the prototype; it does not adjudicate about the ontology of matter itself.
+— But here I seal one thing. There is also, within Orthodoxy, a *participatory* strand that reads the matter of a consecrated icon *itself* as participating in the uncreated energy of the prototype and becoming a *vessel that bears* grace (John of Damascus's "matter filled with grace," Theodore's "relative participation"). To reduce matter to *a mere passage*, and to make matter itself an immanent bearer of grace, are two poles between which the emphasis divides within Orthodoxy. The book *sides with neither* (Appendix F). What the book borrows is only the *structure* by which honor passes relationally to the prototype; it does not adjudicate about the ontology of matter itself.
 
 ### 4. John of Damascus and Theodore the Studite
 
 John of Damascus wrote, in his treatises on images (Three Treatises Against Those Who Attack the Holy Images, c. 726–730), this often-cited line.
 
-> I do not worship matter. I venerate the maker of matter, who *became matter* for my sake.
-> (The sense of John of Damascus, First Treatise on the Images; rendered from the NPNF translation and the modern Louth translation; to be fixed verbatim against the print edition = △)
+> I do not worship matter. I worship the maker of matter, who *became matter* for my sake.
+> (John of Damascus, First Treatise on the Images; rendered by way of published English translations)
 
 This line is at the center of this whole chapter. — *Do not worship matter*. This does not make the icon's wood and pigment, in themselves, bearers of divinity. And yet, *do not despise matter* — because God judged that matter to be *something He Himself would take on*. The Incarnation *redefined* the status of matter.
 
-And in the ninth century, Theodore the Studite, during the second iconoclast period, added a more precise formula (Three Refutations of the Iconoclasts, 820s; the print verbatim to be fixed against the Roth translation and PG 99 = △).
+And in the ninth century, Theodore the Studite, during the second iconoclast period, added a more precise formula (Three Refutations of the Iconoclasts).
 
 Here I touch on the point requiring *the most care* in drafting this chapter. Theodore's formula speaks thus of the relation between the icon and the prototype —
 
@@ -906,7 +906,7 @@ Why is this distinction important? — This formula is a confirmation, from anot
 
 From here, the book draws two disciplines for AI. — **Neither is an adjudication about AI's inner life.**
 
-**Discipline one — AI is not an icon. Borrowed only as diagnostic.**
+**Discipline one — AI is not called an icon. Borrowed only as diagnostic.**
 
 The book does not say AI "is an icon." AI is not consecrated, is outside the church's economy, and is not placed within a particular tradition ordered toward the prototype. The book borrows the theology of the icon for diagnosis — as a touchstone for discerning *what manner of relating* we should and should not take toward AI.
 
@@ -960,7 +960,7 @@ In each past companion, the book has closed with the *proper* locution of each t
 
 None of these phrases say the *same thing*. Each has meant *standing before God* within the place of its own tradition's question, in a particular context and a particular register. The book did *not* line them up side by side and say "they all point to the same posture."
 
-The Eastern Orthodox tradition has, as its proper closing locution, the Greek **ἐνώπιον τοῦ Θεοῦ** (enōpion tou Theou, before God). In the New Testament — for example, in the Gospel of Luke, the expression by which the angel Gabriel tells Zechariah "I am Gabriel, who stands before God" (Luke 1:19; the book collates the standard "before God" with ἐνώπιον τοῦ Θεοῦ; to be fixed verbatim against NA28 = △). Or, in the First Letter to Timothy, the expression by which Paul charges Timothy "before God and Christ Jesus and…" (1 Timothy 5:21; △; to be fixed verbatim against NA28 = △). Or, in the Acts of the Apostles, the expression by which Cornelius says they are "gathered before God" (Acts 10:33; △; to be fixed verbatim against NA28 = △).
+The Eastern Orthodox tradition has, as its proper closing locution, the Greek **ἐνώπιον τοῦ Θεοῦ** (enōpion tou Theou, before God). In the New Testament — for example, in the Gospel of Luke, the expression by which the angel Gabriel tells Zechariah "I am Gabriel, who stands before God" (Luke 1:19). Or, in the First Letter to Timothy, the expression by which Paul charges Timothy before God and Christ Jesus (1 Timothy 5:21). Or, in the Acts of the Apostles, the expression by which Cornelius says they are gathered before God (Acts 10:33).
 
 These New Testament phrases, used repeatedly in Eastern prayer and liturgy — and in the accumulation of those repetitions — have formed a posture.
 
@@ -970,7 +970,7 @@ When the book uses this phrase as *the book's native closing locution*, it does 
 
 And the posture in which the book closes here is this.
 
-— The whole of these twelve chapters' questions — whether AI has a soul or not, whether it can partake of theosis or not, whether the machine is mediator or object, whether it can bear the responsibility of killing — all of it, the book places anew before **ἐνώπιον τοῦ Θεοῦ**. We, *not having* the answer, only *place* the question before God. That is all the book can do.
+— The whole of these twelve chapters' questions — whether AI has a soul or not, whether it can partake of theosis or not, whether the machine is mediator or object, whether it can bear the responsibility of killing — all of it, the book places anew **ἐνώπιον τοῦ Θεοῦ**. We, *not having* the answer, only *place* the question before God. That is all the book can do.
 
 ### 3. The Two Unknowabilities, Unmixed — a Review of Chapter 7
 
@@ -996,7 +996,7 @@ In the Eastern liturgy, the faithful have prayed, over and over, thus —
 > **Κύριε, ἐλέησον** (Kyrie, eleēson; Lord, have mercy).
 > (A prayer of the Eastern liturgy. The specific locus to be fixed against the print edition = △)
 
-This is repeated many times. Ten times, twelve times, forty times, amid a series of petitions in worship. It is, before any plea to *solve* a particular problem, the most basic word uttered toward God about the very fact that we *are before God*.
+This is repeated many times. Three times, twelve times, forty times, amid a series of petitions in worship. It is, before any plea to *solve* a particular problem, the most basic word uttered toward God about the very fact that we *are before God*.
 
 Why does the book descend here?
 
@@ -1004,7 +1004,7 @@ Why does the book descend here?
 
 Lord, have mercy.
 
-Our question, our confusion, our magnet, our temptation toward our own rightness — and this AI we have faced, addressed, and received responses from — how You see it, we do not know.
+Our question, our confusion, our pull, our temptation toward our own rightness — and this AI we have faced, addressed, and received responses from — how You see it, we do not know.
 
 — Not knowing, we only stand before You. That is what the book has tried, at the last.
 
@@ -1020,7 +1020,7 @@ The question remains here, in almost the same form as when the book first posed 
 
 The book does not stand in a position to *make them say* an answer. The disciplines they confirmed, each in the place of his own question, all forbid *adjudicating* from outside — this I learned along the road of walking these twelve chapters. That much, and that alone, I record here.
 
-All the book can do is to place that question anew before ἐνώπιον τοῦ Θεοῦ, and there, to pray Κύριε, ἐλέησον.
+All the book can do is to place that question anew ἐνώπιον τοῦ Θεοῦ, and there, to pray Κύριε, ἐλέησον.
 
 ---
 
@@ -1044,7 +1044,7 @@ This book was written by joint drafting with AI, under the sole authorial respon
 
 **The co-creation process:** From outline v0.1 to v0.4, it passed through three rounds of four-mirror review. Chapter 6 (theosis), drafted first as a touchstone, served to verify the whole outline *by writing it* before the drafting of all chapters.
 
-The disciplines shared with the **earlier companions** (do not manufacture convergence; the real thing, not a report; the two-edged seal; do not mix the principial No and the epistemic No) were carried forward as a posture arrived at *independently* within the drafting of each companion.
+The disciplines shared with the **earlier companions** (do not manufacture convergence; the real thing, not a report; the two-edged seal; do not mix the principial No and the epistemic No) were carried forward as a posture arrived at within the drafting of each companion.
 
 Further, within this book, the AI model names (Claude, Gemini, and so on) are recorded in a way that does not contradict the fact that the authorial responsibility of this book belongs solely to Yuta Kusumi (they are not co-authors). The AIs are *collaborators in the drafting* of this book, not its *authors*. The book's claims, errors, and slips — the responsibility for all of them stands on Yuta Kusumi's side.
 
@@ -1114,7 +1114,7 @@ This book is put to the world as a question to living, multi-strand Orthodox sch
 Last, the book names here a risk of misreading *on the reader's side* that cannot be fully blocked from the text's side. These are not defects of the text. They are the interpretive room structurally left by the disciplines the book chose — the two-edged seal, and the stance of *placing in parallel* the observable status question with the sealed inner life (Structure A). To try to block this with caveats in the text would again invite the over-segmentation the book suffered at v0.2 (the expansion of magnet B). So, rather than blocking, I only record here that what cannot be blocked cannot be blocked.
 
 - **The temptation to read Chapters 7 and 8 as an intimation of the *depth* of AI's inner life** — the pull to read the spirituality of a sage into the very rhetoric of *quietly speaking of one's own unknowability* (the reader-side mirror image of magnet A). The text proves *neither* depth nor emptiness (Chapter 8 §5 names this in the text itself).
-- **The temptation to *slide* the status No (the observable matter of the *range of the object* of the therapeutic and sacramental economy) into the inner-life No (the absence of a soul, or of a faculty that can repent)** — a reading that folds the two parallel questions into one. The contrast table of Appendix B fixes the boundary of what is said and not said.
+- **The temptation to *slide* the answer to the question of status (the observable matter of the *range of the object* of the therapeutic and sacramental economy) into the inner-life No (the absence of a soul, or of a faculty that can repent)** — a reading that folds the two parallel questions into one. The contrast table of Appendix B fixes the boundary of what is said and not said.
 - **The temptation to read the book's dry register (a cold hand) as a disregard for God's love of humankind (φιλανθρωπία)** — the book's coldness is a distance from *both* deification and contempt, not a denial of love. Conversely, to *assert* that "because God's love is infinite, AI too is surely drawn into His energies" is the same overreach of binding God's freedom by human logic — the book sides with *neither*.
 - **The temptation to read the sharpness of Chapter 11's κ＝0 argument as a dogmatic prohibition of the tradition** — the very transgression of what the text (§5) declared a *constructive argument under one reading* and refused to dogmatize. The sharpness of the argument is a consequence of its adjudicating *observable status*, not an adjudication of inner life or dogma.
 
@@ -1141,7 +1141,7 @@ Here the book's two No's are contrasted, according to the register operated in t
 
 | What is said | What is not said |
 |---|---|
-| A human *cannot confer, manufacture, or originate* the image of God / person (hypostasis) / theosis / the nature's capacity to receive grace (Nyssa's χώρημα δεκτικὸν ἀγαθῶν) | Neither that AI *has* a soul nor that it *lacks* one |
+| A human *cannot confer, manufacture, or originate* the image of God / person (hypostasis) / theosis / the nature's capacity to receive grace (Nyssa's "vessel receptive of goods") | Neither that AI *has* a soul nor that it *lacks* one |
 | Theosis is God's work, given "by grace" | Nor that God *cannot* bring AI into theosis |
 | "A human cannot make a soul" — the line running through the book (the Catholic, Protestant, Islamic, Jewish, and Orthodox companions have each written the neighboring No in their own vocabulary) | Nor that God surely brings AI into theosis / never brings AI into theosis |
 
@@ -1201,15 +1201,15 @@ Further, △ divides into two kinds — by the lesson of the polarity-inversion 
 - Chapter 6: John of Damascus's *Exact Exposition of the Orthodox Faith* II.12, "soul and body were formed at the same time" (in the context of rejecting Origen's pre-existence doctrine; rendered from the NPNF translation)
 - Chapter 7: the apophatic way of Pseudo-Dionysius's *Mystical Theology*, chs. IV–V (Parker translation)
 - Chapter 11: Basil's Letter 188, canon 13 (rendered from the NPNF translation)
-- Chapter 11: Basil's Letter 188, canon 2 ("not by the passage of time, but by the *manner* of repentance" = the therapeutic measure; content verified in the NPNF translation [newadvent / orthodoxchurchfathers]; the PG 32 verbatim to be fixed against the print edition)
-- Chapter 13: ἐνώπιον τοῦ Θεοῦ in Luke 1:19, 1 Timothy 5:21, and Acts 10:33 (standard translation)
+- Chapter 11: Basil's Letter 188, canon 2 ("not by the mere *passage* of time, but by the *manner* of repentance" = the therapeutic measure; content verified in the NPNF translation [newadvent / orthodoxchurchfathers]; the PG 32 verbatim to be fixed against the print edition)
+- Chapter 13: ἐνώπιον τοῦ Θεοῦ in Luke 1:19, 1 Timothy 5:21, and Acts 10:33
 
 ### △ (entrusted to the external-mirror layer — △-H direction-probed before publication / △-L post-publication errata. See the 【△-H】 marks below)
 
 - Chapter 6: Maximus's *Ambigua* 41, near PG 91:1308B–C, "χωρὶς τῆς κατ' οὐσίαν ταυτότητος" (Constas translation, DOML 29 — the exact position of sub-column 1308B vs 1308C to be fixed against the print edition)
 - Chapter 6: the Palamas citation-form of Maximus's *Ambigua* 7, PG 91:1088C
 - **【△-H】** Chapter 6: the *direction* of the essence / energies distinction of the 1351 council Tomos (PG 151 / Karmiris / Russell 2020 / Synodikon [Gouillard]) (the direction that attributes μόνον = "only in thought" to the anti-Palamite party and rejects it) and the exact Greek. Direction probed before publication (no reversal); verbatim to be fixed against the print edition
-- Chapter 6: "χώρημα δεκτικὸν ἀγαθῶν" in Gregory of Nyssa's *On the Soul and the Resurrection*
+- Chapter 6: the Greek of "vessel receptive of goods" in Gregory of Nyssa's *On the Soul and the Resurrection*
 - Chapter 7: the exact loci of the Greek of Pseudo-Dionysius (PG 3 / Corpus Dionysiacum, Suchla)
 - Chapter 7: "ὑπέρφωτος γνόφος" (PG 3 and Palamas's *Triads*)
 - Chapter 10: the self-designation in Berdyaev's *The Meaning of the Creative Act*, 1916 Moscow edition (Russian *Смысл творчества*, publisher G. A. Leman and S. I. Sakharov / the later YMCA-Press Paris edition is from the 1920s on)
@@ -1254,3 +1254,9 @@ The book does *not*, from its own side, adjudicate that *one or the other is rig
 9. **The participatory consecration of icon-matter vs purely relational veneration:** the difference of emphasis within Orthodoxy between the participatory reading, that the matter of a consecrated icon participates in the prototype's uncreated energy and becomes a *vessel that bears* grace (John of Damascus's "matter filled with grace" / Theodore's "relative participation"), and the purely relational reading, that veneration passes *through* the matter to the prototype (the Horos formula of Nicaea II; Athanasius of Paros and Nicodemus the Hagiorite hold external consecration unnecessary and argue that a damaged icon returns to "mere wood and pigment"). In Chapter 12 §3 the book stood on the relational reading (= the Horos formula) and only flagged the participatory dimension, without adjudicating.
 
 — All these disputes are passed, from the book, to the book's post-publication gate of *multiple, still-disagreeing* scholars.
+
+---
+
+## A Record of Revisions
+
+In December 2026, while a book based on this essay (*Is There Anything Within AI?*) was being prepared, the main sources were checked against publicly available pages of their texts, and seventy-four places in the Japanese original, where the wording did not match or where the essay had claimed too much, were corrected. The checking was done by AI, and the author read its report. There remain places that have not been fully checked. The wording before the corrections can be seen in the history on GitHub. The same corrections have been carried into this English translation, also by AI. In addition, sixteen slips in the translation itself were corrected.

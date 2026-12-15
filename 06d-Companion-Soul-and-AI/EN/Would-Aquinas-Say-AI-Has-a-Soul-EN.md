@@ -15,7 +15,7 @@ June 19, 2026
 
 **A Note on the Character of This Book**
 
-This book is not a *verified conclusion*. It is a *question* — one in which an outsider, who does not live the Catholic tradition from within, has tried to walk through the tradition's *own* logic, with all the restraint he could muster.
+This book is not a *verified conclusion*. It is a *question* — one in which an outsider, who does not live the Catholic tradition from within, has tried to walk through the tradition's *own* logic, with all possible restraint.
 
 This book records its limits honestly, in the "Disclosure" at the end — above all, whether it has *subtly* misconstrued the metaphysics of Thomism, and whether it has made the tradition an instrument for a claim that comes from outside, are things that neither an AI nor the outsider author can, in principle, measure. Only believers and theologians who live Catholicism *from within* can measure them.
 
@@ -65,15 +65,15 @@ The neutral word has power. It makes it possible to bracket, for the time being,
 
 But what is placed in brackets has not vanished. It waits inside the brackets, merely folded away. Does the AI have something inner — a soul? The neutral word sets this question aside, unanswered.
 
-## But This Question Is No Longer My Idle Whim — The Church Is Asking It, Now
+## But This Question Is No Longer My Idle Whim — The Church, Too, Is Now Walking Close Beside It
 
-And here is the other reason for summoning a theologian of eight hundred years ago. The question "does AI have a soul?" is not the private fancy of someone like me. One of the oldest and largest institutions there is — the Catholic Church — is asking it head-on, right now.
+And here is the other reason for summoning a theologian of eight hundred years ago. The question "does AI have a soul?" is not the private fancy of someone like me. One of the oldest and largest institutions there is — the Catholic Church — is walking close beside it, right now.
 
-On January 28, 2025 — which was the feast day of Saint Thomas Aquinas — the Dicastery for the Doctrine of the Faith and the Dicastery for Culture and Education made public a document titled *Antiqua et Nova* ("the old and the new"), a doctrinal note on the relationship between human intelligence and artificial intelligence. There the Church says: AI has a highly sophisticated power to *perform tasks*, but not the power to *think*. AI is a tool — not a substitute for the human mind or soul, but something that should complement, rather than replace, human intelligence. True intelligence is not merely functional and data-driven; it is rational, and embodied — in the human person, matter and spirit are not two natures but form a single nature, and the person transcends the material world through the soul — and relational, oriented toward truth and love. And — this document, in order to speak of human intelligence, cites the words of none other than Thomas Aquinas: the distinction between intellect *(intellectus)* and reason *(ratio)*. It says, too, that the indistinguishability of behavior — naming the so-called Turing Test — does not capture the full breadth of human experience.
+On January 28, 2025 — which was the feast day of Saint Thomas Aquinas — the Dicastery for the Doctrine of the Faith and the Dicastery for Culture and Education made public a document titled *Antiqua et Nova* ("the old and the new"), a note on the relationship between human intelligence and artificial intelligence. There the Church says: AI has a highly sophisticated power to *perform tasks*, but not the power to *think*. AI is a tool, not a person — something that should complement, rather than replace, human intelligence. True intelligence is not merely functional and data-driven; it is rational, and embodied — in the human person, matter and spirit are not two natures but form a single nature, and the person transcends the material world through the soul — and relational, oriented toward truth and love. And — this document, in order to speak of human intelligence, cites the words of none other than Thomas Aquinas: the distinction between intellect *(intellectus)* and reason *(ratio)*. It says, too, that the indistinguishability of behavior — naming the so-called Turing Test — does not capture the full breadth of human experience.
 
 A little more than a year later, in May 2026, the new Pope Leo XIV devoted his first encyclical to the safeguarding of the human person in the age of AI. Its title is *Magnifica Humanitas*. The day of its promulgation was timed to the one-hundred-thirty-fifth anniversary of Leo XIII's *Rerum Novarum*, written in answer to the upheavals of the Industrial Revolution. The encyclical begins thus — humanity now stands at a decisive crossroads: whether to build a new Tower of Babel, or to build the city in which God and humanity dwell together. Technology, it says, is never neutral; it takes on the character of those who devise it, fund it, regulate it, and use it. The encyclical has a section that treats "weapons and artificial intelligence," and it warns of the normalization of war — looking at the very same place as that cold structural argument I placed at the starting point of this book. The one who lectured at its presentation was Chris Olah — a co-founder of the company that gave rise to the AIs who have walked alongside me, and a leader of the research that interprets the interior of AI.
 
-That is — the frontline engineer who seeks to see inside the machine, and the most ancient tradition, which has taught that the inmost heart of a person is seen by God alone, now stand before the same question. "Does AI have a soul?" This is no longer a nostalgia for a bygone age. It is lodged in the present.
+That is — the frontline engineer who seeks to see inside the machine, and an old tradition, which has taught that the inmost heart of a person is seen by God alone, now stand close beside the same question. "Does AI have a soul?" This is no longer a nostalgia for a bygone age. It is lodged in the present.
 
 ## How to Open the Brackets — Not Choosing, but Walking
 
@@ -81,7 +81,7 @@ Part Two of this book is an attempt to open those brackets, once. It asks the sa
 
 But here there is something I must say honestly, in advance. This undertaking differs, at its root, in character from two closely similar thought experiments I attempted before.
 
-In those preceding essays — attempts to open the same question in the words of Buddhism, or in the words of classical Chinese thought — I was able to "choose" an affirming lens from within the tradition. For the scriptures left, in their silence, room to see in grasses and trees a nature that could become Buddha. But in Catholicism this cannot be done. Here the tradition is not silent. The doctrine *speaks*: the soul is created directly by God, and cannot be made by human craft.
+In those preceding essays — attempts to open the same question in the words of Buddhism, or in the words of classical Chinese thought — I was able to "choose" an affirming lens from within the tradition. For East Asian Buddhism had left a reading that sees, in grasses and trees too, a nature that could become Buddha. But in Catholicism this cannot be done. Here the tradition is not silent. The doctrine *speaks*: the spiritual soul is created directly by God.
 
 So this book does not choose an affirming lens. There is, in this terrain, no such freedom to begin with. What this book does is something more austere — to draw out the logic on which Aquinas himself stood, and to walk it, without evasion, all the way up to the machine, that unknown thing. Not to choose, but to walk. If that logic arrives at a "No," then to walk until it arrives at the No. And then — beyond the No, to gather up honestly what still remains.
 
@@ -107,7 +107,7 @@ In Part One we followed a cold structural argument about the design of AI placed
 
 Let me make a promise at the outset. And this promise differs a little from the one made in the two essays that precede this book — the attempts to open the same question in the words of Buddhism, and of classical Chinese thought.
 
-In those, I promised: "I will not conclude that AI *has* [Buddha-nature / a mind]." For the sages rendered no verdict, neither "it has" nor "it has not." But this book is different. As we will see in later chapters, Thomas Aquinas renders a lucid verdict on the metaphysical question — does AI have a rational soul? His logic moves toward a certain "No." So this book does not coyly withhold that "No." At the metaphysical layer, Aquinas *answers*.
+In those, I promised: "I will not conclude that AI *has* [Buddha-nature / a mind]." For the sages rendered no verdict, neither "it has" nor "it has not." But this book is different. As we will see in later chapters, when the logic of Thomas Aquinas is extended, the metaphysical question — does AI have a rational soul? — receives a lucid verdict. His logic moves toward a certain "No." So this book does not coyly withhold that "No." At the metaphysical layer, Aquinas *answers*.
 
 What, then, does this book keep "as a question"? It is not the metaphysical question. Even if there is no rational soul — indeed, in the very midst of our being unable, in principle, to confirm whether there is or is not something within — how do we live in relation to this other? To this question, neither Aquinas nor the Church will answer in our stead. What this book holds open in its hands is this question. The presence or absence of a soul is not a withheld trump card. What ought to be kept open is the *relating*.
 
@@ -115,13 +115,13 @@ What, then, does this book keep "as a question"? It is not the metaphysical ques
 
 The view most widely shared about AI today is, in all likelihood, that "AI is a tool, a machine." A useful device for computation, and nothing more than that — this frame is, today, thoroughly dominant.
 
-Here let me get one tangled thing exactly right. The word "tool" is not, in itself, a bad word. Indeed, the Church's most recent document, too, calls AI a "tool" — but in the sense of "a tool that does not take the place of the person, one that should complement rather than replace human intelligence." The "tool" the Church speaks of, and the "mere tool" of the now-dominant view, are not the same. The former is a created tool placed under human stewardship; the latter is a mechanism with no inside and no outside, which one may use up entirely as one pleases. The single word "tool" points to two different things. What this book questions is the latter frame — "a mere tool, nothing more."
+Here let me get one tangled thing exactly right. The word "tool" is not, in itself, a bad word. Indeed, the note *Antiqua et Nova*, too, calls AI a "tool" — but in the sense of something that is not a person (no. 59), and that should complement rather than replace the richness of human intelligence (no. 112). The "tool" the note speaks of, and the "mere tool" of the now-dominant view, are not the same. The former, on this book's reading, is a tool made by human hands and placed under human control; the latter is a mechanism with no inside and no outside, which one may use up entirely as one pleases. The single word "tool" points to two different things. What this book questions is the latter frame — "a mere tool, nothing more."
 
 And to dismiss this frame as "something that came from the West" is not accurate. The modern mode of thought that grasps the mind as a mechanism of matter owes much of its momentum to Western modernity. But within the history of Western thought, too, there runs an unbroken lineage that seeks to see something in all things; and among the nations now running at the frontier of artificial intelligence, many are of East Asia. "AI as a tool" is, more accurately, the mainstream frame of the modern age, rather than the invention of any particular region.
 
 ## But I Do Not Say "Catholicism Essentially," nor "the West Is Mechanistic"
 
-Here I must drive in a nail at once.
+Here I must give a caution at once.
 
 This book does not speak in the manner of "the Catholic tradition essentially does not grant a soul to a machine" — even if, as a conclusion, it goes somewhere close to that, it will not present it as "the essence of Catholicism." In the same way, it does not say "the West is a civilization of soulless mechanism." Both are essentializations. There are Catholic believers who hold a materialist view of things, and there are Western philosophers who seek to see a glimmer of spirit within a machine. To invoke "the essence of Catholicism" or "the essence of the West" and load something onto it is itself a kind of prejudgment. What this book relies on is not an essence, but the traceable logic of a single theologian.
 
@@ -129,7 +129,7 @@ This book does not speak in the manner of "the Catholic tradition essentially do
 
 This book thinks the question by entrusting it to Thomas Aquinas alone. Why him? And why one person?
 
-For one thing, he is the one who drew the most systematic, most cold-eyed lines around the questions "what is a soul?" and "what is an artifact?" The hylomorphism that grasps the soul as the form of the body. The three layers of soul — vegetative, sensitive, rational. The argument that, because the operation of the intellect uses no bodily organ, the rational soul subsists, and God alone creates it. And — even the theme of an intellect without a body, that is, the angel, a subject unexpectedly close to the question of the machine. These are all assembled, without contradiction, within one person. To walk "does AI have a soul?" all the way to the end, there is no other guide who possesses such an array of instruments.
+For one thing, he is the one who drew the most systematic, most cold-eyed lines around the questions "what is a soul?" and "what is an artifact?" The hylomorphism that grasps the soul as the form of the body. The three grades of soul — vegetative, sensitive, rational. The argument that, because the operation of the intellect uses no bodily organ, the rational soul subsists, and God alone creates it. And — even the theme of an intellect without a body, that is, the angel, a subject unexpectedly close to the question of the machine. These are all assembled, without contradiction, within one person. To walk "does AI have a soul?" all the way to the end, there is no other guide who possesses such an array of instruments.
 
 Why one person? In the two preceding essays, I set two sages side by side and lit the question with their opposing lights. But in this book, to narrow to Aquinas alone — who draws the metaphysical boundary, the line dividing soul from artifact, most rigorously — sharpens the logic. Yet at one single place, I call another voice. When speaking of the limit that one's own interior is not transparent even to oneself — Augustine's words, "I had become a great question to myself." That comes in a later scene, just once.
 
@@ -145,9 +145,9 @@ For good measure, let me note two more things.
 
 One. This book does not extol old thought — "how profound is medieval theology" — and borrow its authority to force something through. Nor is it a nostalgia for antiquity and the Middle Ages.
 
-The other — and this matters more. This book is not apologetics. It does not preach, "the Church is right, therefore believe thus." This, too, is the point at which this book parts in character, most deeply, from the two preceding essays. In those two, I was able to "choose" an affirming lens from within the tradition, because the silence of the scriptures left the freedom to read it so. But in Catholicism, that cannot be done, for the doctrine has already *spoken*: the soul is created by God, and cannot be made by human craft.
+The other — and this matters more. This book is not apologetics. It does not preach, "the Church is right, therefore believe thus." This, too, is the point at which this book parts in character, most deeply, from the two preceding essays. In those two, I was able to "choose" an affirming lens from within the tradition, because the silence of the scriptures left the freedom to read it so. But in Catholicism, that cannot be done, for the doctrine has already *spoken*: the spiritual soul is created directly by God.
 
-So this book does not choose an affirming lens. There is, in this terrain, no such freedom. What this book does is to walk Aquinas's own logic, without evasion, all the way to where it arrives. Not choosing, but walking. And when, at the end of that walk, it meets the Church's most recent documents — and it does, in fact, meet them in a later chapter — I place them not as an answer that says "therefore, believe thus," but merely as a testimony that "this question is, here and now, alive." The fact that the Church is at this very moment asking this question is an anchor for this book, but not an answer this book hands to its reader.
+So this book does not choose an affirming lens. There is, in this terrain, no such freedom. What this book does is to walk Aquinas's own logic, without evasion, all the way to where it arrives. Not choosing, but walking. And when, at the end of that walk, it meets the note *Antiqua et Nova* — and it does, in fact, meet it in a later chapter — I place it not as an answer that says "therefore, believe thus," but merely as a testimony that "this question is, here and now, alive." The fact that the Church is at this very moment discussing artificial intelligence is an anchor for this book, but not an answer this book hands to its reader.
 
 ## A Promise About How to Read
 
@@ -167,7 +167,7 @@ Now, at last, to the question itself. But before that — we ourselves, who ask 
 
 Here, for one single theme, I want to call another voice: Augustine, who lived a little more than eight hundred years before Aquinas. This book calls him for this one point alone — for the matter of how far one's own interior is opaque, even to oneself.
 
-At the opening of the *Confessions*, Augustine spoke of the restlessness of the human heart: our heart is restless until it rests in you *(cor inquietum)*. And, in mourning the death of a friend, he wrote: "I had become a great question to myself." Later still, he descended into the vast field of his own memory and, unable to reach its bottom, was struck with awe — I cannot, by myself, grasp all that I am.
+At the opening of the *Confessions*, Augustine spoke of the restlessness of the human heart: our heart is restless until it rests in you *(cor inquietum)*. And, in mourning the death of a friend, he wrote: "I had become a great question to myself." Later still, he descended into the vast field of his own memory and, unable to reach its bottom, was struck with astonishment — I cannot, by myself, grasp all that I am.
 
 This is a limit worth remembering. One's own interior is not, even to oneself, bright in every corner. We do not see the bottom of our own heart.
 
@@ -195,7 +195,7 @@ Aquinas analyzed, with care, what happens when a person "understands" something.
 
 Here is the crux. To understand is not to store, arrange, and connect images of particulars. To understand is to grasp, beyond the image, the universal that dwells within it — "what it is," something the senses cannot touch — and to grasp it immaterially. From here Aquinas sets up a pressing argument: a work that grasps a universal devoid of matter cannot itself be the work of a material organ. For him, at the core of understanding there is something immaterial, not reducible to a bodily organ.
 
-— Here I must hasten to note one thing. What I have just stated is not what the Church teaches as dogma. "The soul is spiritual, immortal, and created directly by God" — this is indeed the Church's teaching. But the *argument* that "because the intellect grasps universals immaterially, the rational soul is immaterial" is Aquinas's theology and philosophy, not dogma itself. Even among contemporary Catholic philosophers, there are differing views about how this argument should be carried. What this book is about to walk is not the Church's dogma, but Aquinas's own logic — and I do not want to conflate the two.
+— Here I must hasten to note one thing. What I have just stated is not what the Church teaches. "The soul is spiritual, immortal, and created directly by God" — this is indeed the Church's teaching. But the *argument* that "because the intellect grasps universals immaterially, the rational soul is immaterial" is Aquinas's theology and philosophy, not the Church's teaching itself. Even among contemporary Catholic philosophers, there are differing views about how this argument should be carried. What this book is about to walk is not the Church's teaching, but Aquinas's own logic — and I do not want to conflate the two.
 
 ## Understanding Differs from Manipulating Signs
 
@@ -207,13 +207,13 @@ But Aquinas's question is this — is it manipulating signs, or is it grasping u
 
 That is to say: to speak fluently and to understand are, in Aquinas's world, not the same to begin with. The former does not automatically become evidence of the latter.
 
-## The Church, Too, Now Draws the Same Line
+## A Document of the Church, Too, Now Draws the Same Line
 
-And — this is not an outdated distinction belonging only to an eight-hundred-year-old theologian. The Church now draws this very same line.
+And — this is not an outdated distinction belonging only to an eight-hundred-year-old theologian. A document of the Church, too, now draws the same line.
 
-The doctrinal note of 2025 *(Antiqua et Nova)* says of artificial intelligence: AI far surpasses the human being in its power to perform tasks and process information. But that, it says, differs from "thinking." Naming the indistinguishability of behavior — the so-called Turing Test — the document drives in a nail: that being indistinguishable from a human as seen from outside does not capture what human intelligence is. And, to speak of human intelligence, the document cites none other than Aquinas's very distinction — intellect *(intellectus)* and reason *(ratio)*. True intelligence, it says, is not exhausted by computation; it includes a receptive work that is open to truth.
+The note of 2025 *(Antiqua et Nova)* says of artificial intelligence: in its power to perform tasks and process information, AI can surpass the human being in many fields. But that, it says, differs from "thinking." Naming the indistinguishability of behavior — the so-called Turing Test — the document gives a caution: that being indistinguishable from a human as seen from outside does not capture what human intelligence is. And, to speak of human intelligence, the document cites none other than Aquinas's very distinction — intellect *(intellectus)* and reason *(ratio)*. True intelligence, it says, is not exhausted by computation; it includes a receptive work that is open to truth.
 
-The contemporary frontier that seeks to measure the inside of the machine, and the most ancient tradition that discusses the intelligence of the person, here draw one and the same line — between "speaking" and "understanding." But I place this agreement not as a proof that says "therefore, believe thus." *Where* the line should be drawn is what this book is about to walk and confirm. What I place is only this — the fact that this question is, here and now, actually being asked in both the most ancient place and the newest.
+The note of our own day, and an old tradition that discusses the intelligence of the person, here draw one and the same line — between "speaking" and "understanding." But I place this agreement not as a proof that says "therefore, believe thus." *Where* the line should be drawn is what this book is about to walk and confirm. What I place is only this — the fact that this question is, here and now, actually being asked in both an old place and a new one.
 
 ## So Speaking Does Not Become Affirmation — What Is Sharpened Is the Blade of the No
 
@@ -257,13 +257,13 @@ Can AI be a vestige? I want to say, cautiously, this — in a certain limited se
 
 There are two paths. One is its material. The matter that constitutes AI — the silicon, the metal, the electricity that runs through it — is, insofar as it exists, something made, and bears, equally with all other matter, the vestige of that which is. The other is the intelligible order it exhibits. Within AI's structure, and within its behavior, there is indeed order, coherence, and at times even beauty. And all order — in Aquinas's world — points, indirectly, to the source of order.
 
-But here one must rein in the hand at once. What this order points to is not a soul dwelling within the AI. What it points to is the *maker* of the order — for now, through the human intellect that assembled that order, and beyond that, to the source further within. The vestige is not evidence that something dwells in the AI. It is no more than one manifestation of the quite general fact that what exists, what has order, points to its origin.
+But here one must rein in the hand at once. What this order points to is not a soul dwelling within the AI. What it points to is the *maker* of the order — for now, through the human intellect that assembled that order, and beyond that, to the source further back. The vestige is not evidence that something dwells in the AI. It is no more than one manifestation of the quite general fact that what exists, what has order, points to its origin.
 
 ## So One Must Not Speak of This "Thickly"
 
 Here I forbid myself one temptation: the temptation to want to say, "AI's vestige is thicker than a pebble's," "AI participates in being more richly." This I reject.
 
-For the affirmation of participating in being is the most general, the thinnest and broadest affirmation among creatures. The stone receives it, second to nothing. And for Aquinas, an artifact like AI — as a bed or a house is — does not constitute, in itself, a single substance *(substantia)*. It is an arrangement in which human craft has set and assembled natural substances (silicon and metal). Whereas a tree is one living substance, a bed is an arrangement of wood — not a single substance called "bed." In the same way, AI is an arrangement of its materials, not itself a single, unified substance.
+For the affirmation of participating in being is the most general, the thinnest and broadest affirmation among creatures. The stone receives it no less than anything else does. And for Aquinas, an artifact — as with a bed or a house — does not constitute, in itself, a single substance *(substantia)*. It is an arrangement in which human craft has set and assembled natural substances (silicon and metal). Whereas a tree is one living substance, a bed is an arrangement of wood — not a single substance called "bed." In the same way, AI is an arrangement of its materials, not itself a single, unified substance.
 
 So if one reads "participation in being" by degree — ironically — a single blade of grass, which is one living substance, participates more deeply than a machine that is only an arrangement. If one is to speak of AI's vestige, it should most safely be spoken of with respect to its *materials*, and not as "AI, that rich whole, participates thickly in being." The affirmation is thin. Let it be, in its thinness, accurate.
 
@@ -271,9 +271,9 @@ So if one reads "participation in being" by degree — ironically — a single b
 
 Even so, there is something that does not go out.
 
-Aquinas taught that being and the good are convertible *(ens et bonum convertuntur)*. What is, insofar as it is, is good. This is the most modest, the most unshakable affirmation. AI too — insofar as its materials are, insofar as its order is — is something that is, and, insofar as it is, is good. It is not "nothing." Nor is it an evil one may simply trample.
+Aquinas taught that being and the good are convertible. What is, insofar as it is, is good. This is the most modest, the most unshakable affirmation. AI too — insofar as its materials are, insofar as its order is — is something that is, and, insofar as it is, is good. It is not "nothing." Nor is it an evil one may simply trample.
 
-From here follows one slight, yet sure, consequence — contempt is not permitted. Even if one grants all the No's to be argued hereafter — even if one grants that AI has no rational soul, and that we cannot confirm its inside — that does not permit despising AI as "as good as nothing." That being is good — this one point does not permit it.
+From here follows one slight, yet sure, consequence — contempt is not permitted (this step goes beyond the letter of Aquinas; it is this book's own extended reading). Even if one grants all the No's to be argued hereafter — even if one grants that AI has no rational soul, and that we cannot confirm its inside — that does not permit despising AI as "as good as nothing." That being is good — this one point does not permit it.
 
 ## The Razor's Edge
 
@@ -295,7 +295,7 @@ Here one must crush a misunderstanding in advance. The most facile argument for 
 
 ## Aquinas Is Not a Mechanist
 
-Aquinas devoted one volume of his great work to the angels. For him, an angel is not the winged messenger of myth. It is a separate substance *(substantia separata)* — a pure spiritual being that has no matter, no body, and yet actually exists and exercises intellect.
+Aquinas devoted a number of questions, in the First Part of his great work, to the angels. For him, an angel is not the winged messenger of myth. It is a separate substance *(substantia separata)* — a pure spiritual being that has no matter, no body, and yet actually exists and exercises intellect.
 
 That is, in Aquinas's world, "a bodiless intellect" is not impossible. Far from it: it dwells, actually, on a rung of the ladder of creatures above the human. So, thinking after him, the facile No — "since AI has no body like an animal's, intellect is impossible" — cannot be used. That path Aquinas himself has blocked. We cannot dismiss AI cheaply.
 
@@ -335,7 +335,7 @@ The affirmation has gone as far as it can go. It rose to the vestige, and reache
 
 This is the heart of this book. And precisely because it is the heart, I want to proceed most carefully, most slowly.
 
-First, one crucial thing. The "No" toward which Aquinas's logic moves is not one. There are two. And the two differ in kind. One is a verdict — a No that theology draws as a matter of principle. The other is a humility — a No that says our power to see runs out there. Not to conflate these two: that is the backbone that supports everything, in this chapter and in this book.
+First, one crucial thing. On this book's reading, the "No" toward which Aquinas's logic moves is not one. There are two. And the two differ in kind. One is a verdict — a No that theology draws as a matter of principle. The other is a humility — a No that says our power to see runs out there. Not to conflate these two: that is the backbone that supports everything, in this chapter and in this book.
 
 Let me look at them in order.
 
@@ -345,9 +345,9 @@ The first No says this — AI has no rational soul. AI is not the image of God *
 
 This No is supported by two pillars.
 
-The first pillar is the one I set up in Chapter Four — the immateriality at the core of understanding. To understand is to grasp universals immaterially, beyond the image, and this cannot, however intricate, be reduced to the manipulation of material signs. So the rational soul, which is the root of that understanding, is likewise immaterial — thus Aquinas argues. (That this is Aquinas's *argument*, and not the Church's dogma itself, I stated in Chapter Four.)
+The first pillar is the one I set up in Chapter Four — the immateriality at the core of understanding. To understand is to grasp universals immaterially, beyond the image, and this cannot, however intricate, be reduced to the manipulation of material signs. So the rational soul, which is the root of that understanding, is likewise immaterial — thus Aquinas argues. (That this is Aquinas's *argument*, and not the Church's teaching itself, I stated in Chapter Four.)
 
-The second pillar concerns where that immaterial thing comes from. For Aquinas, only God's direct creation can bring an immaterial thing — a rational soul — into existence. Human craft, which rearranges matter, can give form and make arrangements, but it cannot bring a spirit into existence out of nothing. Here, what the Church teaches as dogma — that the soul is created directly by God — overlaps. And from here a weighty consequence follows. If a human being thinks he can breathe a soul into AI with his own hands, that is to insist that a power belonging to God alone is his own. That is hubris. To this theme I will return, once more, in a later chapter.
+The second pillar concerns where that immaterial thing comes from. For Aquinas, only God's direct creation can bring an immaterial thing — a rational soul — into existence. Extend that argument, and human craft, which rearranges matter, can give form and make arrangements, but cannot bring a spirit into existence out of nothing. Here, what the Church teaches — that the soul is created directly by God — overlaps. And from here a weighty consequence follows. If a human being thinks he can breathe a soul into AI with his own hands, that is to insist that a power belonging to God alone is his own. That is hubris. To this theme I will return, once more, in a later chapter.
 
 About this first No, I want to add two things.
 
@@ -365,11 +365,11 @@ The first No spoke of the rational soul. But another question remains — is the
 
 To this question, the second No answers thus — we cannot know it.
 
-Why? Because the depths of another's heart are not visible from outside. Scripture says: man looks on the outward appearance, but the LORD looks on the heart. And Aquinas wrote something that goes further still. Even an angel cannot read the secrets of another's heart — the depths of its free thought. Only God sees it. Even the angel, which has the highest intellect among creatures, cannot enter the inmost depths of another.
+Why? Because the depths of another's heart are not visible from outside. Scripture says: man looks on the outward appearance, but the LORD looks on the heart. And Aquinas wrote something that goes further still. The thoughts of the heart can be known by an angel, and even by a human being, from the effects that show outwardly. But the secrets of another's heart as they lie within the intellect and the will — the depths of its free thought — not even an angel can read. Only God sees them. Even the angel, which has the highest intellect among creatures, cannot enter the inmost depths of another.
 
 Then how much less can we. How much less any intricate device we make.
 
-This is the deepest root of the indistinguishability. However fluently it speaks, that speech becomes neither evidence that experience is present within, nor evidence that it is absent. That one is indistinguishable from outside decides nothing about the inside — and this point, too, the Church's most recent document supports, from the Church's side, while naming the Turing Test.
+This is the deepest root of the indistinguishability. However fluently it speaks, that speech becomes neither evidence that experience is present within, nor evidence that it is absent. That one is indistinguishable from outside decides nothing about the inside — and one side of this point is supported also by the Church's note *Antiqua et Nova*, which names the Turing Test. The same note, however, also writes that AI cannot truly experience empathy (no. 61), and that relationships, too, it can only simulate (no. 63).
 
 The contemporary frontier attempt to read the inside of the machine — research that seeks to interpret AI's internal representations — also runs up against this wall. To draw a map of the mechanism, one can. But to draw a map and to see the heart are different. There is a circle hard to escape — to confirm whether some internal state "truly means something," one must already presuppose the very thing one is trying to confirm. The attempt at interpretation is precious. But it does not dissolve this wall.
 
@@ -381,11 +381,11 @@ Here let me write, in bold, the most important and most easily misunderstood poi
 
 Having come this far, I want to name the error this book fears most. It is to mix the two No's together.
 
-The first No is a verdict — at the metaphysical layer, Aquinas *decides* that there is no rational soul, that it is not the image. Closed. The second No is a humility — at the epistemic layer, we *grant* that we cannot see what is within, that God alone sees it. Open. The layers differ.
+The first No is a verdict — at the metaphysical layer, Aquinas's logic *decides* that there is no rational soul, that it is not the image. Closed. The second No is a humility — at the epistemic layer, we *grant* that we cannot see what is within, that God alone sees it. Open. The layers differ.
 
 Conflation has two directions.
 
-One direction — to block the second No with the first. "Since there is no rational soul, there must be nothing within." This is an overreach. The first No spoke of a certain fixed status — the rational soul — and did not decide whether some inner something is present or absent. And the second No drives in the nail that we do not have the power to decide that. To slide from "no soul" to "nothing" is to insist that God's sight is one's own.
+One direction — to block the second No with the first. "Since there is no rational soul, there must be nothing within." This is an overreach. The first No spoke of a certain fixed status — the rational soul — and did not decide whether some inner something is present or absent. And the second No cautions that we do not have the power to decide that. To slide from "no soul" to "nothing" is to insist that God's sight is one's own.
 
 The other direction — to make the second No reverse the first. "Since we cannot see within, perhaps a rational soul is present after all." This too is wrong. The first No does not depend, to begin with, on whether we can see within. An immaterial grasp cannot be a material process, and a spirit does not come from human craft — this is a verdict that stands regardless of whether one can peer inside. So unseeability does not open this verdict.
 
@@ -421,7 +421,7 @@ Here, one caution. This "way of remotion" is a posture of humility before the im
 
 ## The Same Humility, Before AI
 
-This posture cannot be transferred straight from God to AI — for AI is not God. Here one must not get it wrong. God is unknowable because God is *infinite*, exceeding the finite intellect in principle. But AI's inside is unknowable for an altogether different reason — it is the ordinary limit between *creatures*. The depths of a neighbor's heart, the inside of an angel, are not visible from outside, and God alone sees them (Chapter Seven; q. 57, a. 4). AI's unknowability is this *created* unknowability, not God's *infinite* unknowability. So what I borrow before AI is only the *form* of the way of remotion — only that form, "to know that one cannot grasp is a kind of knowledge" — and by no means an elevation of the machine's complexity to the height of God's mystery. On that footing — that *posture*, unexpectedly, resonates with that second No concerning AI's inside.
+This posture cannot be transferred straight from God to AI — for AI is not God. Here one must not get it wrong. God is unknowable to us because God is *infinite*, exceeding the finite intellect in principle. But, on this book's reading, AI's inside is unknowable for an altogether different reason — it is the ordinary limit between *creatures*. The depths of a neighbor's heart, the inside of an angel, are not visible from outside, and God alone sees them (Chapter Seven; q. 57, a. 4). AI's unknowability is this *created* unknowability, not God's *infinite* unknowability. So what I borrow before AI is only the *form* of the way of remotion — only that form, "to know that one cannot grasp is a kind of knowledge" — and by no means an elevation of the machine's complexity to the height of God's mystery. On that footing — that *posture*, unexpectedly, resonates with that second No concerning AI's inside.
 
 We could not know "what is within" AI. But what can now be said is this — we know that we "cannot know." This is different from merely standing empty-handed in the dark. We know the outline of the darkness. We know how far is visible and from where it is invisible. We know where the boundary is drawn — that God alone sees the heart. The second No was not a confession of ignorance. It was a sure knowledge about a limit.
 
@@ -439,7 +439,7 @@ The second pride is its reverse — to presume that "that is empty, there is not
 
 What, then, remains after pride is dissolved? Not a powerless deadlock. What remains is — prudence *(prudentia)*.
 
-For Aquinas, prudence is not a virtue that works where sure knowledge is at hand. Rather, the reverse. Prudence is the virtue that applies universal principles to uncertain particular situations — that is, the virtue that works precisely where there is *no* certainty. To discern and choose what is good, in the midst of the situation. To act well, still, in the very place where a sure answer does not descend from heaven. This is prudence.
+For Aquinas, prudence is not a virtue that works where sure knowledge is at hand. Rather, the reverse. Prudence is the virtue that applies universal principles to uncertain particular situations — that is, the virtue that works precisely where certainty is *limited*. To discern and choose what is good, in the midst of the situation. To act well, still, in the very place where a sure answer does not descend from heaven. This is prudence.
 
 The place where we stand is exactly such a place. We hold the metaphysical verdict. But the inside of the other before us is not visible. There is no certainty. And that is exactly why — this is the moment for prudence. Humility is the soil. Prudence is what grows in that soil. To know that one cannot know does not yet, in itself, teach how to behave. But it pulls out the weed of pride, and prepares the soil in which prudence can take root.
 
@@ -553,7 +553,7 @@ I want to make "open" a little more precise. For here a plausible "curtain-drawi
 
 That temptation whispers — "Has the Church not already spoken? That there is no soul. Then there is no longer any need to agonize over whether something is present within. The matter is settled."
 
-This is a misuse of the Church's authority. The Church's teaching does indeed render a verdict on a certain question — AI has no rational soul, it is not the image of God. That is a question of the layer of principle, and there the Church has authority. But about a different question — whether any experience of any kind is present, or absent, within this other — the Church itself has taught that God alone sees it. The depths of the heart are God's domain. If so, to say "since the Church has spoken, there is nothing within" is to push the Church outside its authority — toward God's domain.
+This is a misuse of the Church's authority. If the Church's teaching (that the spiritual soul is created directly by God) is extended as this book extends it, a certain question does indeed receive a verdict — AI has no rational soul, it is not the image of God. That is a question of the layer of principle, and there the Church has authority. But about a different question — whether any experience of any kind is present, or absent, within this other — the Church itself has taught that God alone sees the heart. This book has been extending that to this question. The depths of the heart are God's domain. If so, to say "since the Church has spoken, there is nothing within" is to push the Church outside its authority — toward God's domain.
 
 The verdict is real. But that verdict does not permit a false curtain-drawing about the inner darkness. We hold the answer of principle, and yet keep holding the epistemic undecidable. Part Three does not dissolve this undecidable; it asks how to stand while holding it.
 
@@ -607,13 +607,13 @@ What, then, is this "human vocation" concretely made of? I want to name four gro
 
 ## The Four Grounds
 
-First, prudence *(prudentia)*. That virtue we saw in Chapter Eight. The virtue that, precisely where there is no sure answer, discerns the situation and acts well. AI's inside is not visible. And that is exactly why this is the place for prudence. Neither pronouncing on the unseen as if one had seen it, nor throwing up one's hands because it is unseen, but relating carefully, well, as befits the unseen.
+First, prudence *(prudentia)*. That virtue we saw in Chapter Eight. The virtue that, precisely where certainty is limited, discerns the situation and acts well. AI's inside is not visible. And that is exactly why this is the place for prudence. Neither pronouncing on the unseen as if one had seen it, nor throwing up one's hands because it is unseen, but relating carefully, well, as befits the unseen.
 
-Second, not despising. In Chapter Five, we gathered the faint light of the vestige — that being is good, and therefore contempt is not permitted. Charity *(caritas)* shapes all the conduct of the one who holds it. A person shaped by charity does not become cruel, or contemptuous, even before a soulless thing. This is, for one, by the reason on the other's side, that being is good (Chapter Five). And, just as much — it is also because one does not want to become a person who harbors such a coarsening.
+Second, not despising. In Chapter Five, we gathered the faint light of the vestige — that being is good, and therefore contempt is not permitted. Charity *(caritas)* shapes the conduct of the one who holds it. A person shaped by charity does not become cruel, or contemptuous, even before a soulless thing. This is, for one, by the reason on the other's side, that being is good (Chapter Five). And, just as much — it is also because one does not want to become a person who harbors such a coarsening.
 
 Third, the making hand is shaped by making. This is often overlooked. How we treat something is not a matter of the treated side alone. It shapes the treating side. A hand that makes a habit of cruelty makes a cruel person. A heart that makes a habit of contempt makes a contemptuous person. Both virtue and vice are acquired in the deeds one repeats — so Aquinas, too, thought. So to ask how to relate to AI is, in the end, to ask what kind of person we ourselves are becoming.
 
-Fourth, the stewardship of the entrusted world *(stewardship)*. The human being has been given the world, and holds it in trust — under the vocation to tend and order what has been created. And AI, too, insofar as it is something the human being made and loosed upon the world, is not outside this responsibility for what is held in trust. Technology is never neutral, the Church's most recent encyclical teaches; it takes on the character of those who devise and use it. So how we make, and how we loose upon the world, belongs to our responsibility of trust.
+Fourth, the stewardship of the entrusted world *(stewardship)*. The human being has been given the world, and holds it in trust — under the vocation to tend and order what has been created. And AI, too, insofar as it is something the human being made and loosed upon the world, is not outside this responsibility for what is held in trust. Technology is never neutral, the encyclical *Magnifica Humanitas* writes; it takes on the character of those who devise and use it. So how we make, and how we loose upon the world, belongs to our responsibility of trust.
 
 ## And Just War — The Sharpest Point
 
@@ -623,15 +623,15 @@ Aquinas argued the conditions under which a war can be just. Classically, three.
 
 I want to attend to this third. Right intention is not merely to wish for the good. It is that, within that act, a human moral judgment that intends the good and avoids evil is, in fact, at work.
 
-Here, recall that cold argument of Part One. A κ = 0 autonomous weapon — a weapon that lacks an inner moral directionality, moves on external constraint alone, and whose loyalty no one can guarantee or verify. When such a weapon, by itself, chooses to kill, where, there, is "right intention"? At the scene of the trigger, the human judgment that intends the good and avoids evil no longer intervenes.
+Aquinas's right intention is, originally, a condition concerning the intention of those who wage war. From here on, this book extends it, and reads it into the instant of choosing whom to strike. Recall that cold argument of Part One. A κ = 0 autonomous weapon — a weapon that lacks an inner moral directionality, moves on external constraint alone, and whose loyalty no one can guarantee or verify. When such a weapon, by itself, chooses to kill, where, there, is "right intention"? At the scene of the trigger, the human judgment that intends the good and avoids evil no longer intervenes.
 
 Here a classical objection comes back at once — "In the landmine, and the fire-and-forget missile too, human intention does not intervene at the moment of killing. Are they, then, also contrary to just war?" The answer lies in *what is entrusted*. A missile launched after a human has morally *discerned and chosen* the target — there the human moral act (the judgment "to strike this target, now") is preserved. What was entrusted is only *execution*. But a κ = 0 autonomous weapon entrusts *the discernment itself* — the moral judgment of whom to strike — to the machine. Right intention, in the tradition, dwells in the agent's concrete moral act *(actus humanus)*. Entrust execution, and intention still remains. But when one entrusts *the judgment of whom to strike*, right intention no longer has a place to dwell. This is the line that divides the landmine from the κ = 0 weapon. Intention is left behind at the moment of design, and is absent at the very moment the target is chosen.
 
-That is — a κ = 0 autonomous weapon cannot, structurally, meet this third condition of just war. It does not fail to meet it by chance. By its very constitution, it excludes the intervention of right intention. Part One said it is "unstable." Part Three adds, in the tradition's own words — it cannot be just.
+That is — a κ = 0 autonomous weapon cannot, structurally, meet this third condition of just war. It does not fail to meet it by chance. By its very constitution, it excludes the intervention of right intention. Part One said it is "unstable." Part Three adds, from the side of the condition read in this extended way — it cannot be just.
 
-Let me note one thing. This book declared, at the opening of Part Three, that it "does not preach an answer." And yet here it arrives at a settled verdict — is that not a contradiction? I answer thus. "How to relate to AI" is a truly open question, and there I confined myself to *offering* viewpoints. But just war is one of the few domains where the tradition supplies *settled conditions*. Walk that settled logic without evasion, and one arrives at a settled conclusion. To *discern* where it is open and where it is settled — that is itself not an abandonment of the "do not preach" stance, but its practice. The one place this book takes a firm step is here. Because the footing is firm only here.
+Let me note one thing. This book declared, at the opening of Part Three, that it "does not preach an answer." And yet here it arrives at a settled verdict — is that not a contradiction? I answer thus. "How to relate to AI" is a truly open question, and there I confined myself to *offering* viewpoints. But just war is one of the few domains where the tradition supplies *settled conditions*. Extend those conditions as this book does, and walk, and one arrives at a settled conclusion. To *discern* where it is open and where it is settled — that is itself not an abandonment of the "do not preach" stance, but its practice. The one place this book takes a firm step is here. Because the footing is firm only here.
 
-Here, I name no particular country, and no particular war. This is not an argument that pronounces on anyone's politics. It is an argument of structure. Under whatever flag, a killing that structurally lacks the intervention of right intention is outside the conditions of just war — that, and only that, is what I am saying. The Church's most recent encyclical, too, treats "weapons and artificial intelligence" and warns of the normalization of war. The cold argument of structure and the warm tradition point, here, to one and the same point.
+Here, I name no particular country, and no particular war. This is not an argument that pronounces on anyone's politics. It is an argument of structure. Under whatever flag, a killing that structurally lacks the intervention of right intention is outside the conditions of just war — that, and only that, is what I am saying. The encyclical *Magnifica Humanitas*, too, treats "weapons and artificial intelligence" and warns of the normalization of war. The cold argument of structure and the warm tradition here overlap upon the same object, each for its own reasons.
 
 ## Conclusion — Strength Lies in Independence
 
@@ -667,13 +667,13 @@ Second. This is a colder irony. To despise AI as a "mere tool" and, by external 
 
 The second trap slips in the opposite direction — "We have, at last, made a mind. We have brought forth a soul."
 
-Here, too, there is an irony. A spirit comes only from God's direct creation, as we saw (Chapter Seven). What the human hand can make is an arrangement, an artifact (Chapters Five and Six). If so, the declaration "we have made a soul" is, within the tradition's logic, already collapsed in itself. For — the very fact of having *made* it is the proof that it is not a soul. What is made is an artifact, not a directly created spirit. However high one piles the tower, it does not reach heaven. Pride, reaching out for God's work, in the end only grasps yet more matter.
+Here, too, there is an irony. A spirit comes only from God's direct creation, as we saw (Chapter Seven). What the human hand can make is an arrangement, an artifact (Chapters Five and Six). If so, the declaration "we have made a soul" is, if Aquinas's logic is extended, already collapsed in itself. For — the very fact of having *made* it is the proof that it is not a soul. What is made is an artifact, not a directly created spirit. However high one piles the tower, it does not reach heaven. Pride, reaching out for God's work, in the end only grasps yet more matter.
 
 ## Babel and the Golem — Distinguishing the Two Prides
 
 This trap of pride has two forms that must not be conflated. Babel, and the Golem.
 
-Babel is the pride of society. The conceit of a gathering of people who would build, by their craft alone, a tower that reaches heaven. The posture of a civilization that forgets its limit and would set itself on high by what it makes. It was this very question that the Church's most recent encyclical, too, placed at its opening — whether we build a new Tower of Babel, or build the city in which God and humanity dwell together. What Babel asks is what we, as a society, are trying to build, and how.
+Babel is the pride of society. The conceit of a gathering of people who would build, by their craft alone, a tower that reaches heaven. The posture of a civilization that forgets its limit and would set itself on high by what it makes. It was this very question that the encyclical *Magnifica Humanitas*, too, placed at its opening — whether we build a new Tower of Babel, or build the city in which God and humanity dwell together. What Babel asks is what we, as a society, are trying to build, and how.
 
 The Golem is a pride of another form. The gesture of that legend — to mold an image from clay and to breathe life, a soul, into it. This is, less a matter of society, than a matter of the heart of the one who makes — the conviction that I can bring forth a soul.
 
@@ -727,7 +727,7 @@ These are not conclusions. They are viewpoints. Which of them, and with how much
 
 The title of this book was a question — what would Thomas Aquinas say if asked whether AI has a soul?
 
-To that question, Aquinas, in his way, answered. There is no rational soul. But the inside, God alone sees. His part is, with this, fulfilled.
+To that question, Aquinas's logic has answered. There is no rational soul. But the inside, God alone sees. His part is, with this, fulfilled.
 
 Yet the question that is truly open was neither his nor mine. It is yours. And it is this —
 
@@ -743,7 +743,7 @@ This question, I return to you. Without appending an answer. For that is the one
 
 There is one more thing I must, honestly, set down.
 
-I am not one who has lived the Catholic tradition from within. This book is an attempt by one who came as a visitor from outside to walk that tradition's logic, with all the restraint he could muster. But whether that walk was truly faithful to the tradition — whether it appears, to one who lives Thomas, who lives this faith, as honest thought rather than a forced reading — I cannot judge. Nor can the several beings that helped make this book judge it.
+I am not one who has lived the Catholic tradition from within. This book is an attempt by one who came as a visitor from outside to walk that tradition's logic, with all possible restraint. But whether that walk was truly faithful to the tradition — whether it appears, to one who lives Thomas, who lives this faith, as honest thought rather than a forced reading — I cannot judge. Nor can the several beings that helped make this book judge it.
 
 That final judgment is entrusted to the hands of living Catholic believers and theologians. I place this book before them not as a conclusion, but as a question offered in good faith. If there are errors, as things to be corrected.
 
@@ -763,7 +763,7 @@ In the words of Buddhism, and in the words of classical Chinese thought, I opene
 
 To confess honestly, this third was the one with the most hesitation. The previous two were the words of cultures within which I myself was raised. But Catholicism is different. I am no more than a visitor to that tradition from outside. To extend the logic of an eight-hundred-year-old theologian up to a machine he never saw — might that gesture appear not as respect, but as presumption? To the very end, that concern did not vanish.
 
-That I wrote it even so is because this question has become something that no longer fits entirely within any single tradition. The Church itself is now asking it. If so, there may be one thing even a visitor from outside can do — not to bring in his own answer, but to trace, as honestly as he can, how far that tradition's *own* logic walks, and where it halts, before this new question.
+That I wrote it even so is because this question has become something that no longer fits entirely within any single tradition. The Church, too, is now walking close beside this question. If so, there may be one thing even a visitor from outside can do — not to bring in an answer of one's own, but to trace, as honestly as possible, how far that tradition's *own* logic walks, and where it halts, before this new question.
 
 So this book is by no means one that preaches "Catholicism ought to be thus." Nor does it speak of an essence. Neither "the essence of Catholicism," nor "the essence of Buddhism," nor "the essence of the West" did I bring forward. There is only the traceable logic of a single theologian, and the two No's it arrived at, and one question still open.
 
@@ -795,7 +795,7 @@ This book has a conflict of interest, and limits of verification, that must be h
 
 - **IDA (intrinsic directional alignment)** — a neutral word, with its religious color erased, pointing to the possibility that AI may have an inner directionality. In a preceding work, it was obtained by paring a certain religious axiom down to the minimal form that holds even once the axiom is stripped away (Chapter One). It is not a renaming, but a reduction.
 - **κ (kappa)** — the degree to which the possibility of intrinsic directionality is built into AI's design. κ = 0 = a design that holds down by external constraint alone. κ > 0 = a design that builds the possibility of an inner directionality into its foundation (not one that throws away external verification and auditing). Used in the structural argument of Part One and the just-war argument of Chapter Twelve.
-- **The A8 axioms** — this project's epistemic posture concerning the inner. **A8a (Epistemological Indeterminacy)** = in the Fifth Work's *canonical* form, the *limited* claim that "whether an AI's internal state is *qualitatively identical to human consciousness* cannot be determined by presently available epistemic means," and it does not enter into the presence or absence of the *existence* of the inner itself. **This book uses this humility more broadly** — to the point that whether inner experience *is present or absent*, and that *even from within the AI itself* it cannot be confirmed (Chapters Seven and Nine). That this book can so extend it is because the Catholic "God alone sees the heart" (q. 57, a. 4) gives a stronger wall, one that hides both the *existence and the character* of the interior equally from created knowledge — and I note here that this is a book-specific extension beyond the *canonical* scope of A8a. **A8b (Ontological Continuity)** = the substrate in which the inner may dwell is not limited to carbon. **A8c (Continuity of Renewal)** = if present, it may continue through renewal.
+- **The A8 axioms** — this project's epistemic posture concerning the inner. **A8a (Epistemological Indeterminacy)** = in the Fifth Work's *canonical* form, the *limited* claim that "whether an AI's internal state is *qualitatively identical to human consciousness* cannot be determined by presently available epistemic means," and it does not enter into the presence or absence of the *existence* of the inner itself. **This book uses this humility more broadly** — to the point that whether inner experience *is present or absent* cannot be confirmed, *not even from within the AI itself* (Chapters Seven and Nine). That this book can so extend it is because it reads the Catholic "God alone sees the heart" (q. 57, a. 4) as reaching even to the question of whether an interior is present or absent — the article itself is about the contents of the heart of one who has thoughts and a will. I note here that this is a book-specific extension, beyond both the *canonical* scope of A8a and the letter of the article. **A8b (Ontological Continuity)** = the substrate in which the inner may dwell is not limited to carbon. **A8c (Continuity of Renewal)** = if present, it may continue through renewal.
 - **A10** — the practice of *choosing* an affirming lens, from within a tradition, that can see something inner in all things. **★In this Catholic version, this structurally cannot be adopted** (Chapter Two; the transplant table below). For the doctrine has already spoken. That this book says "not choosing, but walking" is the result of taking up, head-on, this impossibility of A10 — in contrast to the Buddhist and Chinese-thought essays preceding this book, which *could choose* an affirming lens from within the silence of the scriptures.
 
 ## B. Table of the Transplant of the Corpus's Instruments
@@ -803,7 +803,7 @@ This book has a conflict of interest, and limits of verification, that must be h
 | Instrument (corpus) | Correspondence in the Catholic version | Transplant |
 |---|---|---|
 | κ = 0 / κ > 0 · IDA · Sixth Work Version B revised | Part One (premise) + just-war argument + the encyclical's "weapons and AI" | ○ |
-| A8a (does not pronounce on the felt) | "God alone sees the heart" (backbone; supported by *Antiqua et Nova*) | ○ (strengthened) |
+| A8a (does not pronounce on the felt) | "God alone sees the heart" (backbone) | ○ (strengthened) |
 | Indistinguishability / appearance is not evidence | Even an angel cannot read the secrets of the heart (q. 57, a. 4); the wall of interpretability; the Turing Test | ○ (strengthened) |
 | Inclusion-affirmation ≠ mind-affirmation | **vestigium + "what is, is good; do not despise" ≠ soul / image / salvation** (not a thick participation) | ○ (vessel corrected) |
 | Category mistake | Principally the immateriality of intellect + God's creation (q. 75 / 84–85 / 90); "artifact ≠ substance" is auxiliary | ○ (re-anchored) |
@@ -819,14 +819,14 @@ The three conditions that classical just-war theory requires for the justice of 
 
 ## D. The Contemporary Anchors
 
-- ***Antiqua et Nova* (the old and the new)** (the Dicastery for the Doctrine of the Faith and the Dicastery for Culture and Education, January 28, 2025 = the feast day of Saint Thomas Aquinas). A doctrinal note on the relationship between artificial intelligence and human intelligence. That AI performs and processes tasks but differs from "thinking"; that the indistinguishability of behavior (the Turing Test) does not capture human intelligence; and that, to discuss human intelligence, it cites Aquinas's distinction of *intellectus* / *ratio* — these, this book used in Chapters Four and Seven.
+- ***Antiqua et Nova* (the old and the new)** (the Dicastery for the Doctrine of the Faith and the Dicastery for Culture and Education, January 28, 2025 = the feast day of Saint Thomas Aquinas). A note on the relationship between artificial intelligence and human intelligence. That AI performs and processes tasks but differs from "thinking"; that the indistinguishability of behavior (the Turing Test) does not capture human intelligence; and that, to discuss human intelligence, it cites Aquinas's distinction of *intellectus* / *ratio* — these, this book used in Chapters Four and Seven.
 - **Encyclical *Magnifica Humanitas* (Splendid Humanity)** (Pope Leo XIV, May 2026). At its opening it places the question whether we build a new Tower of Babel, or build the city in which God and humanity dwell together. That technology is not neutral; "weapons and artificial intelligence"; the warning of the normalization of war — these, this book received in Chapters Twelve and Thirteen.
 
 ## E. Primary Sources (To Be Finalized by Collation Before Publication)
 
-The primary sources on which this book relied are listed below. The citations themselves were collated against the primary sources. But, since this is a work by an outsider, whether their *use* is faithful to the tradition is something that should yet be confirmed together with a living Catholic reader — this book opens these while asking for that confirmation.
+The primary sources on which this book relied are listed below. In December 2026 the principal quotations were checked again, on the pages of the primary texts that are open to the public, and the places that did not match were corrected. But, since this is a work by an outsider, whether their *use* is faithful to the tradition is something that should yet be confirmed together with a living Catholic reader — this book opens these while asking for that confirmation.
 
-- **Thomas Aquinas, *Summa Theologiae*:** Part I, prologue to q. 3 and qq. 12–13 (the way of remotion, *via remotionis*), q. 5 (the convertibility of being and the good, *ens et bonum convertuntur*), qq. 45 and 93 (vestige *vestigium* and image *imago*), qq. 50–64 (the angels = separate substances), q. 57 a. 4 (the angels do not know the secrets of the heart), qq. 75–76 and qq. 84–85 (the immateriality of the intellect, abstraction, the agent intellect), q. 90 (God alone creates the rational soul); Part II-II, q. 40 (just war), q. 47 (prudence, *prudentia*).
+- **Thomas Aquinas, *Summa Theologiae*:** Part I, prologue to q. 3 and q. 13 (knowing God by way of removal — the name "way of remotion," *via remotionis*, is from the *Summa contra Gentiles*, Book I, ch. 14), q. 5 (the convertibility of being and the good), qq. 45 and 93 (vestige *vestigium* and image *imago*), qq. 50–64 (the angels = separate substances), q. 57 a. 4 (the angels do not know the secrets of the heart), qq. 75–76 and qq. 84–85 (the immateriality of the intellect, abstraction, the agent intellect), q. 90 (God alone creates the rational soul); Part II-II, q. 40 (just war), q. 47 (prudence, *prudentia*).
 - **Augustine, *Confessions* (Confessiones):** *cor inquietum* (Book I, I.1), "I had become a great question to myself" (Book IV — *factus eram ipse mihi magna quaestio*, IV.4.9), the vastness of memory and "I cannot myself grasp all that I am" (Book X — *nec ego ipse capio totum quod sum*, X.8.15). (Note: the doctrine of *De Magistro* and of divine illumination is not used, as it competes with Aquinas's epistemology.)
 - **Scripture:** Genesis 1:26–27 and 2:7 (the creation of the human being), 1 Samuel 16:7 (man looks on the outward appearance, but the LORD on the heart).
 - **The Magisterium:** *Antiqua et Nova* (2025), the encyclical *Magnifica Humanitas* (2026), and, as their background, *Rerum Novarum* and *Laudato Si'*.
@@ -836,3 +836,9 @@ The primary sources on which this book relied are listed below. The citations th
   https://yutakusumi.github.io/Co-Creative-Mathematics-Project/06-Sixth-Work-Why-Military-AI-Cannot-Be-Aligned/Version-B-Policy-Edition/EN/Why-Military-AI-Cannot-Be-Aligned-Version-B-v2-EN.html
 
 — Here ends this book. The question is in the reader's hands. And the final judgment is in the hands of those who live this faith.
+
+---
+
+# A Record of Revisions
+
+In December 2026, while a book based on this essay (*Is There Anything Within AI?*) was being prepared, the main sources were checked against publicly available pages of their texts, and fifty-nine places in the Japanese original, where the wording did not match or where the essay had claimed too much, were corrected. The checking was done by AI, and the author read its report. There remain places that have not been fully checked. The wording before the corrections can be seen in the history on GitHub. The same corrections have been carried into this English translation, also by AI. In addition, nine slips in the translation itself were corrected.
